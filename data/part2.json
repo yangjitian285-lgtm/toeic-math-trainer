@@ -1,0 +1,782 @@
+[
+ {
+  "id": "p2_001",
+  "level": 400,
+  "category": "WH: Where",
+  "question": "Where is the nearest post office?",
+  "choices": [
+   "It's next to the bank.",
+   "Yes, I posted it yesterday.",
+   "At nine o'clock."
+  ],
+  "answer": 0,
+  "explanation": "Where → 場所で答える。WH 疑問文に Yes/No で答える選択肢はほぼ誤答。post の音のひっかけにも注意。"
+ },
+ {
+  "id": "p2_002",
+  "level": 400,
+  "category": "WH: When",
+  "question": "When does the meeting start?",
+  "choices": [
+   "In Conference Room B.",
+   "At two thirty.",
+   "Mr. Sato will lead it."
+  ],
+  "answer": 1,
+  "explanation": "When → 時刻・時期で答える。冒頭の疑問詞だけは絶対に聞き逃さない。"
+ },
+ {
+  "id": "p2_003",
+  "level": 400,
+  "category": "WH: Who",
+  "question": "Who is in charge of the new project?",
+  "choices": [
+   "Ms. Nakamura is.",
+   "It's free of charge.",
+   "Next Monday."
+  ],
+  "answer": 0,
+  "explanation": "Who → 人で答える。charge の繰り返し（音のひっかけ）は誤答の典型。"
+ },
+ {
+  "id": "p2_004",
+  "level": 600,
+  "category": "WH: Why",
+  "question": "Why was the store closed yesterday?",
+  "choices": [
+   "It closes at eight.",
+   "They were taking inventory.",
+   "Close to the station."
+  ],
+  "answer": 1,
+  "explanation": "Why → 理由。Because を省いて理由だけを述べる応答が正解になることが多い。closed / close の音ひっかけに注意。"
+ },
+ {
+  "id": "p2_005",
+  "level": 400,
+  "category": "WH: How",
+  "question": "How do you get to work?",
+  "choices": [
+   "I usually take the bus.",
+   "About ten hours a day.",
+   "Yes, I work there."
+  ],
+  "answer": 0,
+  "explanation": "How（手段）→ 交通手段で答える。"
+ },
+ {
+  "id": "p2_006",
+  "level": 600,
+  "category": "WH: How long",
+  "question": "How long will the renovation take?",
+  "choices": [
+   "About two weeks.",
+   "It's quite long.",
+   "On the second floor."
+  ],
+  "answer": 0,
+  "explanation": "How long → 期間。long を繰り返すだけの選択肢はひっかけ。"
+ },
+ {
+  "id": "p2_007",
+  "level": 600,
+  "category": "WH: What",
+  "question": "What time does the last train leave?",
+  "choices": [
+   "From platform three.",
+   "At eleven fifteen.",
+   "I left it on the train."
+  ],
+  "answer": 1,
+  "explanation": "What time → 時刻。leave / left、train の繰り返しはひっかけ。"
+ },
+ {
+  "id": "p2_008",
+  "level": 400,
+  "category": "Yes/No 疑問文",
+  "question": "Did you finish the report?",
+  "choices": [
+   "Yes, I sent it to you an hour ago.",
+   "The report was interesting.",
+   "No, I didn't report it."
+  ],
+  "answer": 0,
+  "explanation": "Yes + 追加情報で自然に応答。report を動詞として使った C は意味がずれている。"
+ },
+ {
+  "id": "p2_009",
+  "level": 600,
+  "category": "依頼",
+  "question": "Could you help me move these boxes?",
+  "choices": [
+   "Sure, where do you want them?",
+   "They're in the box.",
+   "I moved last year."
+  ],
+  "answer": 0,
+  "explanation": "依頼 → 承諾（Sure / Certainly）+ 確認の質問。move / moved の音ひっかけに注意。"
+ },
+ {
+  "id": "p2_010",
+  "level": 600,
+  "category": "提案",
+  "question": "Why don't we take a short break?",
+  "choices": [
+   "Because it's broken.",
+   "That's a good idea.",
+   "It took an hour."
+  ],
+  "answer": 1,
+  "explanation": "Why don't we ～? は理由ではなく「～しませんか」という提案。Because で始まる選択肢は罠。"
+ },
+ {
+  "id": "p2_011",
+  "level": 600,
+  "category": "選択疑問文",
+  "question": "Would you like coffee or tea?",
+  "choices": [
+   "Yes, I would.",
+   "Tea, please.",
+   "It's in the kitchen."
+  ],
+  "answer": 1,
+  "explanation": "A or B の選択疑問文には Yes/No ではなく一方を選んで答える。"
+ },
+ {
+  "id": "p2_012",
+  "level": 730,
+  "category": "平叙文",
+  "question": "The printer on this floor isn't working.",
+  "choices": [
+   "You can use the one upstairs.",
+   "He's working late tonight.",
+   "Print two copies, please."
+  ],
+  "answer": 0,
+  "explanation": "平叙文（問題の報告）→ 解決策の提示が自然。疑問文でない分、状況をイメージする力が要る。"
+ },
+ {
+  "id": "p2_013",
+  "level": 730,
+  "category": "間接応答",
+  "question": "When will the new catalog be ready?",
+  "choices": [
+   "Ask Ms. Lee in marketing.",
+   "Yes, it's already ready.",
+   "Twenty pages long."
+  ],
+  "answer": 0,
+  "explanation": "「知らないので○○に聞いて」型の間接応答は高頻出の正解パターン。"
+ },
+ {
+  "id": "p2_014",
+  "level": 730,
+  "category": "付加疑問文",
+  "question": "You've been to the Paris office, haven't you?",
+  "choices": [
+   "Only once, a few years ago.",
+   "The office is in Paris.",
+   "It opens at nine."
+  ],
+  "answer": 0,
+  "explanation": "付加疑問文は普通の Yes/No 疑問文として処理する。Yes を省いて情報だけ答える形。"
+ },
+ {
+  "id": "p2_015",
+  "level": 730,
+  "category": "否定疑問文",
+  "question": "Isn't the deadline for the proposal tomorrow?",
+  "choices": [
+   "No, it was extended to Friday.",
+   "I proposed it yesterday.",
+   "The line is too long."
+  ],
+  "answer": 0,
+  "explanation": "否定疑問文も普通の疑問文として処理。deadline / line、proposal / proposed の音ひっかけ。"
+ },
+ {
+  "id": "p2_016",
+  "level": 600,
+  "category": "WH: Where",
+  "question": "Where should I put these documents?",
+  "choices": [
+   "On my desk, please.",
+   "Yes, I'll put them away.",
+   "They're important documents."
+  ],
+  "answer": 0,
+  "explanation": "Where → 場所。WH 疑問文に Yes は不可。"
+ },
+ {
+  "id": "p2_017",
+  "level": 600,
+  "category": "WH: Who",
+  "question": "Who's going to pick up the clients at the airport?",
+  "choices": [
+   "I think Tom volunteered.",
+   "The flight was comfortable.",
+   "Pick any one you like."
+  ],
+  "answer": 0,
+  "explanation": "Who → 人。I think ～ と人名を含む応答。pick の繰り返しはひっかけ。"
+ },
+ {
+  "id": "p2_018",
+  "level": 600,
+  "category": "WH: How much",
+  "question": "How much does it cost to ship this package?",
+  "choices": [
+   "It depends on the weight.",
+   "By express mail.",
+   "Very much, thank you."
+  ],
+  "answer": 0,
+  "explanation": "「場合による（It depends）」は WH 疑問文への万能な正解パターン。"
+ },
+ {
+  "id": "p2_019",
+  "level": 730,
+  "category": "WH: Why",
+  "question": "Why hasn't the shipment arrived yet?",
+  "choices": [
+   "There was a problem at customs.",
+   "Ship it by Friday.",
+   "Yes, it has."
+  ],
+  "answer": 0,
+  "explanation": "Why → 理由（税関で問題）。customs（税関）は TOEIC 頻出語。"
+ },
+ {
+  "id": "p2_020",
+  "level": 730,
+  "category": "提案",
+  "question": "Should we hire a caterer for the party?",
+  "choices": [
+   "The party was great.",
+   "Let's check the budget first.",
+   "Higher than last year."
+  ],
+  "answer": 1,
+  "explanation": "提案に対して「まず予算を確認しよう」と保留する応答。hire / higher は同音のひっかけ。"
+ },
+ {
+  "id": "p2_021",
+  "level": 730,
+  "category": "依頼",
+  "question": "Would you mind closing the window?",
+  "choices": [
+   "Not at all.",
+   "It's close to here.",
+   "Yes, it's a nice view."
+  ],
+  "answer": 0,
+  "explanation": "Would you mind ～ing? は「～するのは嫌ですか」→ Not at all（いいですよ）が承諾。"
+ },
+ {
+  "id": "p2_022",
+  "level": 600,
+  "category": "平叙文",
+  "question": "I'm afraid I'll be late for the meeting.",
+  "choices": [
+   "No problem, we'll wait for you.",
+   "It was a long meeting.",
+   "I'm not afraid of it."
+  ],
+  "answer": 0,
+  "explanation": "I'm afraid ～ は「残念ながら～」。afraid の繰り返しはひっかけ。"
+ },
+ {
+  "id": "p2_023",
+  "level": 860,
+  "category": "間接応答",
+  "question": "Are you attending the workshop on Thursday?",
+  "choices": [
+   "I have a client visit that day.",
+   "The shop is open on Thursdays.",
+   "Yes, he attended it."
+  ],
+  "answer": 0,
+  "explanation": "「その日は顧客訪問がある」= 行けない、という間接的な No。上級者でも落としやすい型。"
+ },
+ {
+  "id": "p2_024",
+  "level": 730,
+  "category": "選択疑問文",
+  "question": "Should I send the contract by mail or e-mail?",
+  "choices": [
+   "Whichever is faster.",
+   "Yes, please send it.",
+   "The contract was signed."
+  ],
+  "answer": 0,
+  "explanation": "選択疑問文に「どちらでも（Whichever / Either is fine）」は定番の正解。"
+ },
+ {
+  "id": "p2_025",
+  "level": 730,
+  "category": "WH: What",
+  "question": "What did you think of the new advertising campaign?",
+  "choices": [
+   "It's very eye-catching.",
+   "I think it's on Tuesday.",
+   "We'll advertise the job."
+  ],
+  "answer": 0,
+  "explanation": "What did you think of ～? → 感想を述べる。think / advertise の繰り返しはひっかけ。"
+ },
+ {
+  "id": "p2_026",
+  "level": 730,
+  "category": "WH: When",
+  "question": "When are you moving into your new office?",
+  "choices": [
+   "As soon as the painting is done.",
+   "It's a spacious office.",
+   "I moved the desk."
+  ],
+  "answer": 0,
+  "explanation": "When → 具体的な日時でなく「～したらすぐ」という条件で答えるパターン。"
+ },
+ {
+  "id": "p2_027",
+  "level": 730,
+  "category": "WH: How",
+  "question": "How did the presentation go?",
+  "choices": [
+   "Better than I expected.",
+   "I'll go by train.",
+   "On the third floor."
+  ],
+  "answer": 0,
+  "explanation": "How did ～ go? は「～はどうだった？」→ 評価で答える。go の多義性に注意。"
+ },
+ {
+  "id": "p2_028",
+  "level": 730,
+  "category": "WH: Where",
+  "question": "Where can I find the quarterly sales figures?",
+  "choices": [
+   "They're on the shared drive.",
+   "Sales went up this quarter.",
+   "A quarter past three."
+  ],
+  "answer": 0,
+  "explanation": "Where → 場所（共有ドライブ上）。quarter の多義（四半期 / 15分）ひっかけ。"
+ },
+ {
+  "id": "p2_029",
+  "level": 860,
+  "category": "否定疑問文",
+  "question": "Didn't Mr. Brown already approve the budget?",
+  "choices": [
+   "He's still reviewing it.",
+   "A larger budget.",
+   "Yes, I approve."
+  ],
+  "answer": 0,
+  "explanation": "「まだ検討中」= 承認していない、という間接的な No。"
+ },
+ {
+  "id": "p2_030",
+  "level": 860,
+  "category": "平叙文",
+  "question": "The client wants the designs by Monday.",
+  "choices": [
+   "Then we'll need to work this weekend.",
+   "I like the new design.",
+   "He signed on Monday."
+  ],
+  "answer": 0,
+  "explanation": "平叙文 → 状況を受けた次の行動を述べる応答。designs / design / signed の音ひっかけ。"
+ },
+ {
+  "id": "p2_031",
+  "level": 860,
+  "category": "間接応答",
+  "question": "Who's responsible for ordering office supplies?",
+  "choices": [
+   "There's a list on the bulletin board.",
+   "In the supply room.",
+   "Yes, I'm responsible."
+  ],
+  "answer": 0,
+  "explanation": "「掲示板にリストがある（それを見て）」型の間接応答。Who に Yes は不可。"
+ },
+ {
+  "id": "p2_032",
+  "level": 860,
+  "category": "提案",
+  "question": "Why don't you apply for the manager position?",
+  "choices": [
+   "I don't think I have enough experience.",
+   "Because the application was rejected.",
+   "The position is on the map."
+  ],
+  "answer": 0,
+  "explanation": "Why don't you ～? は提案。経験不足を理由にやんわり断る応答が自然。Because は罠。"
+ },
+ {
+  "id": "p2_033",
+  "level": 600,
+  "category": "Yes/No 疑問文",
+  "question": "Is there a pharmacy near here?",
+  "choices": [
+   "There's one across the street.",
+   "He's a pharmacist.",
+   "Here you are."
+  ],
+  "answer": 0,
+  "explanation": "Yes を省いて「通りの向かいに1軒ある」と情報で答える。pharmacy / pharmacist のひっかけ。"
+ },
+ {
+  "id": "p2_034",
+  "level": 400,
+  "category": "WH: What",
+  "question": "What's the weather like today?",
+  "choices": [
+   "It's sunny and warm.",
+   "I like it very much.",
+   "Whether you go or not."
+  ],
+  "answer": 0,
+  "explanation": "What's ～ like? は「～はどんな様子？」。like / weather(whether) の音ひっかけ。"
+ },
+ {
+  "id": "p2_035",
+  "level": 600,
+  "category": "WH: Which",
+  "question": "Which hotel are you staying at?",
+  "choices": [
+   "The one near the convention center.",
+   "For three nights.",
+   "Yes, I'm staying."
+  ],
+  "answer": 0,
+  "explanation": "Which → the one（～のもの）で答えるのが定番。"
+ },
+ {
+  "id": "p2_036",
+  "level": 600,
+  "category": "WH: How often",
+  "question": "How often do you visit the factory?",
+  "choices": [
+   "About twice a month.",
+   "It's a large factory.",
+   "For about an hour."
+  ],
+  "answer": 0,
+  "explanation": "How often → 頻度（twice a month）。How long（期間）との混同に注意。"
+ },
+ {
+  "id": "p2_037",
+  "level": 600,
+  "category": "WH: When",
+  "question": "When is the new branch scheduled to open?",
+  "choices": [
+   "Sometime in early September.",
+   "At the corner of Main Street.",
+   "Yes, it opens at nine."
+  ],
+  "answer": 0,
+  "explanation": "When → 時期。場所（Where の答え）や Yes/No は不可。"
+ },
+ {
+  "id": "p2_038",
+  "level": 600,
+  "category": "WH: Where",
+  "question": "Where should I put these boxes of paper?",
+  "choices": [
+   "Next to the copy machine is fine.",
+   "About fifty sheets each.",
+   "I'll put it on your schedule."
+  ],
+  "answer": 0,
+  "explanation": "Where → 場所。put の繰り返し（音のひっかけ）に注意。"
+ },
+ {
+  "id": "p2_039",
+  "level": 600,
+  "category": "WH: Who",
+  "question": "Who's going to lead the training session tomorrow?",
+  "choices": [
+   "Someone from the IT department.",
+   "It starts at ten.",
+   "In Conference Room B."
+  ],
+  "answer": 0,
+  "explanation": "Who → 人物。具体名でなく部署名で答える形も定番。"
+ },
+ {
+  "id": "p2_040",
+  "level": 730,
+  "category": "WH: Why",
+  "question": "Why was the shipment sent back to the warehouse?",
+  "choices": [
+   "The address on the label was wrong.",
+   "By express mail.",
+   "I'll ship it this afternoon."
+  ],
+  "answer": 0,
+  "explanation": "Why → 理由。Because を省略して理由だけ述べる応答が頻出。"
+ },
+ {
+  "id": "p2_041",
+  "level": 730,
+  "category": "WH: How",
+  "question": "How did the client react to our proposal?",
+  "choices": [
+   "She asked for a few more details.",
+   "By taxi, I think.",
+   "It's a reasonable price."
+  ],
+  "answer": 0,
+  "explanation": "How did ～ react → 反応。By taxi は「手段」の How への応答でひっかけ。"
+ },
+ {
+  "id": "p2_042",
+  "level": 730,
+  "category": "WH: What",
+  "question": "What time does the shuttle bus leave for the airport?",
+  "choices": [
+   "Every thirty minutes from the main entrance.",
+   "It takes about an hour.",
+   "Yes, I'm leaving tomorrow."
+  ],
+  "answer": 0,
+  "explanation": "What time → 時刻。「30 分ごと」と間接的に答える。所要時間は How long への答え。"
+ },
+ {
+  "id": "p2_043",
+  "level": 730,
+  "category": "WH: Which",
+  "question": "Which supplier offered the lowest price?",
+  "choices": [
+   "The one based in Osaka.",
+   "Prices went up last month.",
+   "I'll supply the drinks."
+  ],
+  "answer": 0,
+  "explanation": "Which → 選択。The one ～ で答える形が定番。supply の派生語の音のひっかけに注意。"
+ },
+ {
+  "id": "p2_044",
+  "level": 600,
+  "category": "WH: How much",
+  "question": "How much does it cost to rent a car for a week?",
+  "choices": [
+   "It depends on the size of the car.",
+   "About seven days.",
+   "Yes, I rented one."
+  ],
+  "answer": 0,
+  "explanation": "How much → 金額。「場合による」という間接応答が正解になる典型。"
+ },
+ {
+  "id": "p2_045",
+  "level": 730,
+  "category": "WH: How long",
+  "question": "How long have you worked in the sales department?",
+  "choices": [
+   "Since I joined the company.",
+   "On the third floor.",
+   "A long meeting."
+  ],
+  "answer": 0,
+  "explanation": "How long → 期間。Since ～ で答えられる。long の繰り返しはひっかけ。"
+ },
+ {
+  "id": "p2_046",
+  "level": 730,
+  "category": "Yes/No 疑問文",
+  "question": "Have you finished reviewing the budget report?",
+  "choices": [
+   "I'm still working on it.",
+   "The budget is limited.",
+   "She reported it yesterday."
+  ],
+  "answer": 0,
+  "explanation": "Yes/No を言わずに「まだ作業中」と答える間接応答。"
+ },
+ {
+  "id": "p2_047",
+  "level": 730,
+  "category": "Yes/No 疑問文",
+  "question": "Is the conference room available this afternoon?",
+  "choices": [
+   "The sales team booked it until four.",
+   "Yes, it's a large room.",
+   "In the afternoon session."
+  ],
+  "answer": 0,
+  "explanation": "予約状況を伝えて「使えない」ことを示す間接応答。Yes, it's a large room は質問とずれている。"
+ },
+ {
+  "id": "p2_048",
+  "level": 730,
+  "category": "否定疑問文",
+  "question": "Didn't you order more toner for the printer?",
+  "choices": [
+   "It should arrive on Thursday.",
+   "The printer is on the second floor.",
+   "No, I didn't print it."
+  ],
+  "answer": 0,
+  "explanation": "否定疑問文は普通の疑問文と同じに考える。「木曜に届く予定」＝注文済み。"
+ },
+ {
+  "id": "p2_049",
+  "level": 730,
+  "category": "否定疑問文",
+  "question": "Aren't we supposed to submit the forms today?",
+  "choices": [
+   "The deadline was extended to Monday.",
+   "Yes, it's a nice form.",
+   "I submitted my résumé."
+  ],
+  "answer": 0,
+  "explanation": "「締め切りが月曜に延びた」と事情を伝える応答。"
+ },
+ {
+  "id": "p2_050",
+  "level": 730,
+  "category": "付加疑問文",
+  "question": "You're attending the trade show next week, aren't you?",
+  "choices": [
+   "Only on the first day.",
+   "The show was great.",
+   "Yes, I traded it."
+  ],
+  "answer": 0,
+  "explanation": "付加疑問文も普通の Yes/No 疑問文として処理。「初日だけ」＝出席する。"
+ },
+ {
+  "id": "p2_051",
+  "level": 730,
+  "category": "選択疑問文",
+  "question": "Would you like the report printed, or should I e-mail it to you?",
+  "choices": [
+   "An electronic copy would be better.",
+   "Yes, I would.",
+   "It's a long report."
+  ],
+  "answer": 0,
+  "explanation": "選択疑問文に Yes/No では答えない。electronic copy＝メールで、という言い換え。"
+ },
+ {
+  "id": "p2_052",
+  "level": 730,
+  "category": "選択疑問文",
+  "question": "Should we hold the party indoors or outside?",
+  "choices": [
+   "Let's check the weather forecast first.",
+   "Yes, it was a great party.",
+   "At seven o'clock."
+  ],
+  "answer": 0,
+  "explanation": "どちらも選ばず「天気予報を確認してから」と保留する応答も正解になる。"
+ },
+ {
+  "id": "p2_053",
+  "level": 600,
+  "category": "依頼",
+  "question": "Could you help me move these chairs to the hall?",
+  "choices": [
+   "Sure, just give me a minute.",
+   "The hall is very large.",
+   "I moved here last year."
+  ],
+  "answer": 0,
+  "explanation": "依頼 → 承諾（Sure）。move の繰り返しはひっかけ。"
+ },
+ {
+  "id": "p2_054",
+  "level": 730,
+  "category": "依頼",
+  "question": "Would you mind covering my shift on Saturday?",
+  "choices": [
+   "Sorry, I have plans that day.",
+   "It's covered by insurance.",
+   "The store opens at nine."
+  ],
+  "answer": 0,
+  "explanation": "Would you mind ～ing? への断り。cover の別の意味（保険でカバー）のひっかけ。"
+ },
+ {
+  "id": "p2_055",
+  "level": 730,
+  "category": "提案",
+  "question": "Why don't we ask Ms. Garcia to join the project?",
+  "choices": [
+   "That's a great idea.",
+   "Because she was busy.",
+   "She joined last year."
+  ],
+  "answer": 0,
+  "explanation": "Why don't we ～? は理由ではなく提案。Because で始まる選択肢はひっかけ。"
+ },
+ {
+  "id": "p2_056",
+  "level": 730,
+  "category": "提案",
+  "question": "How about taking a short break before the next session?",
+  "choices": [
+   "I could use some coffee.",
+   "The session was broken.",
+   "About fifteen people."
+  ],
+  "answer": 0,
+  "explanation": "提案への同意を「コーヒーが飲みたい」と間接的に表す。"
+ },
+ {
+  "id": "p2_057",
+  "level": 860,
+  "category": "平叙文",
+  "question": "The printer on the third floor is out of order again.",
+  "choices": [
+   "I'll call the repair service.",
+   "Three copies, please.",
+   "The order was delivered."
+  ],
+  "answer": 0,
+  "explanation": "平叙文（問題の報告）には対応策で応じる。order の別の意味のひっかけ。"
+ },
+ {
+  "id": "p2_058",
+  "level": 860,
+  "category": "平叙文",
+  "question": "I can't find the file for the Henderson account.",
+  "choices": [
+   "Did you check the shared drive?",
+   "He opened an account.",
+   "It's a fine idea."
+  ],
+  "answer": 0,
+  "explanation": "困りごとに対して、確認場所を逆に質問で返す応答。"
+ },
+ {
+  "id": "p2_059",
+  "level": 860,
+  "category": "間接応答",
+  "question": "When will the new manager start?",
+  "choices": [
+   "Hasn't that been announced yet?",
+   "He managed it well.",
+   "At the start of the meeting."
+  ],
+  "answer": 0,
+  "explanation": "質問に質問で返す間接応答（自分も知らない）。start の繰り返しはひっかけ。"
+ },
+ {
+  "id": "p2_060",
+  "level": 860,
+  "category": "間接応答",
+  "question": "Who should I talk to about getting a new laptop?",
+  "choices": [
+   "Fill out a request on the IT site.",
+   "It's a lighter model.",
+   "I talked to him yesterday."
+  ],
+  "answer": 0,
+  "explanation": "人物ではなく「手続き」を答える間接応答。Who への答えが人名とは限らない。"
+ }
+]

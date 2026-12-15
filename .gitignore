@@ -1,0 +1,14 @@
+# dependencies / build output
+node_modules/
+web/dist/
+*.tsbuildinfo
+
+# local / editor / OS
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

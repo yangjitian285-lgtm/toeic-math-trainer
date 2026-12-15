@@ -1,0 +1,568 @@
+[
+ {
+  "id": "p7_01",
+  "level": 600,
+  "category": "シングル: お知らせ",
+  "passages": [
+   {
+    "title": "NOTICE: Riverside Public Library",
+    "text": "The library will be closed on Monday, October 9, for the installation of a new computer system. All online services, including e-book downloads and renewals, will remain available. Books due on October 9 may be returned on October 10 without a late fee. The library will reopen at 9 A.M. on Tuesday. We thank you for your understanding."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why will the library be closed?",
+    "choices": [
+     "For a holiday",
+     "For a staff meeting",
+     "For a system installation",
+     "For building repairs"
+    ],
+    "answer": 2,
+    "explanation": "for the installation of a new computer system."
+   },
+   {
+    "q": "What is indicated about books due on October 9?",
+    "choices": [
+     "They can be returned the next day without a fee.",
+     "They must be renewed online.",
+     "They will be charged a late fee.",
+     "They can be returned only by mail."
+    ],
+    "answer": 0,
+    "explanation": "may be returned on October 10 without a late fee → 翌日に無料で返却可。"
+   }
+  ]
+ },
+ {
+  "id": "p7_02",
+  "level": 730,
+  "category": "シングル: テキストメッセージ (意図問題)",
+  "passages": [
+   {
+    "title": "Text Message Chain",
+    "text": "Mika Sato (2:14 P.M.): Hi Ben, are you still at the client's office?\nBen Turner (2:15 P.M.): Just left. Heading back now. What's up?\nMika Sato (2:16 P.M.): The projector in Meeting Room A isn't working, and our presentation starts at 3:00.\nBen Turner (2:17 P.M.): There's a spare one in the cabinet behind my desk.\nMika Sato (2:18 P.M.): Found it. Thanks!\nBen Turner (2:19 P.M.): No problem. I should be there by 2:45."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What problem does Ms. Sato mention?",
+    "choices": [
+     "A client is late.",
+     "Some equipment is not working.",
+     "A room is double-booked.",
+     "A key is missing."
+    ],
+    "answer": 1,
+    "explanation": "The projector ... isn't working → 機器の不具合。projector → equipment の言い換え。"
+   },
+   {
+    "q": "At 2:18 P.M., what does Ms. Sato mean when she writes, \"Found it\"?",
+    "choices": [
+     "She located the spare projector.",
+     "She found the client's office.",
+     "She found the presentation file.",
+     "She found a new meeting room."
+    ],
+    "answer": 0,
+    "explanation": "直前の「予備（のプロジェクター）が棚にある」への返答 → 予備を見つけた。"
+   },
+   {
+    "q": "What will Mr. Turner probably do next?",
+    "choices": [
+     "Return to the office",
+     "Call the client",
+     "Buy a new projector",
+     "Cancel the presentation"
+    ],
+    "answer": 0,
+    "explanation": "Heading back now / I should be there by 2:45 → オフィスに戻る。"
+   }
+  ]
+ },
+ {
+  "id": "p7_03",
+  "level": 730,
+  "category": "シングル: 求人広告 (NOT 問題)",
+  "passages": [
+   {
+    "title": "Job Opening: Front Desk Supervisor",
+    "text": "Hillside Hotel is seeking a full-time Front Desk Supervisor.\nResponsibilities: overseeing a team of six receptionists; handling guest complaints; preparing weekly staff schedules.\nRequirements: at least three years of hotel experience, including one year in a supervisory role; fluency in English. Knowledge of a second language is a plus.\nBenefits include health insurance, free meals during shifts, and paid training.\nTo apply, send a résumé and cover letter to hr@hillsidehotel.com by April 30. Only candidates selected for an interview will be contacted."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is NOT mentioned as a responsibility of the position?",
+    "choices": [
+     "Supervising staff",
+     "Dealing with complaints",
+     "Making schedules",
+     "Ordering supplies"
+    ],
+    "answer": 3,
+    "explanation": "NOT 問題は選択肢を1つずつ本文と照合する。備品の発注は書かれていない。"
+   },
+   {
+    "q": "What is a requirement for the position?",
+    "choices": [
+     "Knowledge of a second language",
+     "Supervisory experience",
+     "A university degree",
+     "A driver's license"
+    ],
+    "answer": 1,
+    "explanation": "one year in a supervisory role が必須。第二言語は a plus（あれば尚可）なので必須ではない。"
+   },
+   {
+    "q": "What is indicated about applicants?",
+    "choices": [
+     "They must apply in person.",
+     "Not all of them will be contacted.",
+     "They must submit references.",
+     "They will receive paid training before the interview."
+    ],
+    "answer": 1,
+    "explanation": "Only candidates selected for an interview will be contacted → 全員に連絡が来るわけではない。"
+   }
+  ]
+ },
+ {
+  "id": "p7_04",
+  "level": 860,
+  "category": "シングル: 記事 (文挿入)",
+  "passages": [
+   {
+    "title": "Oakline Designs to Expand Factory",
+    "text": "GREENVILLE (May 2) — Local furniture maker Oakline Designs has announced plans to double the size of its factory on Harbor Road. The expansion, which is expected to be completed next year, will allow the company to meet growing demand from overseas customers. [1] Oakline, founded twelve years ago by brothers Mark and Luis Ortega, started as a small workshop producing handmade chairs. [2] Today it employs over 150 people and sells its products in more than twenty countries. \"Our success depends on the skills of our workers,\" said Mark Ortega. [3] The company plans to hire 80 new employees and will offer a training program for those without woodworking experience. [4]"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the article mainly about?",
+    "choices": [
+     "A company's expansion",
+     "A new furniture store",
+     "A change in leadership",
+     "A product recall"
+    ],
+    "answer": 0,
+    "explanation": "第1文 plans to double the size of its factory → 事業拡大。主旨は冒頭に。"
+   },
+   {
+    "q": "What is indicated about Oakline Designs?",
+    "choices": [
+     "It was started by two brothers.",
+     "It sells only in Greenville.",
+     "It is moving to a new city.",
+     "It makes only chairs."
+    ],
+    "answer": 0,
+    "explanation": "founded ... by brothers Mark and Luis Ortega."
+   },
+   {
+    "q": "What will the company offer new employees without experience?",
+    "choices": [
+     "Higher salaries",
+     "Training",
+     "Housing",
+     "Free furniture"
+    ],
+    "answer": 1,
+    "explanation": "a training program for those without woodworking experience."
+   },
+   {
+    "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Applications can be submitted through the company's Web site starting next month.\"",
+    "choices": [
+     "[1]",
+     "[2]",
+     "[3]",
+     "[4]"
+    ],
+    "answer": 3,
+    "explanation": "「応募は来月からウェブサイトで」→ 採用計画の文の直後 [4] が自然。"
+   }
+  ]
+ },
+ {
+  "id": "p7_05",
+  "level": 860,
+  "category": "ダブル: メール + 料金表 (クロスリファレンス)",
+  "passages": [
+   {
+    "title": "E-mail",
+    "text": "To: Karen Wells\nFrom: Ryan Brooks, Starlight Events\nDate: June 3\nSubject: Your conference package\n\nDear Ms. Wells,\nThank you for choosing Starlight Events for your company's annual conference. As discussed, the Standard Package includes the room rental, a projector, and coffee service. Since you mentioned that about 120 people will attend, I recommend upgrading to the Premium Package, which includes lunch and a larger hall. I have attached a price list for your reference. Please let me know your decision by June 10.\n\nBest regards,\nRyan Brooks"
+   },
+   {
+    "title": "Starlight Events: Conference Packages",
+    "text": "Basic: up to 50 guests (room, projector) — $800\nStandard: up to 100 guests (room, projector, coffee service) — $1,500\nPremium: up to 200 guests (large hall, projector, coffee service, lunch) — $3,200\nDeluxe: up to 300 guests (large hall, projector, coffee service, lunch, dinner) — $5,000"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why did Mr. Brooks write the e-mail?",
+    "choices": [
+     "To confirm a payment",
+     "To recommend a different package",
+     "To cancel a reservation",
+     "To announce a price increase"
+    ],
+    "answer": 1,
+    "explanation": "I recommend upgrading to the Premium Package."
+   },
+   {
+    "q": "What is suggested about the Standard Package?",
+    "choices": [
+     "It is too small for Ms. Wells's event.",
+     "It includes lunch.",
+     "It is no longer available.",
+     "It costs $800."
+    ],
+    "answer": 0,
+    "explanation": "クロスリファレンス。出席は約120人、料金表で Standard は up to 100 guests → 小さすぎる。"
+   },
+   {
+    "q": "How much will Ms. Wells pay if she accepts Mr. Brooks's recommendation?",
+    "choices": [
+     "$1,500",
+     "$3,200",
+     "$5,000",
+     "$800"
+    ],
+    "answer": 1,
+    "explanation": "推奨は Premium → 料金表で $3,200。2つの文書を組み合わせて解く。"
+   },
+   {
+    "q": "By when should Ms. Wells reply?",
+    "choices": [
+     "June 3",
+     "June 10",
+     "June 12",
+     "June 30"
+    ],
+    "answer": 1,
+    "explanation": "Please let me know your decision by June 10. June 3 はメールの日付（ひっかけ）。"
+   }
+  ]
+ },
+ {
+  "id": "p7_06",
+  "level": 600,
+  "category": "シングル: 請求書",
+  "passages": [
+   {
+    "title": "Lopez Auto Repair — Invoice #4471",
+    "text": "Customer: James Carter\nDate: September 14\n\nOil change ........................ $45\nBrake inspection ................. $30\nReplace front tires (2) .......... $180\nTotal ............................ $255\n\nPayment is due within 15 days. A 5% discount applies to payments made in cash."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What service is NOT listed on the invoice?",
+    "choices": [
+     "An oil change",
+     "A brake inspection",
+     "Tire replacement",
+     "A car wash"
+    ],
+    "answer": 3,
+    "explanation": "洗車 (car wash) の記載はない。"
+   },
+   {
+    "q": "How can Mr. Carter get a discount?",
+    "choices": [
+     "By paying in cash",
+     "By paying within 15 days",
+     "By using a coupon",
+     "By returning the old tires"
+    ],
+    "answer": 0,
+    "explanation": "A 5% discount applies to payments made in cash. 15日以内は支払期限であって割引条件ではない。"
+   }
+  ]
+ },
+ {
+  "id": "p7_07",
+  "level": 730,
+  "category": "シングル: オンラインチャット (意図問題)",
+  "passages": [
+   {
+    "title": "Online Chat",
+    "text": "Nadia Brooks [10:02 A.M.]: Hi, Owen. The client from Hartley Foods just called. They want to move tomorrow's meeting from 2 P.M. to 10 A.M.\nOwen Park [10:04 A.M.]: Tomorrow at 10? I'm presenting at the sales training then.\nNadia Brooks [10:05 A.M.]: I know. Could Lisa cover the presentation for you?\nOwen Park [10:07 A.M.]: She knows the material well. I'll ask her right away.\nNadia Brooks [10:08 A.M.]: Great. I'll confirm the new time with Hartley Foods and reserve the large meeting room.\nOwen Park [10:15 A.M.]: Lisa said yes. I'll send her my slides this afternoon."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why did Ms. Brooks contact Mr. Park?",
+    "choices": [
+     "To tell him about a schedule change",
+     "To ask him to prepare a contract",
+     "To invite him to a training session",
+     "To report a problem with a room"
+    ],
+    "answer": 0,
+    "explanation": "They want to move tomorrow's meeting from 2 P.M. to 10 A.M."
+   },
+   {
+    "q": "At 10:07 A.M., what does Mr. Park most likely mean when he writes, \"She knows the material well\"?",
+    "choices": [
+     "Lisa would be able to give the presentation.",
+     "Lisa has already seen the client's proposal.",
+     "Lisa should attend the client meeting.",
+     "Lisa wrote the training materials."
+    ],
+    "answer": 0,
+    "explanation": "意図問題。「Lisa が代わりに発表できるか」に対して「内容をよく知っている」→ 代役は可能、の意。"
+   },
+   {
+    "q": "What will Ms. Brooks do next?",
+    "choices": [
+     "Contact the client",
+     "Send some slides",
+     "Lead a training session",
+     "Call Lisa"
+    ],
+    "answer": 0,
+    "explanation": "I'll confirm the new time with Hartley Foods. スライドを送るのは Mr. Park。"
+   }
+  ]
+ },
+ {
+  "id": "p7_08",
+  "level": 730,
+  "category": "シングル: Eメール (NOT 問題)",
+  "passages": [
+   {
+    "title": "E-mail",
+    "text": "To: All Staff\nFrom: Facilities Department\nSubject: Parking lot repaving\nDate: August 12\n\nThe north parking lot will be repaved from August 19 to August 23. During this time, the lot will be closed to all vehicles. Employees who normally park there may use the south lot or the public garage on Pine Street. The garage usually charges $12 per day, but the company has arranged for employees to park there free of charge by showing their ID badges. Bicycle racks near the north entrance will not be affected. We apologize for the inconvenience and thank you for your understanding."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the e-mail?",
+    "choices": [
+     "To announce a temporary closure",
+     "To introduce a new parking fee",
+     "To request volunteers",
+     "To report a security problem"
+    ],
+    "answer": 0,
+    "explanation": "The north parking lot will be repaved ... closed to all vehicles."
+   },
+   {
+    "q": "What is NOT mentioned as an option for employees during the work?",
+    "choices": [
+     "Taking a company shuttle bus",
+     "Using the south lot",
+     "Parking in a public garage",
+     "Using the bicycle racks"
+    ],
+    "answer": 0,
+    "explanation": "NOT 問題は選択肢を 1 つずつ本文と照合。南駐車場・公共ガレージ・自転車置き場は言及あり、シャトルバスは言及なし。"
+   },
+   {
+    "q": "How can employees park in the garage without paying?",
+    "choices": [
+     "By showing an ID badge",
+     "By arriving before 8 A.M.",
+     "By registering online",
+     "By sharing a car"
+    ],
+    "answer": 0,
+    "explanation": "by showing their ID badges."
+   }
+  ]
+ },
+ {
+  "id": "p7_09",
+  "level": 860,
+  "category": "シングル: 記事 (文挿入・同義語)",
+  "passages": [
+   {
+    "title": "Clearwater Hotels Bets on Smaller Cities",
+    "text": "CLEARWATER (April 9) — Clearwater Hotels, which has long focused on luxury properties in major cities, announced yesterday that it will open twelve mid-priced hotels in smaller cities over the next three years. [1] Company president Elena Ruiz said the decision reflects a shift in how people travel. \"More of our guests are working remotely and staying longer in places they once only passed through,\" she explained. [2] Each new hotel will feature larger rooms with kitchens and dedicated work spaces. [3] Industry analysts have generally welcomed the plan, although some question whether the brand's upscale image will appeal to budget-conscious travelers. [4] The first hotel is scheduled to open in Lakeport next spring."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the article mainly about?",
+    "choices": [
+     "A hotel chain's new business strategy",
+     "The opening of a luxury hotel",
+     "A decline in tourism",
+     "A change of company president"
+    ],
+    "answer": 0,
+    "explanation": "冒頭文 will open twelve mid-priced hotels in smaller cities → 新しい事業戦略。"
+   },
+   {
+    "q": "The word \"reflects\" in the article is closest in meaning to",
+    "choices": [
+     "shows",
+     "returns",
+     "considers",
+     "copies"
+    ],
+    "answer": 0,
+    "explanation": "同義語問題。the decision reflects a shift ＝ 変化を「示している」→ shows。"
+   },
+   {
+    "q": "What concern do some analysts have?",
+    "choices": [
+     "Whether the brand will attract cost-conscious guests",
+     "Whether there are enough workers",
+     "Whether construction costs will rise",
+     "Whether the kitchens are large enough"
+    ],
+    "answer": 0,
+    "explanation": "some question whether the brand's upscale image will appeal to budget-conscious travelers. budget-conscious → cost-conscious の言い換え。"
+   },
+   {
+    "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"These features are designed with long-term guests in mind.\"",
+    "choices": [
+     "[1]",
+     "[2]",
+     "[3]",
+     "[4]"
+    ],
+    "answer": 2,
+    "explanation": "These features（これらの特徴）が指すのは直前の「キッチン付きの広い部屋・作業スペース」→ [3]。指示語は直前の内容を受ける。"
+   }
+  ]
+ },
+ {
+  "id": "p7_10",
+  "level": 860,
+  "category": "ダブル: 広告 + Eメール (クロスリファレンス)",
+  "passages": [
+   {
+    "title": "Advertisement",
+    "text": "Greenleaf Office Cleaning\nProfessional cleaning for offices of every size\n\nBasic Plan: Weekly cleaning of floors, desks, and restrooms — $300/month\nStandard Plan: Basic Plan + window cleaning once a month — $380/month\nPremium Plan: Standard Plan + carpet shampooing every three months — $450/month\n\nNew customers who sign a one-year contract receive their first month free. Call 555-0144 for a free on-site estimate."
+   },
+   {
+    "title": "E-mail",
+    "text": "To: info@greenleafcleaning.com\nFrom: Hiro Tanaka <htanaka@marlowdesign.com>\nDate: October 2\nSubject: Cleaning services\n\nHello,\n\nOur design studio recently moved to a larger office, and we are looking for a cleaning company. Our main concern is the carpets, since our new office is fully carpeted and we often have clients visiting. Windows are not a priority because they are cleaned by the building management. We are willing to sign a one-year contract if the price is right. Could someone visit us next week to give an estimate?\n\nBest regards,\nHiro Tanaka"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why did Mr. Tanaka write the e-mail?",
+    "choices": [
+     "To request an estimate",
+     "To complain about a service",
+     "To cancel a contract",
+     "To ask about job openings"
+    ],
+    "answer": 0,
+    "explanation": "Could someone visit us next week to give an estimate?"
+   },
+   {
+    "q": "What is indicated about Mr. Tanaka's company?",
+    "choices": [
+     "It recently relocated.",
+     "It cleans its own carpets.",
+     "It has a small office.",
+     "It rarely has visitors."
+    ],
+    "answer": 0,
+    "explanation": "recently moved to a larger office → relocated の言い換え。"
+   },
+   {
+    "q": "Which plan will Mr. Tanaka most likely choose?",
+    "choices": [
+     "The Premium Plan",
+     "The Standard Plan",
+     "The Basic Plan",
+     "A custom plan"
+    ],
+    "answer": 0,
+    "explanation": "クロスリファレンス。カーペットが最重要 → カーペット洗浄があるのは Premium Plan のみ。"
+   },
+   {
+    "q": "What will Mr. Tanaka's company most likely receive?",
+    "choices": [
+     "One month of free service",
+     "A discount on window cleaning",
+     "A free carpet",
+     "A ten percent discount"
+    ],
+    "answer": 0,
+    "explanation": "1 年契約に前向き（willing to sign a one-year contract）＋広告の「新規 1 年契約で初月無料」→ 2 文書の照合が必要。"
+   }
+  ]
+ },
+ {
+  "id": "p7_11",
+  "level": 860,
+  "category": "トリプル: お知らせ + 申込書 + Eメール",
+  "passages": [
+   {
+    "title": "Notice",
+    "text": "Riverside Business Association — Spring Networking Events\n\nThe Riverside Business Association invites members to join our spring networking events. All events take place from 6:00 to 8:00 P.M.\n\nMarch 14 — Marketing on a Small Budget (Harbor Hotel)\nApril 11 — Hiring Your First Employees (City Library, Room A)\nMay 9 — Exporting Made Simple (Harbor Hotel)\n\nThe fee is $20 per event for members and $35 for nonmembers. Members who register for all three events pay a reduced total of $50. Light refreshments will be served."
+   },
+   {
+    "title": "Registration Form",
+    "text": "Name: Grace Liu\nBusiness: Liu Ceramics\nMember: Yes\nEvents: ☑ March 14  ☐ April 11  ☑ May 9\nTotal paid: $40\nComments: I sell handmade ceramics and recently received inquiries from buyers in Canada."
+   },
+   {
+    "title": "E-mail",
+    "text": "To: Grace Liu\nFrom: Riverside Business Association\nDate: April 2\nSubject: Event update\n\nDear Ms. Liu,\n\nThank you for registering for our spring events. Please note that, because of high demand, the May 9 event has been moved to a larger venue, the Riverside Convention Center. The time remains the same. Also, if you would like to add the April 11 event, we can apply the all-events rate, so you would only need to pay the difference.\n\nBest regards,\nMember Services"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the purpose of the notice?",
+    "choices": [
+     "To announce a series of events",
+     "To recruit new staff",
+     "To advertise a hotel",
+     "To report survey results"
+    ],
+    "answer": 0,
+    "explanation": "invites members to join our spring networking events."
+   },
+   {
+    "q": "Why did Ms. Liu most likely register for the May 9 event?",
+    "choices": [
+     "She is interested in selling products abroad.",
+     "She plans to hire employees.",
+     "She wants to reduce her marketing costs.",
+     "She works at the Harbor Hotel."
+    ],
+    "answer": 0,
+    "explanation": "申込書の「カナダのバイヤーから問い合わせ」＋お知らせの May 9 = Exporting Made Simple（輸出）→ 海外販売に関心。2 文書の照合。"
+   },
+   {
+    "q": "What has changed about the May 9 event?",
+    "choices": [
+     "The location",
+     "The time",
+     "The fee",
+     "The topic"
+    ],
+    "answer": 0,
+    "explanation": "moved to a larger venue ... The time remains the same."
+   },
+   {
+    "q": "How much more would Ms. Liu need to pay to attend the April 11 event?",
+    "choices": [
+     "$10",
+     "$15",
+     "$20",
+     "$35"
+    ],
+    "answer": 0,
+    "explanation": "トリプルの計算問題。全 3 回の会員料金 $50 − 支払済 $40 = $10。通常料金 $20 はひっかけ。"
+   },
+   {
+    "q": "Where will the event on hiring take place?",
+    "choices": [
+     "At the City Library",
+     "At the Harbor Hotel",
+     "At the Riverside Convention Center",
+     "At Liu Ceramics"
+    ],
+    "answer": 0,
+    "explanation": "April 11 — Hiring Your First Employees (City Library, Room A). 会場変更は May 9 のみ。"
+   }
+  ]
+ }
+]

@@ -1,0 +1,876 @@
+id,word,pos,meaning,level,example
+v0001,available,形,利用できる・手が空いている,400,Is the meeting room available this afternoon?
+v0002,reserve,動,予約する・確保する,400,I'd like to reserve a table for four at seven.
+v0003,receipt,名,領収書・受領,400,Please keep the receipt for your records.
+v0004,purchase,動,購入する,400,Customers can purchase tickets online.
+v0005,deliver,動,配達する・届ける,400,The package will be delivered by Friday.
+v0006,employee,名,従業員,400,All employees must wear their ID badges.
+v0007,customer,名,顧客・客,400,The store offers a discount to regular customers.
+v0008,department,名,部署・売り場,400,She works in the accounting department.
+v0009,schedule,名,予定・日程表,400,The schedule for the conference has changed.
+v0010,repair,動,修理する,400,A technician came to repair the copier.
+v0011,order,動,注文する,400,We ordered new chairs for the lobby.
+v0012,colleague,名,同僚,400,I went to lunch with a colleague.
+v0013,meeting,名,会議・打ち合わせ,400,The meeting will start at ten o'clock.
+v0014,cancel,動,取り消す・中止する,400,The flight was canceled due to bad weather.
+v0015,price,名,価格・値段,400,The price includes tax and delivery.
+v0016,discount,名,割引,400,Members receive a ten percent discount.
+v0017,return,動,返品する・戻る,400,You can return the item within thirty days.
+v0018,arrive,動,到着する,400,The train arrived ten minutes late.
+v0019,hire,動,雇う,400,The company plans to hire five new engineers.
+v0020,salary,名,給料,400,The position offers a competitive salary.
+v0021,office,名,事務所・会社,400,Our office is on the third floor.
+v0022,report,名,報告書,400,Please submit the report by Monday.
+v0023,document,名,書類・文書,400,Sign the document and return it to me.
+v0024,customer service,名,顧客サービス・顧客窓口,400,Call customer service if you have any questions.
+v0025,check,動,確認する・調べる,400,Let me check the schedule for next week.
+v0026,borrow,動,借りる,400,Can I borrow your pen for a moment?
+v0027,lend,動,貸す,400,The bank agreed to lend us the money.
+v0028,ticket,名,切符・チケット,400,I bought two tickets for the concert.
+v0029,floor,名,床・階,400,The restrooms are on the second floor.
+v0030,traffic,名,交通・交通量,400,Heavy traffic delayed the bus.
+v0031,weather,名,天気・天候,400,The outdoor event depends on the weather.
+v0032,factory,名,工場,400,The factory produces auto parts.
+v0033,quickly,副,速く・すぐに,400,Please reply as quickly as possible.
+v0034,usually,副,ふだんは・通常,400,I usually take the train to work.
+v0035,carefully,副,注意深く・慎重に,400,Read the instructions carefully.
+v0036,busy,形,忙しい・混雑した,400,The restaurant is busy at lunchtime.
+v0037,expensive,形,高価な,400,The hotel was too expensive for our budget.
+v0038,free,形,無料の・暇な,400,Admission to the museum is free on Sundays.
+v0039,library,名,図書館,400,The library is closed on holidays.
+v0040,invite,動,招待する,400,We invited all our clients to the party.
+v0041,visitor,名,訪問者・来客,400,Visitors must sign in at the front desk.
+v0042,prepare,動,準備する,400,She is preparing a presentation for tomorrow.
+v0043,explain,動,説明する,400,Could you explain how this machine works?
+v0044,decide,動,決める・決定する,400,We decided to move the meeting to Thursday.
+v0045,improve,動,改善する・向上させる,400,The new software improved our efficiency.
+v0046,increase,動,増える・増やす,400,Sales increased by fifteen percent.
+v0047,decrease,動,減る・減らす,400,The number of visitors decreased last month.
+v0048,product,名,製品・商品,400,The company launched a new product.
+v0049,information,名,情報,400,For more information visit our website.
+v0050,parking lot,名,駐車場,400,The parking lot is behind the building.
+v0051,package,名,小包・荷物,400,A package arrived for you this morning.
+v0052,store,名,店,400,The store opens at nine every morning.
+v0053,manager,名,管理者・部長,400,The manager approved my vacation request.
+v0054,travel,動,旅行する・移動する,400,He travels to Osaka every month on business.
+v0055,ready,形,準備ができた,400,Your order is ready for pickup.
+v0056,early,副,早く,400,Please arrive early to find a seat.
+v0057,late,形,遅れた・遅い,400,Sorry I'm late. The bus didn't come.
+v0058,near,前,～の近くに,400,There's a bank near the station.
+v0059,during,前,～の間に,400,Please turn off your phone during the movie.
+v0060,until,前,～までずっと,400,The store is open until nine p.m.
+v0061,agenda,名,議題・議事日程,600,The first item on the agenda is the budget.
+v0062,invoice,名,請求書・送り状,600,We will send the invoice at the end of the month.
+v0063,applicant,名,応募者・志願者,600,More than fifty applicants applied for the job.
+v0064,candidate,名,候補者,600,The ideal candidate has sales experience.
+v0065,qualified,形,資格のある・適任の,600,We are looking for qualified engineers.
+v0066,submit,動,提出する,600,Please submit your application by May 1.
+v0067,attend,動,出席する・参加する,600,About two hundred people attended the seminar.
+v0068,confirm,動,確認する・確定する,600,Please confirm your reservation by e-mail.
+v0069,postpone,動,延期する,600,The meeting has been postponed until next week.
+v0070,inquiry,名,問い合わせ,600,Thank you for your inquiry about our services.
+v0071,refund,名,払い戻し・返金,600,You can get a full refund within two weeks.
+v0072,replace,動,取り替える・後任になる,600,We need to replace the old printer.
+v0073,supply,名,供給・備品,600,Office supplies are kept in the storage room.
+v0074,supplier,名,供給業者・納入業者,600,We changed suppliers to reduce costs.
+v0075,estimate,名,見積もり・推定,600,The contractor gave us an estimate for the repairs.
+v0076,budget,名,予算,600,The project is within budget.
+v0077,expense,名,費用・経費,600,Travel expenses will be reimbursed.
+v0078,policy,名,方針・規定・保険証券,600,Our return policy allows exchanges within 30 days.
+v0079,regulation,名,規則・規制,600,All staff must follow the safety regulations.
+v0080,announce,動,発表する・知らせる,600,The company announced its annual results.
+v0081,launch,動,発売する・開始する,600,The firm will launch a new line of laptops.
+v0082,expand,動,拡大する・拡張する,600,The restaurant plans to expand its menu.
+v0083,merger,名,合併,600,The merger of the two banks was approved.
+v0084,branch,名,支店・支社,600,The bank opened a new branch downtown.
+v0085,headquarters,名,本社・本部,600,Our headquarters are located in Tokyo.
+v0086,personnel,名,人事部・職員,600,Contact personnel about your benefits.
+v0088,assign,動,割り当てる・任命する,600,She was assigned to the marketing team.
+v0089,deadline,名,締め切り,600,The deadline for the proposal is Friday.
+v0090,proposal,名,提案・提案書,600,The board accepted our proposal.
+v0091,contract,名,契約・契約書,600,Both parties signed the contract yesterday.
+v0092,negotiate,動,交渉する,600,We negotiated a lower price with the vendor.
+v0093,client,名,依頼人・取引先,600,We are meeting an important client today.
+v0094,shipment,名,発送・積み荷,600,The shipment was delayed at customs.
+v0095,warehouse,名,倉庫,600,The goods are stored in a warehouse near the port.
+v0096,inventory,名,在庫・在庫目録,600,We check the inventory every month.
+v0097,stock,名,在庫・株,600,This item is currently out of stock.
+v0098,complimentary,形,無料の・称賛の,600,Guests receive a complimentary breakfast.
+v0099,brochure,名,パンフレット,600,Please take a brochure at the entrance.
+v0100,register,動,登録する・記録する,600,You must register for the workshop in advance.
+v0101,registration,名,登録・申し込み,600,Registration closes on June 10.
+v0102,participant,名,参加者,600,Each participant will receive a certificate.
+v0103,venue,名,会場・開催地,600,The venue for the conference has been changed.
+v0104,itinerary,名,旅程表,600,I've attached a copy of your travel itinerary.
+v0105,accommodation,名,宿泊施設,600,The fee includes meals and accommodation.
+v0106,commute,動,通勤する,600,She commutes to work by bicycle.
+v0107,relocate,動,移転する・転勤させる,600,The company will relocate its office next year.
+v0108,renovate,動,改装する・改修する,600,The lobby is being renovated.
+v0109,maintenance,名,保守・整備,600,The elevator is closed for maintenance.
+v0110,equipment,名,機器・設備,600,All equipment must be checked before use.
+v0111,install,動,設置する・導入する,600,New air conditioners were installed last week.
+v0112,instruction,名,指示・説明書,600,Follow the instructions on the screen.
+v0113,manual,名,説明書・手引き,600,Read the user manual before operating the machine.
+v0114,feature,名,特徴・機能,600,The new phone has many useful features.
+v0115,promote,動,昇進させる・販売促進する,600,He was promoted to sales manager.
+v0116,promotion,名,昇進・販売促進,600,She received a promotion last month.
+v0117,retire,動,退職する・引退する,600,Mr. Lee will retire at the end of the year.
+v0118,resign,動,辞職する,600,She resigned to start her own business.
+v0119,recruit,動,採用する・募集する,600,We are recruiting staff for our new store.
+v0120,reference,名,推薦状・照会・参照,600,Please provide two professional references.
+v0121,résumé,名,履歴書,600,Send your résumé and cover letter to HR.
+v0122,interview,名,面接,600,The interview is scheduled for 2 p.m.
+v0123,experience,名,経験,600,Applicants must have three years of experience.
+v0124,responsible,形,責任がある・担当している,600,He is responsible for customer accounts.
+v0125,responsibility,名,責任・職務,600,Training new staff is one of her responsibilities.
+v0126,department store,名,百貨店,600,The department store is having a sale.
+v0127,revenue,名,収益・歳入,600,Annual revenue rose by eight percent.
+v0128,profit,名,利益,600,The company made a large profit this year.
+v0129,decline,動,減少する・断る,600,Sales declined in the second quarter.
+v0130,quarter,名,四半期・4分の1,600,Profits rose in the third quarter.
+v0131,annual,形,年次の・毎年の,600,The annual meeting will be held in March.
+v0132,quarterly,形,四半期ごとの,600,The quarterly report is due next week.
+v0133,figure,名,数字・人物・図,600,The sales figures look promising.
+v0134,survey,名,調査・アンケート,600,We conducted a survey of our customers.
+v0135,feedback,名,意見・反応,600,We welcome your feedback on our service.
+v0136,complaint,名,苦情・不満,600,We received several complaints about the noise.
+v0137,satisfied,形,満足した,600,Most customers were satisfied with the product.
+v0138,request,名,依頼・要望,600,We received your request for a catalog.
+v0139,require,動,必要とする・要求する,600,This job requires good communication skills.
+v0140,requirement,名,必要条件・要件,600,Fluency in English is a requirement for the post.
+v0141,approve,動,承認する,600,The manager approved the budget.
+v0142,permission,名,許可,600,You need permission to enter this area.
+v0143,access,名,利用・接近・アクセス,600,Employees have access to the gym.
+v0145,convenient,形,便利な・都合のよい,600,What time is convenient for you?
+v0146,directly,副,直接に,600,Please contact me directly.
+v0147,immediately,副,直ちに・すぐに,600,Please report any problems immediately.
+v0148,currently,副,現在・目下,600,We are currently hiring part-time staff.
+v0149,recently,副,最近,600,The company recently opened a store in Seoul.
+v0150,approximately,副,おおよそ・約,600,The trip takes approximately two hours.
+v0151,fully,副,完全に・十分に,600,The hotel is fully booked.
+v0153,tenant,名,賃借人・テナント,600,The tenants complained about the heating.
+v0154,property,名,不動産・所有物,600,The property is for sale.
+v0155,lease,名,賃貸借契約,600,We signed a five-year lease on the office.
+v0156,utility,名,公共料金・(電気ガス水道),600,Rent includes utilities.
+v0157,vehicle,名,乗り物・車両,600,Please do not leave your vehicle here.
+v0158,fare,名,運賃,600,Bus fares will rise next month.
+v0159,passenger,名,乗客,600,Passengers should keep their tickets.
+v0160,board,動,乗り込む・搭乗する,600,Passengers may now board the plane.
+v0161,depart,動,出発する,600,The train departs at 8:15.
+v0162,destination,名,目的地・行き先,600,We arrived at our destination on time.
+v0163,delay,名,遅れ・遅延,600,We apologize for the delay.
+v0164,cuisine,名,料理・料理法,600,The restaurant serves Italian cuisine.
+v0165,beverage,名,飲み物,600,Food and beverages are not allowed inside.
+v0166,catering,名,仕出し・ケータリング,600,The catering company will provide lunch.
+v0167,occupation,名,職業,600,Please write your name and occupation.
+v0168,workshop,名,研修会・作業場,600,She led a workshop on time management.
+v0169,session,名,(講習などの)時間・会合,600,The training session lasts three hours.
+v0170,presentation,名,発表・プレゼン,600,His presentation was very clear.
+v0171,demonstrate,動,実演する・証明する,600,The salesperson demonstrated the new vacuum.
+v0172,attach,動,添付する・取り付ける,600,I have attached the file to this e-mail.
+v0173,forward,動,転送する,600,Could you forward me his e-mail?
+v0174,notify,動,通知する,600,We will notify you when your order ships.
+v0175,remind,動,思い出させる,600,This is to remind you of tomorrow's meeting.
+v0176,reminder,名,督促状・注意喚起,600,I sent a reminder to all participants.
+v0177,update,名,最新情報・更新,600,Here is an update on the project.
+v0178,upcoming,形,今度の・近づいている,600,Please read the notice about the upcoming event.
+v0179,previous,形,以前の・前の,600,The previous owner sold the shop last year.
+v0180,current,形,現在の,600,What is your current address?
+v0181,mandatory,形,義務的な・必須の,730,Attendance at the safety training is mandatory.
+v0182,comply,動,従う・準拠する,730,All products must comply with safety standards.
+v0183,compliance,名,(法令)順守,730,The company ensures compliance with the law.
+v0184,reimburse,動,払い戻す・弁済する,730,We will reimburse you for travel expenses.
+v0185,allocate,動,割り当てる・配分する,730,The funds were allocated to research.
+v0186,implement,動,実行する・導入する,730,The new policy will be implemented next month.
+v0187,evaluate,動,評価する,730,Managers evaluate employees once a year.
+v0188,assess,動,査定する・評価する,730,An expert will assess the damage.
+v0189,acquire,動,取得する・買収する,730,The firm acquired a small software company.
+v0190,acquisition,名,買収・獲得,730,The acquisition was completed in May.
+v0191,subsidiary,名,子会社,730,The subsidiary is based in Singapore.
+v0192,enterprise,名,企業・事業,730,Small enterprises need government support.
+v0193,stakeholder,名,利害関係者,730,The plan was shared with all stakeholders.
+v0194,shareholder,名,株主,730,The shareholders' meeting is held every June.
+v0195,dividend,名,配当金,730,The company raised its dividend.
+v0196,fiscal,形,会計の・財政の,730,The fiscal year ends in March.
+v0197,audit,名,監査,730,An external audit will take place next week.
+v0198,accounting,名,会計・経理,730,She has a degree in accounting.
+v0199,balance,名,残高・均衡,730,Please pay the remaining balance by Friday.
+v0200,deposit,名,保証金・預金・手付金,730,A deposit of $100 is required to reserve a room.
+v0201,installment,名,分割払いの1回分,730,You can pay in twelve monthly installments.
+v0202,overdue,形,期限切れの・未払いの,730,Your payment is two weeks overdue.
+v0203,outstanding,形,未払いの・傑出した,730,Please settle the outstanding bill.
+v0204,warranty,名,保証・保証書,730,The camera comes with a two-year warranty.
+v0205,defective,形,欠陥のある,730,Defective items will be replaced free of charge.
+v0206,malfunction,名,故障・不具合,730,The delay was caused by an equipment malfunction.
+v0207,durable,形,耐久性のある・丈夫な,730,These bags are made of durable material.
+v0208,affordable,形,手ごろな価格の,730,We offer affordable housing for students.
+v0209,reasonable,形,妥当な・手ごろな,730,The prices at the café are reasonable.
+v0210,competitive,形,競争力のある・競争の激しい,730,We offer competitive prices.
+v0211,competitor,名,競合他社・競争相手,730,Our competitor lowered its prices.
+v0212,market share,名,市場占有率,730,The company increased its market share.
+v0213,consumer,名,消費者,730,Consumer demand for electric cars is rising.
+v0214,demand,名,需要・要求,730,Demand for the product exceeded supply.
+v0215,exceed,動,超える・上回る,730,Sales exceeded our expectations.
+v0216,anticipate,動,予期する・見込む,730,We anticipate strong growth next year.
+v0217,projection,名,予測・見積もり,730,Sales projections for next year are positive.
+v0218,forecast,名,予報・予測,730,The weather forecast calls for rain.
+v0219,substantial,形,相当な・かなりの,730,There was a substantial increase in costs.
+v0220,significant,形,重要な・著しい,730,The new system brought significant savings.
+v0221,considerable,形,かなりの・相当な,730,The project required considerable effort.
+v0222,sufficient,形,十分な,730,We don't have sufficient funds for the project.
+v0223,adequate,形,適切な・十分な,730,Make sure there is adequate lighting.
+v0224,eligible,形,資格のある・適格な,730,Full-time employees are eligible for the bonus.
+v0225,entitled,形,資格[権利]がある,730,You are entitled to a free upgrade.
+v0226,benefit,名,利益・手当・福利厚生,730,The job offers excellent benefits.
+v0227,incentive,名,奨励金・動機,730,Employees receive incentives for good performance.
+v0228,compensation,名,報酬・補償,730,The compensation package includes a car.
+v0229,premises,名,敷地・構内,730,Smoking is not allowed on the premises.
+v0230,facility,名,施設・設備,730,The hotel has excellent sports facilities.
+v0231,adjacent,形,隣接した,730,The parking lot is adjacent to the station.
+v0232,spacious,形,広々とした,730,The apartment has a spacious living room.
+v0233,vacant,形,空いている・欠員の,730,The office on the fifth floor is vacant.
+v0234,vacancy,名,空室・欠員,730,The hotel has no vacancies this weekend.
+v0235,occupancy,名,占有・入居率,730,Hotel occupancy rose during the festival.
+v0236,expedite,動,迅速に処理する,730,Can you expedite the delivery?
+v0237,dispatch,動,発送する・派遣する,730,The order was dispatched this morning.
+v0238,courier,名,宅配業者・配達人,730,The documents will be sent by courier.
+v0239,fragile,形,壊れやすい,730,Please handle this fragile package with care.
+v0240,perishable,形,腐りやすい,730,Perishable goods must be kept cold.
+v0241,procurement,名,調達,730,She works in the procurement department.
+v0242,vendor,名,販売業者・売り手,730,We compared prices from several vendors.
+v0243,bid,名,入札・付け値,730,Three companies submitted bids for the project.
+v0244,tentative,形,仮の・暫定的な,730,This is only a tentative schedule.
+v0245,preliminary,形,予備の・準備の,730,The preliminary results look good.
+v0246,draft,名,草稿・下書き,730,Please review the draft of the contract.
+v0247,revise,動,修正する・改訂する,730,We revised the plan based on your comments.
+v0248,amend,動,修正する・改正する,730,The contract was amended to include a new clause.
+v0249,clause,名,条項,730,Please read clause 5 carefully.
+v0250,terms,名,条件・条項,730,Read the terms and conditions before signing.
+v0251,obligation,名,義務,730,You are under no obligation to buy.
+v0252,liable,形,責任がある・～しがちな,730,The company is not liable for lost items.
+v0253,authorize,動,権限を与える・許可する,730,Only managers can authorize refunds.
+v0254,authorization,名,許可・認可,730,You need authorization to access these files.
+v0255,confidential,形,機密の,730,This information is strictly confidential.
+v0256,disclose,動,公開する・明らかにする,730,The company did not disclose the price.
+v0257,commence,動,開始する,730,Construction will commence in April.
+v0258,conclude,動,終える・結論を下す,730,The meeting concluded at five.
+v0259,adjourn,動,休会する・延期する,730,The meeting was adjourned until Monday.
+v0260,convene,動,招集する・集まる,730,The committee will convene next week.
+v0261,unanimous,形,満場一致の,730,The decision was unanimous.
+v0262,endorse,動,支持する・推奨する,730,The plan was endorsed by the board.
+v0263,feasible,形,実行可能な,730,The engineers say the plan is feasible.
+v0264,viable,形,実行可能な・存続可能な,730,We need a viable alternative.
+v0265,streamline,動,合理化する・効率化する,730,We streamlined the ordering process.
+v0266,enhance,動,高める・強化する,730,The training will enhance your skills.
+v0267,optimize,動,最適化する,730,We optimized the website for mobile devices.
+v0268,consolidate,動,統合する・強化する,730,The two departments were consolidated.
+v0269,diversify,動,多様化する,730,The company plans to diversify its products.
+v0270,collaborate,動,協力する・共同で行う,730,The two firms collaborated on the project.
+v0271,collaboration,名,協力・共同作業,730,This book is a collaboration between two authors.
+v0272,coordinate,動,調整する・まとめる,730,She coordinates the training programs.
+v0273,oversee,動,監督する,730,He oversees the construction project.
+v0274,supervise,動,監督する・管理する,730,She supervises a team of ten.
+v0275,delegate,動,委任する,730,A good manager knows how to delegate tasks.
+v0276,prioritize,動,優先順位をつける,730,You need to prioritize your tasks.
+v0277,accommodate,動,収容する・対応する,730,The hall can accommodate 500 people.
+v0278,admission,名,入場(料)・入学,730,Admission is free for children under six.
+v0279,patron,名,常連客・後援者,730,Library patrons must return books on time.
+v0280,patronage,名,ひいき・愛顧,730,Thank you for your continued patronage.
+v0281,commend,動,称賛する,860,The manager commended her for her hard work.
+v0282,exemplary,形,模範的な,860,He received an award for exemplary service.
+v0283,meticulous,形,細心の・綿密な,860,She is meticulous about details.
+v0284,diligent,形,勤勉な,860,He is a diligent worker.
+v0285,proficient,形,熟達した,860,Applicants must be proficient in Spanish.
+v0286,adept,形,熟練した・巧みな,860,She is adept at handling difficult clients.
+v0287,versatile,形,多才な・用途の広い,860,This versatile tool can be used for many tasks.
+v0288,prospective,形,見込みのある・将来の,860,We sent brochures to prospective customers.
+v0289,inaugural,形,最初の・就任の,860,The inaugural meeting was held in May.
+v0290,consecutive,形,連続した,860,Sales have risen for five consecutive years.
+v0291,imperative,形,必須の・極めて重要な,860,It is imperative that we finish on time.
+v0292,stringent,形,厳しい・厳格な,860,The factory has stringent safety rules.
+v0293,provisional,形,暫定的な・仮の,860,You will receive a provisional license.
+v0294,discrepancy,名,食い違い・不一致,860,There is a discrepancy between the two reports.
+v0295,contingency,名,不測の事態,860,We need a contingency plan.
+v0296,surplus,名,余剰・黒字,860,The government reported a budget surplus.
+v0297,deficit,名,赤字・不足,860,The company is running a deficit.
+v0298,liability,名,(法的)責任・負債,860,The firm accepted liability for the accident.
+v0299,remittance,名,送金,860,Please send your remittance by the end of the month.
+v0300,reimbursement,名,払い戻し・返済,860,Submit receipts to receive reimbursement.
+v0301,expenditure,名,支出・経費,860,The government cut its expenditure on roads.
+v0302,appraisal,名,査定・評価,860,Performance appraisals are held every April.
+v0303,tenure,名,在職期間,860,During his tenure the company doubled in size.
+v0304,successor,名,後継者,860,The board named his successor.
+v0305,predecessor,名,前任者,860,She is more experienced than her predecessor.
+v0306,attrition,名,(自然)減員・離職,860,The company reduced staff through attrition.
+v0307,turnover,名,離職率・売上高,860,Staff turnover has decreased this year.
+v0308,lucrative,形,もうかる・利益の多い,860,They signed a lucrative contract.
+v0309,solicit,動,求める・懇願する,860,We are soliciting suggestions from employees.
+v0310,waive,動,(権利・料金を)免除する,860,The bank waived the annual fee.
+v0311,rectify,動,是正する・修正する,860,We will rectify the error immediately.
+v0312,alleviate,動,緩和する・軽減する,860,The new road will alleviate traffic congestion.
+v0313,mitigate,動,和らげる・軽減する,860,Steps were taken to mitigate the risk.
+v0314,curtail,動,削減する・切り詰める,860,The firm curtailed its spending.
+v0315,augment,動,増加させる・増強する,860,He took a second job to augment his income.
+v0316,bolster,動,強化する・支える,860,The new products bolstered sales.
+v0317,reconcile,動,(帳尻を)合わせる・和解させる,860,Please reconcile the accounts by Friday.
+v0318,disburse,動,支払う・支出する,860,Funds will be disbursed next month.
+v0319,adhere,動,従う・固守する,860,All staff must adhere to the dress code.
+v0320,stipulate,動,規定する・明記する,860,The contract stipulates a delivery date.
+v0321,itemize,動,項目別にする,860,Please itemize the expenses on the form.
+v0322,tally,動,集計する・合致する,860,The figures do not tally.
+v0323,inclement,形,(天候が)荒れ模様の,860,The event was canceled due to inclement weather.
+v0324,amenity,名,(生活の)便利な設備,860,The hotel offers many amenities.
+v0325,refurbish,動,改装する・一新する,860,The rooms have been refurbished.
+v0326,inaugurate,動,開始する・就任させる,860,The new line was inaugurated last month.
+v0327,precaution,名,予防措置・用心,860,Take precautions against fire.
+v0328,aptitude,名,適性・才能,860,She has an aptitude for languages.
+v0330,in accordance with,前,～に従って,860,The fees are set in accordance with the law.
+v0331,notwithstanding,前,～にもかかわらず,860,Notwithstanding the delay the project succeeded.
+v0332,pending,形,未決定の・保留中の,860,The decision is pending approval.
+v0333,henceforth,副,今後は,860,Henceforth all reports must be submitted online.
+v0334,promptly,副,即座に・時間通りに,730,The meeting will begin promptly at nine.
+v0335,tentatively,副,仮に・暫定的に,730,The launch is tentatively scheduled for May.
+v0336,temporarily,副,一時的に,730,The store is temporarily closed.
+v0337,exclusively,副,独占的に・もっぱら,730,This offer is available exclusively to members.
+v0338,primarily,副,主に,730,The software is used primarily by designers.
+v0339,subsequently,副,その後・続いて,730,He joined the firm in 2010 and was subsequently promoted.
+v0340,thoroughly,副,徹底的に,730,The room was thoroughly cleaned.
+v0341,accordingly,副,それに応じて・したがって,730,Prices changed and we adjusted our budget accordingly.
+v0342,nearly,副,ほとんど・ほぼ,600,The project is nearly finished.
+v0343,shortly,副,まもなく,600,The bus will arrive shortly.
+v0344,regularly,副,定期的に,600,The machines are regularly inspected.
+v0345,unfortunately,副,あいにく・残念ながら,600,Unfortunately the item is sold out.
+v0346,therefore,副,したがって,600,The road is closed. Therefore we must take another route.
+v0347,however,副,しかしながら,600,The plan is good. However it is too expensive.
+v0348,despite,前,～にもかかわらず,600,Despite the rain the event was a success.
+v0349,regarding,前,～に関して,600,I'm writing regarding your recent order.
+v0350,prior to,前,～より前に,730,Please arrive 15 minutes prior to the start.
+v0351,due to,前,～が原因で,600,The flight was delayed due to fog.
+v0352,according to,前,～によれば,600,According to the report sales are up.
+v0353,unless,接,～しない限り,600,You can't enter unless you have a badge.
+v0354,whereas,接,～であるのに対して,730,Sales rose in Asia whereas they fell in Europe.
+v0355,provided that,接,～という条件で,730,You may leave early provided that you finish your work.
+v0356,appointment,名,予約・（面会の）約束,400,I have an appointment with the dentist at three o'clock.
+v0357,form,名,用紙・書式,400,Please fill out this form and hand it to the receptionist.
+v0358,fill out,動,（書類に）記入する,400,All visitors must fill out a registration card.
+v0359,sign up,動,登録する・申し込む,400,You can sign up for the workshop on our Web site.
+v0360,staff,名,職員（全体）,400,The hotel staff were very helpful during our stay.
+v0361,copy,名,写し・（本・雑誌の）部,400,Could you make twenty copies of the agenda?
+v0362,shelf,名,棚,400,The new books are on the top shelf.
+v0363,aisle,名,通路,400,Cleaning supplies are in aisle five.
+v0364,counter,名,カウンター・売り台,400,A woman is standing behind the counter.
+v0365,ladder,名,はしご,400,A worker is climbing a ladder to fix the light.
+v0366,stairs,名,階段,400,Please use the stairs while the elevator is being repaired.
+v0367,hallway,名,廊下,400,The conference room is at the end of the hallway.
+v0368,lobby,名,ロビー,400,Let's meet in the hotel lobby at nine.
+v0369,cart,名,カート・手押し車,400,A man is pushing a cart full of boxes.
+v0370,plant,名,工場・植物,400,The company plans to build a new plant in Ohio.
+v0371,direction,名,方向・（複数で）道順・指示,400,Could you give me directions to the train station?
+v0372,fix,動,修理する・固定する,400,The technician fixed the printer in ten minutes.
+v0373,pick up,動,受け取る・車で迎えに行く,400,I'll pick you up at the airport at six.
+v0374,drop off,動,（人を）降ろす・（物を）置いていく,400,You can drop off your keys at the front desk.
+v0375,look for,動,探す,400,I'm looking for a pair of running shoes.
+v0376,take place,動,行われる・開催される,400,The annual meeting will take place in May.
+v0377,on time,副,時間どおりに,400,The train arrived on time despite the snow.
+v0378,in advance,副,前もって・事前に,400,Please book your tickets at least a week in advance.
+v0379,instead,副,代わりに,400,The bus was full so we took a taxi instead.
+v0380,almost,副,ほとんど・もう少しで,400,The report is almost finished.
+v0381,probably,副,おそらく,400,The package will probably arrive tomorrow.
+v0382,already,副,すでに,400,I've already sent the invoice to the client.
+v0383,yet,副,（否定文で）まだ・（疑問文で）もう,400,Has the shipment arrived yet?
+v0384,both,形,両方の,400,Both candidates have excellent experience.
+v0385,either,形,どちらかの・（否定で）どちらも,400,You can pay by either cash or card.
+v0386,pleased,形,うれしい・満足した,400,We are pleased to announce the opening of our new store.
+v0387,crowded,形,混雑した,400,The restaurant is always crowded at lunchtime.
+v0388,nearby,形,近くの,400,There are several hotels nearby.
+v0389,local,形,地元の・現地の,400,We buy vegetables from local farmers.
+v0390,light,形,軽い・明るい,400,This laptop is light enough to carry every day.
+v0391,lean,動,寄りかかる・もたせかける,600,A bicycle is leaning against the wall.
+v0392,stack,動,積み重ねる,600,Chairs have been stacked in the corner.
+v0393,pile,名,山・積み重ね,600,There is a pile of documents on the desk.
+v0394,arrange,動,並べる・手配する,600,Some flowers have been arranged in a vase.
+v0395,hang,動,掛ける・吊るす,600,A painting is hanging above the sofa.
+v0396,display,動,展示する・陳列する,600,Some items are displayed in the shop window.
+v0397,sweep,動,掃く,600,A man is sweeping the sidewalk.
+v0398,wipe,動,拭く,600,A woman is wiping a table with a cloth.
+v0399,pour,動,注ぐ,600,A server is pouring water into a glass.
+v0400,load,動,積み込む,600,Workers are loading boxes onto a truck.
+v0401,unload,動,（荷を）降ろす,600,Some crates are being unloaded from a ship.
+v0402,reach for,動,～に手を伸ばす,600,The man is reaching for a file on the shelf.
+v0403,face,動,～に面する・向き合う,600,The office windows face the river.
+v0404,browse,動,（商品などを）見て回る・閲覧する,600,Some shoppers are browsing in a bookstore.
+v0405,examine,動,調べる・診察する,600,A mechanic is examining the engine.
+v0406,pedestrian,名,歩行者,600,Pedestrians are crossing the street.
+v0407,railing,名,手すり,600,A woman is holding on to the railing.
+v0408,podium,名,演台,600,The speaker is standing at the podium.
+v0409,drawer,名,引き出し,600,The scissors are in the top drawer.
+v0410,cabinet,名,戸棚・（政府の）内閣,600,Office supplies are kept in the cabinet.
+v0411,curb,名,（歩道の）縁石,600,A taxi has stopped near the curb.
+v0412,dock,名,波止場・荷積み場,600,Several boats are tied up at the dock.
+v0413,vessel,名,船・容器,730,A large vessel is entering the harbor.
+v0414,scaffolding,名,（建築の）足場,730,Scaffolding has been set up around the building.
+v0415,wheelbarrow,名,手押し車（一輪車）,730,A gardener is pushing a wheelbarrow.
+v0416,lawn,名,芝生,600,A man is mowing the lawn.
+v0417,fountain,名,噴水,600,People are sitting around a fountain.
+v0418,overlook,動,見下ろす・見落とす,730,The balcony overlooks the harbor.
+v0419,kneel,動,ひざまずく,730,A woman is kneeling to plant some flowers.
+v0420,stroll,動,散歩する・ぶらつく,730,A couple is strolling along the beach.
+v0421,apply,動,申し込む・適用する,600,She applied for the position of marketing manager.
+v0422,application,名,申込（書）・応用,600,Applications must be received by June 30.
+v0423,assistance,名,援助・手伝い,600,If you need assistance please call our help desk.
+v0424,attendance,名,出席（者数）,600,Attendance at the safety training is required.
+v0425,award,名,賞,600,The restaurant won an award for its service.
+v0426,bill,名,請求書・紙幣,600,I paid the electricity bill online.
+v0427,capacity,名,収容能力・生産能力,600,The hall has a seating capacity of 500.
+v0428,career,名,職業・経歴,600,She began her career as a sales assistant.
+v0429,charge,名,料金・責任,600,There is no charge for delivery.
+v0430,in charge of,形,～を担当している,600,Mr. Lee is in charge of the project.
+v0431,commercial,形,商業の,600,The building will be used for commercial purposes.
+v0432,construction,名,建設・工事,600,The road is closed due to construction.
+v0433,contact,動,連絡する,600,Please contact me if you have any questions.
+v0434,contribute,動,貢献する・寄付する,600,Every team member contributed to the project's success.
+v0435,contribution,名,貢献・寄付,600,We appreciate your contribution to the charity.
+v0436,convention,名,大会・慣習,600,The sales convention will be held in Chicago.
+v0437,deal,名,取引・契約,600,The two companies finally reached a deal.
+v0438,device,名,装置・機器,600,Please turn off all electronic devices.
+v0439,director,名,部長・取締役・監督,600,The director approved the new budget.
+v0440,distribute,動,配布する・流通させる,600,Please distribute these handouts to the participants.
+v0441,distribution,名,配布・流通,600,The company handles distribution across Europe.
+v0442,donate,動,寄付する,600,The firm donated computers to a local school.
+v0443,earn,動,稼ぐ・得る,600,She earned a promotion after only two years.
+v0444,edition,名,版,600,The latest edition of the magazine is out now.
+v0445,effective,形,効果的な・（法律などが）有効な,600,The new policy will be effective from April 1.
+v0446,efficient,形,効率的な,600,The new system is more efficient than the old one.
+v0447,enclose,動,同封する,600,I have enclosed a copy of my résumé.
+v0448,ensure,動,確実にする,600,Please ensure that all doors are locked.
+v0449,entire,形,全体の,600,The entire staff attended the party.
+v0450,entrance,名,入口,600,The entrance is on the east side of the building.
+v0451,exhibit,名,展示（品）,600,The museum's new exhibit opens next week.
+v0452,exhibition,名,展示会,600,The trade exhibition attracted thousands of visitors.
+v0453,extend,動,延長する・伸ばす,600,The store has extended its business hours.
+v0454,extension,名,内線・延長,600,Please call me at extension 205.
+v0455,fee,名,料金・手数料,600,There is a small fee for late payment.
+v0456,financial,形,財政の・金融の,600,The company is in a strong financial position.
+v0457,found,動,設立する,600,The firm was founded in 1985.
+v0458,fund,名,資金・基金,600,We are raising funds for the new library.
+v0459,generate,動,生み出す,600,The campaign generated a lot of interest.
+v0460,goods,名,商品・品物,600,The goods will be shipped next Monday.
+v0461,guarantee,動,保証する,600,We guarantee delivery within 48 hours.
+v0462,guideline,名,指針・ガイドライン,600,Please follow the safety guidelines.
+v0463,handle,動,扱う・処理する,600,Ms. Park handles all customer complaints.
+v0464,identify,動,特定する・確認する,600,We need to identify the cause of the problem.
+v0465,impressive,形,印象的な・見事な,600,The sales figures for March were impressive.
+v0466,indicate,動,示す,600,The survey indicates that customers want lower prices.
+v0467,industry,名,産業・業界,600,She has worked in the hotel industry for ten years.
+v0468,ingredient,名,材料・成分,600,We use only fresh ingredients.
+v0469,initial,形,最初の・初期の,600,The initial cost of the project was high.
+v0470,inspect,動,検査する,600,The building is inspected every year.
+v0471,inspection,名,検査,600,The factory passed its safety inspection.
+v0472,insurance,名,保険,600,The policy includes travel insurance.
+v0473,interrupt,動,中断させる・邪魔をする,600,Sorry to interrupt but you have a phone call.
+v0474,issue,名,問題・（雑誌の）号,600,We discussed several issues at the meeting.
+v0475,item,名,品目・項目,600,The first item on the agenda is the budget.
+v0476,laboratory,名,研究所・実験室,600,The samples were sent to the laboratory.
+v0477,lately,副,最近,600,Sales have been slow lately.
+v0478,leading,形,一流の・主要な,600,We are a leading supplier of office furniture.
+v0479,locate,動,（be located で）位置する・見つける,600,The hotel is located near the station.
+v0480,location,名,場所・店舗,600,The bakery has opened a second location downtown.
+v0481,manufacture,動,製造する,600,The company manufactures auto parts.
+v0482,manufacturer,名,製造業者・メーカー,600,Contact the manufacturer for repairs.
+v0483,material,名,材料・資料,600,Please read the training materials before Friday.
+v0484,merchandise,名,商品,600,All merchandise is 20 percent off this week.
+v0485,method,名,方法,600,We need a better method of tracking orders.
+v0486,mention,動,言及する,600,He mentioned that the meeting might be delayed.
+v0487,minimum,名,最小限・最低,600,A minimum of ten people is required for a group discount.
+v0488,modify,動,修正する・変更する,600,We modified the design based on customer feedback.
+v0489,monitor,動,監視する・観察する,600,Our team monitors the system 24 hours a day.
+v0490,objective,名,目的・目標,600,Our main objective is to reduce costs.
+v0491,obtain,動,入手する・得る,600,You must obtain permission before using the photos.
+v0492,operate,動,操作する・営業する,600,Only trained staff may operate this machine.
+v0493,operation,名,運営・操作・事業,600,The new plant will begin operations in March.
+v0494,opportunity,名,機会,600,This is a great opportunity to meet industry leaders.
+v0495,option,名,選択肢,600,There are several payment options available.
+v0496,organize,動,準備する・まとめる,600,Ms. Ito organized the company picnic.
+v0497,outline,動,概要を述べる,600,The manager outlined the plan for next year.
+v0498,overtime,名,残業・時間外労働,600,Staff who work overtime will be paid extra.
+v0499,participate,動,参加する,600,Over 100 companies participated in the fair.
+v0500,payment,名,支払い,600,Payment is due at the end of the month.
+v0501,perform,動,行う・演じる,600,The technician performed a routine check.
+v0502,performance,名,業績・成績・公演,600,Employee performance is reviewed twice a year.
+v0503,permanent,形,永続的な・正規の,600,She was offered a permanent position.
+v0504,position,名,職・地位・位置,600,We have an opening for a sales position.
+v0505,potential,形,潜在的な・見込みのある,600,We are meeting a potential client tomorrow.
+v0506,praise,動,ほめる,600,The manager praised the team for its hard work.
+v0507,predict,動,予測する,600,Analysts predict that prices will rise.
+v0508,prefer,動,～の方を好む,600,I prefer an aisle seat.
+v0509,present,動,提示する・発表する,600,She will present the results at the meeting.
+v0510,process,名,過程・手順,600,The hiring process takes about four weeks.
+v0511,produce,動,生産する,600,"The factory produces 5,000 units a day."
+v0512,production,名,生産・製作,600,Production will increase next quarter.
+v0513,productive,形,生産的な,600,It was a very productive meeting.
+v0514,professional,形,専門的な・プロの,600,We offer professional cleaning services.
+v0515,progress,名,進歩・進捗,600,The team is making good progress on the project.
+v0516,properly,副,適切に・正しく,600,Make sure the equipment is properly installed.
+v0517,propose,動,提案する,600,She proposed a new way to reduce waste.
+v0518,provide,動,提供する,600,We provide free Wi-Fi to all guests.
+v0519,publish,動,出版する・公表する,600,The report will be published next month.
+v0520,publication,名,出版物・出版,600,The magazine is a monthly publication.
+v0521,quality,名,品質,600,We never compromise on quality.
+v0522,quantity,名,数量,600,Discounts are available for large quantities.
+v0523,quote,名,見積もり・引用,600,Could you send me a quote for 200 chairs?
+v0524,range,名,範囲・品ぞろえ,600,We offer a wide range of products.
+v0525,rate,名,料金・割合,600,The hotel offers a special rate for groups.
+v0526,raise,動,上げる・（資金を）集める,600,The company raised its prices by five percent.
+v0527,reach,動,到達する・連絡を取る,600,You can reach me at this number.
+v0528,real estate,名,不動産,600,He works for a real estate agency.
+v0529,recognize,動,認識する・表彰する,600,The firm recognized her for 20 years of service.
+v0530,recommend,動,推薦する・勧める,600,I recommend booking early.
+v0531,recommendation,名,推薦・推薦状,600,Could you write a letter of recommendation for me?
+v0532,reduce,動,減らす,600,We need to reduce our energy costs.
+v0533,region,名,地域,600,Sales grew in every region.
+v0534,regional,形,地域の,600,She was promoted to regional manager.
+v0535,related,形,関連した,600,We sell computers and related products.
+v0536,release,動,発売する・公開する,600,The new model will be released in June.
+v0537,reliable,形,信頼できる,600,We need a reliable supplier.
+v0538,rely on,動,～に頼る,600,Many customers rely on our service.
+v0539,remain,動,～のままである・残る,600,The store will remain open during renovations.
+v0540,remove,動,取り除く,600,Please remove your belongings from the lockers.
+v0541,rent,動,賃借する・賃貸する,600,We rented a car for the trip.
+v0542,representative,名,担当者・代表者,600,A sales representative will call you shortly.
+v0543,reputation,名,評判,600,The hotel has an excellent reputation.
+v0544,research,名,研究・調査,600,Our research shows that customers want faster delivery.
+v0545,resident,名,住民,600,Local residents complained about the noise.
+v0546,resolve,動,解決する,600,The problem was resolved quickly.
+v0547,resource,名,資源・（複数で）人材・資金,600,We do not have enough resources for this project.
+v0548,respond,動,返答する・対応する,600,Please respond by Friday.
+v0549,response,名,返答・反応,600,The response to our survey was very positive.
+v0550,retail,名,小売,600,She has ten years of experience in retail.
+v0551,retailer,名,小売業者,600,The product is sold by major retailers.
+v0552,review,動,見直す・検討する,600,Please review the contract carefully.
+v0553,reward,名,報酬・ほうび,600,Members earn reward points with every purchase.
+v0554,route,名,経路・路線,600,The bus route has changed.
+v0555,safety,名,安全,600,Safety is our top priority.
+v0556,sample,名,見本・試供品,600,Free samples are available at the entrance.
+v0557,secure,動,確保する・固定する,600,We secured funding for the project.
+v0558,select,動,選ぶ,600,Three candidates were selected for interviews.
+v0559,selection,名,品ぞろえ・選択,600,The shop has a wide selection of teas.
+v0560,separate,形,別々の,600,Please keep the receipts in a separate folder.
+v0561,serve,動,（料理を）出す・勤める・役立つ,600,Breakfast is served from 7 to 10.
+v0562,settle,動,解決する・支払う・定住する,600,The two firms settled the dispute.
+v0563,ship,動,発送する,600,Your order will be shipped within two days.
+v0564,shortage,名,不足,600,There is a shortage of skilled workers.
+v0565,similar,形,似ている,600,Our products are similar in price.
+v0566,site,名,用地・現場・サイト,600,Visitors must wear helmets on the construction site.
+v0567,specific,形,具体的な・特定の,600,Could you be more specific?
+v0568,specialize,動,専門にする,600,The firm specializes in tax law.
+v0569,sponsor,動,後援する・協賛する,600,The event is sponsored by a local bank.
+v0570,standard,名,基準・標準,600,All products meet international safety standards.
+v0571,statement,名,声明・明細書,600,Check your monthly bank statement carefully.
+v0572,steady,形,安定した・着実な,600,The company has shown steady growth.
+v0573,storage,名,保管・倉庫,600,The basement is used for storage.
+v0574,strategy,名,戦略,600,We need a new marketing strategy.
+v0575,subscribe,動,定期購読する,600,I subscribe to two business magazines.
+v0576,subscription,名,定期購読・会費,600,Your subscription expires next month.
+v0577,succeed,動,成功する・後を継ぐ,600,Ms. Chen will succeed Mr. Brown as CEO.
+v0578,suggest,動,提案する・示唆する,600,I suggest that we start the meeting early.
+v0579,suitable,形,適した,600,This room is suitable for small meetings.
+v0580,summary,名,要約,600,Please send me a summary of the report.
+v0581,supervisor,名,上司・監督者,600,Ask your supervisor for approval.
+v0582,temporary,形,一時的な・臨時の,600,We hired temporary staff for the holiday season.
+v0583,transfer,動,異動させる・転送する・乗り換える,600,He was transferred to the Tokyo office.
+v0584,transportation,名,交通機関・輸送,600,Public transportation is convenient in this city.
+v0585,trend,名,傾向・流行,600,We study market trends carefully.
+v0586,urgent,形,緊急の,600,I have an urgent message for Mr. Kim.
+v0587,valid,形,有効な,600,This coupon is valid until March 31.
+v0588,various,形,さまざまな,600,We offer various training courses.
+v0589,volunteer,名,ボランティア・志願者,600,We need volunteers for the charity run.
+v0590,withdraw,動,引き出す・撤回する,600,You can withdraw cash at any branch.
+v0591,accomplish,動,成し遂げる,730,The team accomplished its goal ahead of schedule.
+v0592,accurate,形,正確な,730,Please make sure the figures are accurate.
+v0593,accuracy,名,正確さ,730,The new software improves the accuracy of forecasts.
+v0594,acknowledge,動,認める・受け取ったことを知らせる,730,Please acknowledge receipt of this e-mail.
+v0595,adjust,動,調整する,730,You can adjust the height of the chair.
+v0596,adjustment,名,調整,730,We made a few adjustments to the schedule.
+v0597,administrative,形,管理の・事務の,730,She handles administrative tasks for the department.
+v0598,affiliate,名,関連会社・系列,730,The product is sold through our overseas affiliates.
+v0599,agreement,名,合意・契約（書）,730,Both parties signed the agreement yesterday.
+v0600,alternative,名,代替案・選択肢,730,We need an alternative to air shipping.
+v0601,analysis,名,分析,730,The analysis shows a drop in online sales.
+v0602,analyze,動,分析する,730,Our team analyzed the survey results.
+v0603,appliance,名,（家庭用）電化製品,730,The store sells kitchen appliances.
+v0604,applicable,形,適用できる・該当する,730,Please complete all applicable sections of the form.
+v0605,appreciate,動,感謝する・正しく評価する,730,We appreciate your patience during the renovation.
+v0606,appropriate,形,適切な,730,Please wear appropriate clothing in the laboratory.
+v0607,arrangement,名,手配・取り決め,730,Travel arrangements have been made for all speakers.
+v0608,aspect,名,側面・観点,730,We discussed every aspect of the proposal.
+v0609,assemble,動,組み立てる・集める,730,The desks must be assembled before use.
+v0610,assembly,名,組み立て・集会,730,The assembly line was shut down for repairs.
+v0611,assure,動,保証する・安心させる,730,I assure you that the problem will be fixed.
+v0612,availability,名,空き状況・入手可能性,730,Please check room availability before booking.
+v0613,aware,形,気づいている・知っている,730,Are you aware of the new parking rules?
+v0614,beneficial,形,有益な,730,The training was beneficial for new employees.
+v0615,boost,動,押し上げる・高める,730,The campaign boosted sales by 15 percent.
+v0616,brief,形,短い・簡潔な,730,I'd like to make a brief announcement.
+v0617,certificate,名,証明書・修了証,730,Participants will receive a certificate of completion.
+v0618,certify,動,証明する・認定する,730,All our technicians are certified by the manufacturer.
+v0619,circulate,動,回覧する・流通する,730,Please circulate this memo to all staff.
+v0620,clarify,動,明確にする,730,Could you clarify the terms of payment?
+v0621,combine,動,組み合わせる,730,The tour combines sightseeing with shopping.
+v0622,commitment,名,約束・献身,730,We thank you for your commitment to the company.
+v0623,committee,名,委員会,730,The committee will meet on Thursday.
+v0624,comparable,形,比較できる・同等の,730,Prices are comparable to those of other stores.
+v0625,compensate,動,補償する・埋め合わせる,730,The airline compensated passengers for the delay.
+v0626,compile,動,まとめる・編集する,730,Please compile a list of all suppliers.
+v0627,component,名,部品・構成要素,730,The factory imports most of its components.
+v0628,comprehensive,形,包括的な・総合的な,730,We offer a comprehensive range of services.
+v0629,conduct,動,実施する・行う,730,We will conduct a survey of our customers.
+v0630,conference,名,会議・協議会,730,"The conference attracted 2,000 participants."
+v0631,consent,名,同意・承諾,730,We need your written consent to share this data.
+v0632,consequently,副,その結果,730,The flight was delayed and consequently I missed my meeting.
+v0633,constantly,副,絶えず・常に,730,Our menu is constantly changing.
+v0634,consult,動,相談する・参照する,730,Please consult the manual before calling support.
+v0635,consultant,名,コンサルタント・顧問,730,We hired a consultant to review our processes.
+v0636,contractor,名,請負業者,730,The contractor finished the work on time.
+v0637,convert,動,変える・転換する,730,The old warehouse was converted into offices.
+v0638,cooperate,動,協力する,730,Thank you for cooperating with the inspection.
+v0639,correspond,動,一致する・文通する,730,The invoice does not correspond with the order.
+v0640,correspondence,名,通信・手紙のやりとり,730,Please keep copies of all correspondence.
+v0641,courteous,形,礼儀正しい,730,Our staff are courteous and helpful.
+v0642,credentials,名,資格・経歴,730,The candidate has impressive credentials.
+v0643,critical,形,重大な・批判的な,730,Timing is critical for this project.
+v0644,crucial,形,極めて重要な,730,Customer feedback is crucial to our success.
+v0645,culinary,形,料理の,730,She studied at a culinary school in Paris.
+v0646,dedicated,形,専念した・献身的な,730,We have a dedicated team of engineers.
+v0647,deduct,動,差し引く・控除する,730,The fee will be deducted from your account.
+v0648,defect,名,欠陥,730,Every unit is tested for defects.
+v0649,definitely,副,確かに・絶対に,730,I will definitely attend the seminar.
+v0650,delighted,形,大喜びの,730,We are delighted to welcome you to our team.
+v0651,demanding,形,要求の厳しい・きつい,730,The job is demanding but rewarding.
+v0652,dependable,形,頼りになる,730,We need a dependable delivery service.
+v0653,designate,動,指定する・任命する,730,Smoking is allowed only in designated areas.
+v0654,desirable,形,望ましい,730,Experience in sales is desirable but not required.
+v0655,devote,動,捧げる・充てる,730,She devoted her career to medical research.
+v0656,discontinue,動,生産中止にする・中止する,730,This model has been discontinued.
+v0657,distinguished,形,著名な・際立った,730,We welcome our distinguished guests.
+v0658,duplicate,名,複製・写し,730,Please keep a duplicate of the receipt.
+v0659,economical,形,経済的な・節約になる,730,Buying in bulk is more economical.
+v0660,efficiency,名,効率,730,The new software improved efficiency by 20 percent.
+v0661,eliminate,動,取り除く・なくす,730,We aim to eliminate paper waste.
+v0662,emphasize,動,強調する,730,The speaker emphasized the importance of safety.
+v0663,encourage,動,奨励する・励ます,730,Employees are encouraged to share their ideas.
+v0664,enroll,動,登録する・入学する,730,You can enroll in the course online.
+v0665,enrollment,名,登録（者数）,730,Enrollment in the program has doubled.
+v0666,equivalent,形,同等の,730,A degree or equivalent experience is required.
+v0667,essential,形,不可欠な,730,Good communication skills are essential.
+v0668,establish,動,設立する・確立する,730,The company was established in 1990.
+v0669,establishment,名,施設・設立,730,The restaurant is a family-owned establishment.
+v0670,exceptional,形,例外的に優れた,730,The hotel provides exceptional service.
+v0671,exclusive,形,独占的な・高級な,730,Members receive exclusive discounts.
+v0672,executive,名,重役・幹部,730,Several executives attended the board meeting.
+v0673,expertise,名,専門知識,730,We value her expertise in marketing.
+v0674,expire,動,期限が切れる,730,Your membership expires at the end of the year.
+v0675,expiration,名,期限切れ・満了,730,Check the expiration date on the card.
+v0676,extensive,形,広範囲な,730,She has extensive experience in sales.
+v0677,facilitate,動,促進する・容易にする,730,The new system facilitates communication between offices.
+v0678,finalize,動,最終決定する,730,We will finalize the contract next week.
+v0679,flexible,形,柔軟な・融通のきく,730,We offer flexible working hours.
+v0680,fluctuate,動,変動する,730,Fuel prices fluctuate from month to month.
+v0681,fulfill,動,果たす・（注文に）応じる,730,We were unable to fulfill your order.
+v0682,fundraiser,名,資金集めのイベント,730,The hospital is holding a fundraiser next month.
+v0683,gradually,副,徐々に,730,Sales have gradually increased.
+v0684,hesitate,動,ためらう,730,Please do not hesitate to contact us.
+v0685,highlight,動,強調する,730,The report highlights the need for more staff.
+v0686,impose,動,課す,730,The city imposed a new tax on hotels.
+v0687,incorporate,動,組み込む,730,We incorporated your suggestions into the plan.
+v0688,infrastructure,名,インフラ・基盤,730,The government plans to invest in infrastructure.
+v0689,integrate,動,統合する,730,The two systems will be integrated next year.
+v0690,intend,動,意図する・つもりである,730,We intend to open three new stores.
+v0691,intensive,形,集中的な,730,The course offers intensive language training.
+v0692,internal,形,内部の・社内の,730,The position will be filled through internal promotion.
+v0693,invest,動,投資する,730,The company invested heavily in new technology.
+v0694,investment,名,投資,730,This is a long-term investment.
+v0695,keynote,形,基調の,730,The keynote speech will begin at 9 A.M.
+v0696,landmark,名,目印・名所,730,The tower is a famous landmark.
+v0697,layout,名,配置・レイアウト,730,We changed the layout of the store.
+v0698,legal,形,法律の・合法の,730,Please consult our legal department.
+v0699,lengthy,形,長ったらしい・長期の,730,The approval process can be lengthy.
+v0700,license,名,免許・許可,730,You need a license to operate a forklift.
+v0701,logistics,名,物流・段取り,730,She manages logistics for the conference.
+v0702,maintain,動,維持する・整備する,730,We maintain high standards of quality.
+v0703,manuscript,名,原稿,730,The author sent the manuscript to the publisher.
+v0704,margin,名,利幅・余白,730,Profit margins have fallen this year.
+v0705,minimize,動,最小限にする,730,We want to minimize delays.
+v0706,moderate,形,適度な・中程度の,730,The apartment is available at a moderate price.
+v0707,modification,名,修正・変更,730,Some modifications were made to the design.
+v0708,motivate,動,やる気にさせる,730,Bonuses motivate employees to work harder.
+v0709,municipal,形,市の・地方自治体の,730,The municipal library is open on Sundays.
+v0710,notable,形,注目すべき・著名な,730,The festival features several notable artists.
+v0711,numerous,形,多数の,730,We received numerous applications.
+v0712,occasionally,副,時々,730,The system occasionally shuts down.
+v0713,ongoing,形,進行中の,730,Training is an ongoing process.
+v0714,outlet,名,販売店・コンセント,730,The brand has outlets in 20 countries.
+v0715,overall,形,全体的な,730,Overall sales rose by eight percent.
+v0716,overseas,副,海外へ・海外で,730,He was sent overseas to open a new office.
+v0717,overview,名,概要,730,This chapter gives an overview of the market.
+v0718,panel,名,委員団・討論者団,730,A panel of experts will judge the contest.
+v0719,paperwork,名,書類（仕事）,730,Please complete the paperwork before your first day.
+v0720,partnership,名,提携,730,The two firms formed a partnership.
+v0721,payroll,名,給与支払い（名簿）,730,The payroll department processes salaries monthly.
+v0722,periodic,形,定期的な,730,The machines require periodic maintenance.
+v0723,permit,名,許可証,730,You need a parking permit to park here.
+v0724,pharmaceutical,形,製薬の,730,She works for a pharmaceutical company.
+v0725,precise,形,正確な・精密な,730,Please give precise instructions.
+v0726,preference,名,好み・優先,730,Please indicate your seating preference.
+v0727,premium,名,割増金・保険料,730,Insurance premiums rose this year.
+v0728,prescription,名,処方箋,730,You need a prescription for this medicine.
+v0729,prestigious,形,名声のある・一流の,730,She graduated from a prestigious university.
+v0730,primary,形,主要な・最初の,730,Our primary goal is customer satisfaction.
+v0731,proceed,動,進む・続ける,730,Passengers should proceed to Gate 12.
+v0732,proceeds,名,収益・売上金,730,All proceeds will go to charity.
+v0733,productivity,名,生産性,730,The new tools increased productivity.
+v0734,proficiency,名,熟達・技能,730,Proficiency in Spanish is required.
+v0735,profitable,形,利益になる,730,The new branch became profitable in its first year.
+v0736,prominent,形,著名な・目立つ,730,A prominent architect designed the building.
+v0737,prompt,形,迅速な,730,Thank you for your prompt reply.
+v0738,proofread,動,校正する,730,Please proofread the brochure before printing.
+v0739,prospect,名,見込み・見通し,730,The prospects for growth are good.
+v0740,publicity,名,宣伝・知名度,730,The event received a lot of publicity.
+v0741,punctual,形,時間を守る,730,Please be punctual for the interview.
+v0742,qualification,名,資格・能力,730,Applicants must have the following qualifications.
+v0743,questionnaire,名,アンケート用紙,730,Please complete the questionnaire.
+v0744,recipient,名,受取人・受賞者,730,The award recipient will be announced tonight.
+v0745,recognition,名,表彰・認識,730,She received recognition for her work.
+v0746,redeem,動,（クーポンなどを）引き換える,730,Coupons can be redeemed at any store.
+v0747,referral,名,紹介,730,Most of our clients come through referrals.
+v0748,regardless of,前,～にかかわらず,730,The fee is the same regardless of age.
+v0749,reinforce,動,強化する,730,The walls were reinforced with steel.
+v0750,remarkable,形,注目すべき・素晴らしい,730,The company made remarkable progress.
+v0751,renew,動,更新する,730,Please renew your membership before it expires.
+v0752,renewal,名,更新,730,Your contract is up for renewal.
+v0753,renowned,形,有名な,730,The hotel is renowned for its cuisine.
+v0754,replacement,名,交換品・後任者,730,We will send you a replacement free of charge.
+v0755,respectively,副,それぞれ,730,Mr. Ito and Ms. Ono are the director and the manager respectively.
+v0756,restore,動,修復する・回復する,730,The old theater was restored to its original condition.
+v0757,restriction,名,制限,730,There are no restrictions on the number of guests.
+v0758,retain,動,保持する・引き留める,730,We want to retain our best employees.
+v0759,retrieve,動,取り戻す・検索する,730,You can retrieve your files from the server.
+v0760,revision,名,修正・改訂,730,The draft needs a few revisions.
+v0761,routine,形,定期的な・日常の,730,The elevator is closed for routine maintenance.
+v0762,scenic,形,景色のよい,730,We took the scenic route along the coast.
+v0763,sector,名,部門・分野,730,Jobs in the service sector are increasing.
+v0764,severe,形,深刻な・厳しい,730,The storm caused severe damage.
+v0765,shift,名,勤務時間・交代制,730,I work the night shift this week.
+v0766,showcase,動,展示する・披露する,730,The fair showcases new technology.
+v0767,simultaneously,副,同時に,730,The product was launched simultaneously in three countries.
+v0768,situated,形,位置している,730,The hotel is situated on a hill.
+v0769,specification,名,仕様（書）,730,The parts must meet our specifications.
+v0770,specify,動,明記する,730,Please specify the size and color.
+v0771,sophisticated,形,高性能の・洗練された,730,The factory uses sophisticated equipment.
+v0772,spokesperson,名,広報担当者,730,A company spokesperson declined to comment.
+v0773,stable,形,安定した,730,Prices have remained stable.
+v0774,strictly,副,厳しく・厳密に,730,Smoking is strictly prohibited.
+v0775,submission,名,提出（物）,730,The deadline for submissions is May 1.
+v0776,substitute,名,代わり・代用品,730,You can use milk as a substitute for cream.
+v0777,suburb,名,郊外,730,They moved to a quiet suburb.
+v0778,summarize,動,要約する,730,Please summarize the main points.
+v0779,supplement,名,補足・付録,730,The newspaper publishes a travel supplement.
+v0780,surpass,動,上回る,730,Sales surpassed our expectations.
+v0781,sustainable,形,持続可能な,730,We are committed to sustainable growth.
+v0782,tailor,動,合わせる・調整する,730,We tailor our services to each client.
+v0783,testimonial,名,推薦の言葉・利用者の声,730,Our Web site features testimonials from customers.
+v0784,transaction,名,取引,730,All transactions are recorded automatically.
+v0785,transit,名,輸送・交通機関,730,The package was damaged in transit.
+v0786,transition,名,移行,730,The transition to the new system went smoothly.
+v0787,tuition,名,授業料,730,The company pays tuition for employees.
+v0788,undergo,動,受ける・経験する,730,The building is undergoing renovation.
+v0789,undertake,動,引き受ける・着手する,730,We undertook a major expansion last year.
+v0790,unveil,動,発表する・公開する,730,The company will unveil its new model next week.
+v0791,upgrade,動,性能を高める・格上げする,730,We upgraded our computers last month.
+v0792,utilize,動,利用する,730,We should utilize the space more effectively.
+v0793,verify,動,確認する・立証する,730,Please verify your e-mail address.
+v0794,voucher,名,引換券・割引券,730,Guests receive a voucher for a free drink.
+v0795,wholesale,名,卸売,730,We sell products at wholesale prices.
+v0796,widespread,形,広範囲に及ぶ,730,The new policy received widespread support.
+v0797,workforce,名,労働力・全従業員,730,Women make up half of our workforce.
+v0798,yield,動,（結果・利益を）生む,730,The investment yielded a high return.
+v0799,abide by,動,（規則を）守る,860,All employees must abide by the code of conduct.
+v0800,abrupt,形,突然の,860,The meeting came to an abrupt end.
+v0801,accrue,動,（利子などが）生じる・たまる,860,Interest accrues daily on the balance.
+v0802,affluent,形,裕福な,860,The store targets affluent customers.
+v0803,apprehensive,形,不安な,860,Some staff were apprehensive about the changes.
+v0804,arbitration,名,仲裁,860,The dispute was settled through arbitration.
+v0805,ascertain,動,確かめる,860,We need to ascertain the cause of the error.
+v0806,bankrupt,形,破産した,860,The firm went bankrupt last year.
+v0807,brisk,形,活発な,860,Business has been brisk this season.
+v0808,candid,形,率直な,860,Thank you for your candid feedback.
+v0809,capitalize on,動,～を利用する,860,We should capitalize on the growing demand.
+v0810,collateral,名,担保,860,The bank requires collateral for the loan.
+v0811,commensurate,形,見合った・釣り合った,860,Salary will be commensurate with experience.
+v0812,compelling,形,説得力のある,860,She made a compelling case for the project.
+v0813,concession,名,譲歩・営業権・売店,860,Both sides made concessions.
+v0814,conscientious,形,誠実な・入念な,860,He is a conscientious worker.
+v0815,conversely,副,逆に,860,Costs rose; conversely sales fell.
+v0816,culminate,動,最高潮に達する・結果として～になる,860,The festival culminates in a fireworks show.
+v0817,defer,動,延期する・従う,860,Payment may be deferred until next month.
+v0818,delinquent,形,延滞している,860,Delinquent accounts will be charged a fee.
+v0819,depreciation,名,減価償却・価値の低下,860,Depreciation is recorded as an expense.
+v0820,deteriorate,動,悪化する,860,The road conditions deteriorated quickly.
+v0821,discretion,名,裁量・慎重さ,860,Refunds are given at the manager's discretion.
+v0822,embark on,動,乗り出す・着手する,860,The company embarked on an ambitious expansion.
+v0823,encompass,動,含む・取り囲む,860,The program encompasses all areas of management.
+v0824,entail,動,伴う・必要とする,860,The job entails frequent travel.
+v0825,envision,動,心に描く・想像する,860,We envision a store in every major city.
+v0826,escalate,動,段階的に拡大する,860,Costs escalated during construction.
+v0827,exorbitant,形,法外な,860,The repair cost was exorbitant.
+v0828,forfeit,動,（権利などを）失う・没収される,860,Late registrants will forfeit their deposit.
+v0829,foster,動,促進する・育成する,860,We aim to foster innovation.
+v0830,garner,動,集める・獲得する,860,The film garnered positive reviews.
+v0831,hamper,動,妨げる,860,Bad weather hampered the rescue effort.
+v0832,impending,形,差し迫った,860,Staff were informed of the impending merger.
+v0833,impeccable,形,申し分のない,860,The hotel's service was impeccable.
+v0834,incur,動,（費用・損失を）負う,860,You will incur a fee for late cancellation.
+v0835,indispensable,形,不可欠な,860,Her experience is indispensable to the team.
+v0836,inadvertently,副,うっかり,860,I inadvertently deleted the file.
+v0837,intermittent,形,断続的な,860,Expect intermittent delays on the highway.
+v0838,jeopardize,動,危うくする,860,The delay could jeopardize the entire project.
+v0839,lenient,形,寛大な,860,The return policy is fairly lenient.
+v0840,levy,動,（税などを）課す,860,The government levied a tax on imports.
+v0841,negligible,形,無視できるほどの,860,The difference in cost is negligible.
+v0842,nominal,形,名目上の・ごくわずかな,860,There is a nominal fee for parking.
+v0843,novice,名,初心者,860,The course is designed for novices.
+v0844,obsolete,形,時代遅れの,860,The old equipment is now obsolete.
+v0845,outsource,動,外部委託する,860,We outsource our payroll to another firm.
+v0846,overhaul,動,徹底的に見直す・分解修理する,860,The company overhauled its pricing system.
+v0847,paramount,形,最重要の,860,Safety is paramount.
+v0848,pertinent,形,関連のある・適切な,860,Please include all pertinent information.
+v0849,plausible,形,もっともらしい,860,That is a plausible explanation.
+v0850,poised,形,～する態勢が整った,860,The company is poised for growth.
+v0851,precede,動,先行する,860,A reception will precede the dinner.
+v0852,prerequisite,名,前提条件,860,A degree is a prerequisite for this job.
+v0853,proactive,形,先を見越した,860,We take a proactive approach to safety.
+v0854,procure,動,調達する,860,We procure materials from local suppliers.
+v0855,prudent,形,慎重な・賢明な,860,It would be prudent to wait.
+v0856,quota,名,ノルマ・割当量,860,She exceeded her sales quota.
+v0857,rapport,名,信頼関係,860,He has a good rapport with clients.
+v0858,recession,名,景気後退,860,Many firms cut jobs during the recession.
+v0859,redundant,形,余分な・重複した,860,Remove any redundant information.
+v0860,relinquish,動,放棄する・譲る,860,He relinquished control of the company.
+v0861,remuneration,名,報酬,860,Remuneration will depend on experience.
+v0862,replenish,動,補充する,860,Please replenish the paper in the copier.
+v0863,rescind,動,撤回する・取り消す,860,The offer was rescinded.
+v0864,resilient,形,回復力のある,860,The market proved resilient.
+v0865,retroactive,形,さかのぼって有効な,860,The pay raise is retroactive to January.
+v0866,revamp,動,刷新する,860,We revamped our Web site.
+v0867,scrutinize,動,精査する,860,Auditors scrutinized the accounts.
+v0868,seasoned,形,経験豊富な,860,She is a seasoned negotiator.
+v0869,slated,形,予定されている,860,The opening is slated for May.
+v0870,stagnant,形,停滞した,860,Wages have been stagnant for years.
+v0871,succinct,形,簡潔な,860,Please keep your summary succinct.
+v0872,supersede,動,取って代わる,860,This version supersedes all previous editions.
+v0873,tangible,形,具体的な・有形の,860,We need tangible results.
+v0874,tedious,形,退屈な・単調な,860,Data entry can be tedious.
+v0875,unprecedented,形,前例のない,860,Demand has reached unprecedented levels.
+v0876,upscale,形,高級な,860,The hotel is in an upscale neighborhood.
+v0877,vigorous,形,精力的な・活発な,860,The company launched a vigorous campaign.
+v0878,warrant,動,正当化する・保証する,860,The results warrant further study.
+v0879,windfall,名,思いがけない利益,860,The company received a windfall from the sale.

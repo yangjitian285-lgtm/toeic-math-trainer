@@ -1,0 +1,487 @@
+[
+ {
+  "id": "p4_01",
+  "level": 600,
+  "category": "アナウンス: 空港",
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Attention, passengers on Flight 218 to Vancouver. Due to heavy fog, the departure has been delayed by approximately one hour. The new departure time is 3:45 P.M. Passengers are asked to remain in the waiting area near Gate 12. As an apology for the inconvenience, the airline is offering meal vouchers, which can be picked up at the service counter next to the gate. We will provide further updates as soon as possible. Thank you for your patience."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the reason for the delay?",
+    "choices": [
+     "A mechanical problem",
+     "Bad weather",
+     "A crew shortage",
+     "Heavy traffic"
+    ],
+    "answer": 1,
+    "explanation": "Due to heavy fog → 悪天候。fog → weather の言い換え。"
+   },
+   {
+    "q": "Where should passengers wait?",
+    "choices": [
+     "At the check-in counter",
+     "Near Gate 12",
+     "In the airport lounge",
+     "At the baggage claim"
+    ],
+    "answer": 1,
+    "explanation": "remain in the waiting area near Gate 12."
+   },
+   {
+    "q": "What is being offered to passengers?",
+    "choices": [
+     "Hotel rooms",
+     "Seat upgrades",
+     "Meal vouchers",
+     "Free parking"
+    ],
+    "answer": 2,
+    "explanation": "the airline is offering meal vouchers."
+   }
+  ]
+ },
+ {
+  "id": "p4_02",
+  "level": 600,
+  "category": "電話メッセージ: 予約確認",
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Hi, Ms. Rivera, this is Tom from Greenfield Dental Clinic. I'm calling to remind you of your appointment tomorrow, Tuesday, at 10:30 A.M. Please remember to bring your insurance card, since we need to update our records. If you need to reschedule, please call us at 555-0143 before 5 P.M. today. Otherwise, we'll see you tomorrow. Thank you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the speaker calling?",
+    "choices": [
+     "To confirm a payment",
+     "To remind the listener of an appointment",
+     "To offer a new service",
+     "To cancel a reservation"
+    ],
+    "answer": 1,
+    "explanation": "I'm calling to remind you of your appointment. 電話の目的は I'm calling to ～ の直後。"
+   },
+   {
+    "q": "What should the listener bring?",
+    "choices": [
+     "A receipt",
+     "An insurance card",
+     "A medical report",
+     "A credit card"
+    ],
+    "answer": 1,
+    "explanation": "remember to bring your insurance card."
+   },
+   {
+    "q": "What should the listener do to reschedule?",
+    "choices": [
+     "Send an e-mail",
+     "Visit the clinic",
+     "Call before 5 P.M. today",
+     "Fill out a form online"
+    ],
+    "answer": 2,
+    "explanation": "please call us ... before 5 P.M. today."
+   }
+  ]
+ },
+ {
+  "id": "p4_03",
+  "level": 730,
+  "category": "社内連絡: 新システム",
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Good morning, everyone. As you know, we'll start using the new expense reporting software next Monday. With this system, you'll be able to submit receipts by simply taking a photo with your phone, so there's no more paperwork. To help you get used to it, the IT department will hold short training sessions this Thursday and Friday. Each session takes about thirty minutes. Please sign up for one of them using the link I sent you by e-mail. If you have any questions, contact Ms. Hayashi in IT."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is the talk mainly about?",
+    "choices": [
+     "A new software system",
+     "A change in travel policy",
+     "A department reorganization",
+     "A new office location"
+    ],
+    "answer": 0,
+    "explanation": "the new expense reporting software の導入についての連絡。"
+   },
+   {
+    "q": "According to the speaker, what is an advantage of the system?",
+    "choices": [
+     "It is free of charge.",
+     "It reduces paperwork.",
+     "It works without the Internet.",
+     "It calculates taxes automatically."
+    ],
+    "answer": 1,
+    "explanation": "there's no more paperwork → 書類作業が減る。"
+   },
+   {
+    "q": "What are listeners asked to do?",
+    "choices": [
+     "Download an application",
+     "Submit their receipts today",
+     "Register for a training session",
+     "Contact their managers"
+    ],
+    "answer": 2,
+    "explanation": "Please sign up for one of them → 研修に申し込む。sign up → register の言い換え。"
+   }
+  ]
+ },
+ {
+  "id": "p4_04",
+  "level": 730,
+  "category": "広告: ハウスクリーニング",
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Are you tired of spending your weekends cleaning? Let Sparkle Home Services do the work for you! Our professional team cleans houses and apartments of all sizes, using only environmentally friendly products. And this month only, new customers will receive twenty percent off their first cleaning. To book a visit, just go to our Web site and choose a time that suits you. Sparkle Home Services. We'll make your home shine!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "What kind of business is being advertised?",
+    "choices": [
+     "A furniture store",
+     "A cleaning service",
+     "A real estate agency",
+     "A home repair company"
+    ],
+    "answer": 1,
+    "explanation": "Our professional team cleans houses and apartments."
+   },
+   {
+    "q": "What does the speaker say about the products the business uses?",
+    "choices": [
+     "They are imported.",
+     "They are environmentally friendly.",
+     "They are sold online.",
+     "They are inexpensive."
+    ],
+    "answer": 1,
+    "explanation": "using only environmentally friendly products."
+   },
+   {
+    "q": "How can new customers receive a discount?",
+    "choices": [
+     "By using the service this month",
+     "By referring a friend",
+     "By signing a one-year contract",
+     "By calling a hotline"
+    ],
+    "answer": 0,
+    "explanation": "this month only, new customers will receive twenty percent off → 今月中に利用すること。"
+   }
+  ]
+ },
+ {
+  "id": "p4_05",
+  "level": 860,
+  "category": "ツアー: 工場見学 (意図問題)",
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Welcome to the Harmon Chocolate Factory. My name is Elena, and I'll be your guide today. The tour will last about an hour. We'll start in the room where the cocoa beans are roasted, and then move on to the production line. Please note that photography is not allowed inside the production area. Now, I know some of you are looking forward to the end of the tour. Well, I can tell you it's worth the wait. Every visitor will receive a box of our newest chocolates to take home. Before we begin, please put on the hairnets that are on the table by the door."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who most likely is the speaker?",
+    "choices": [
+     "A factory owner",
+     "A tour guide",
+     "A store clerk",
+     "A chef"
+    ],
+    "answer": 1,
+    "explanation": "I'll be your guide today."
+   },
+   {
+    "q": "What does the speaker imply when she says, \"it's worth the wait\"?",
+    "choices": [
+     "The tour will start late.",
+     "Visitors will receive a gift at the end.",
+     "The production line is slow.",
+     "Tickets are sold out."
+    ],
+    "answer": 1,
+    "explanation": "意図問題。直後に「全員に新作チョコの箱を配る」と続く → ツアーの最後にお土産がある、という含み。"
+   },
+   {
+    "q": "What are listeners asked to do before the tour begins?",
+    "choices": [
+     "Turn off their phones",
+     "Put on hairnets",
+     "Sign a form",
+     "Leave their bags at the door"
+    ],
+    "answer": 1,
+    "explanation": "Before we begin, please put on the hairnets."
+   }
+  ]
+ },
+ {
+  "id": "p4_06",
+  "level": 860,
+  "category": "ニュース: 地域経済",
+  "script": [
+   {
+    "speaker": "M",
+    "text": "In local business news, Westbrook Electronics announced today that it will open a new research center in Springfield next spring. The center is expected to create around two hundred jobs, mainly for engineers and technicians. Mayor Ann Collins said the project would bring significant benefits to the region's economy. Construction will begin in July, and the company will start accepting job applications in January. More details are available on the company's Web site."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What did Westbrook Electronics announce?",
+    "choices": [
+     "A merger with another company",
+     "The opening of a new facility",
+     "The launch of a new product",
+     "A change in leadership"
+    ],
+    "answer": 1,
+    "explanation": "open a new research center → 新施設の開設。center → facility の言い換え。"
+   },
+   {
+    "q": "According to the speaker, what will happen in July?",
+    "choices": [
+     "Construction will start.",
+     "Job applications will be accepted.",
+     "The mayor will visit the site.",
+     "The center will open."
+    ],
+    "answer": 0,
+    "explanation": "Construction will begin in July. 応募受付は January なので混同しないこと。"
+   },
+   {
+    "q": "Who is Ann Collins?",
+    "choices": [
+     "An engineer",
+     "A company president",
+     "A city official",
+     "A news reporter"
+    ],
+    "answer": 2,
+    "explanation": "Mayor（市長）→ A city official（市の職員・役人）。"
+   }
+  ]
+ },
+ {
+  "id": "p4_07",
+  "level": 730,
+  "category": "会議: 業績報告",
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Good morning, everyone. Before we start, I'd like to share some good news. Our online sales for the second quarter rose by eighteen percent, mainly thanks to the new mobile app we launched in April. However, we've received a number of complaints that the checkout process takes too long. So, starting next week, the design team will be testing a simplified version with a small group of customers. I'd like each department head to send me any customer feedback you've collected by Thursday, so that we can include it in the review."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What contributed to the increase in online sales?",
+    "choices": [
+     "A new mobile app",
+     "A price reduction",
+     "A television advertisement",
+     "A new store opening"
+    ],
+    "answer": 0,
+    "explanation": "mainly thanks to the new mobile app we launched in April."
+   },
+   {
+    "q": "What problem does the speaker mention?",
+    "choices": [
+     "The checkout process is slow.",
+     "Deliveries are late.",
+     "Products are out of stock.",
+     "The Web site is often down."
+    ],
+    "answer": 0,
+    "explanation": "the checkout process takes too long. 本文の takes too long が選択肢では slow に言い換え。"
+   },
+   {
+    "q": "What are department heads asked to do?",
+    "choices": [
+     "Send customer feedback",
+     "Test a new design",
+     "Prepare a sales report",
+     "Attend a training session"
+    ],
+    "answer": 0,
+    "explanation": "send me any customer feedback you've collected by Thursday."
+   }
+  ]
+ },
+ {
+  "id": "p4_08",
+  "level": 730,
+  "category": "ラジオ: 交通情報",
+  "script": [
+   {
+    "speaker": "M",
+    "text": "This is Ray Collins with your morning traffic update. Drivers heading downtown should expect delays on Highway 9, where a truck has broken down in the left lane. Crews are working to remove it, but traffic is backed up for about three kilometers. If you can, take Riverside Drive instead. Also, a reminder that the Elm Street bridge will be closed this weekend for repainting, so plan your trips accordingly. Up next, we'll have the weather forecast, followed by an interview with the organizer of this year's city marathon."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is causing delays on Highway 9?",
+    "choices": [
+     "A vehicle has broken down.",
+     "Road construction is underway.",
+     "There is heavy snow.",
+     "A bridge is closed."
+    ],
+    "answer": 0,
+    "explanation": "a truck has broken down in the left lane."
+   },
+   {
+    "q": "What does the speaker recommend?",
+    "choices": [
+     "Using a different road",
+     "Taking public transportation",
+     "Leaving home later",
+     "Checking a Web site"
+    ],
+    "answer": 0,
+    "explanation": "take Riverside Drive instead."
+   },
+   {
+    "q": "What will listeners hear next?",
+    "choices": [
+     "A weather forecast",
+     "An interview",
+     "A sports report",
+     "An advertisement"
+    ],
+    "answer": 0,
+    "explanation": "Up next, we'll have the weather forecast, followed by an interview. 直後は天気予報、その後にインタビュー。順序に注意。"
+   }
+  ]
+ },
+ {
+  "id": "p4_09",
+  "level": 860,
+  "category": "留守電: 採用連絡 (意図問題)",
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Hello, Mr. Grant. This is Linda Moore from Bayside Engineering, returning your call about the project manager position. Thank you again for coming in for the interview last Friday. The team was very impressed with your experience in large construction projects. We'd like to invite you for a second interview with our director next week. I know you mentioned you're traveling on Tuesday and Wednesday. Well, Thursday morning is still open. Please call me back at 555-0187 to confirm a time. I'll also e-mail you a short skills assessment that we ask all final candidates to complete."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why is the speaker calling?",
+    "choices": [
+     "To invite the listener to another interview",
+     "To offer the listener a job",
+     "To cancel an appointment",
+     "To request a reference"
+    ],
+    "answer": 0,
+    "explanation": "We'd like to invite you for a second interview with our director next week."
+   },
+   {
+    "q": "What does the speaker imply when she says, \"Thursday morning is still open\"?",
+    "choices": [
+     "The listener could meet on Thursday.",
+     "The office is closed on Thursday afternoon.",
+     "The director is busy all week.",
+     "The listener missed a deadline."
+    ],
+    "answer": 0,
+    "explanation": "意図問題。火・水は出張と聞いている → 木曜午前なら面接可能、という提案。"
+   },
+   {
+    "q": "What will the speaker send by e-mail?",
+    "choices": [
+     "A skills assessment",
+     "A contract",
+     "A map of the office",
+     "A job description"
+    ],
+    "answer": 0,
+    "explanation": "I'll also e-mail you a short skills assessment."
+   }
+  ]
+ },
+ {
+  "id": "p4_10",
+  "level": 860,
+  "category": "ツアー: 美術館 (図表問題)",
+  "graphic": {
+   "title": "Museum Floor Guide",
+   "header": [
+    "Floor",
+    "Exhibit"
+   ],
+   "rows": [
+    [
+     "1F",
+     "Modern Sculpture"
+    ],
+    [
+     "2F",
+     "Asian Ceramics"
+    ],
+    [
+     "3F",
+     "Photography"
+    ],
+    [
+     "4F",
+     "Special Exhibit"
+    ]
+   ]
+  },
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Welcome to the Harbor City Museum. I'm Paul, and I'll be your guide this afternoon. We'll begin on the first floor and work our way up. Please note that the photography gallery is closed today while a new collection is being installed, so we'll skip that floor. The tour will end at our special exhibit on the top floor, which features paintings on loan from a museum in Madrid. Photos are allowed in most areas, but please turn off your flash. And if you'd like to buy souvenirs, our gift shop offers a ten percent discount to tour participants."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Look at the graphic. Which floor will the tour skip?",
+    "choices": [
+     "1F",
+     "2F",
+     "3F",
+     "4F"
+    ],
+    "answer": 2,
+    "explanation": "図表問題。photography gallery is closed today → 図表で Photography は 3F。"
+   },
+   {
+    "q": "What does the speaker say about the special exhibit?",
+    "choices": [
+     "It features borrowed paintings.",
+     "It opens next month.",
+     "It requires an extra ticket.",
+     "It is on the first floor."
+    ],
+    "answer": 0,
+    "explanation": "paintings on loan from a museum in Madrid. on loan（貸し出し中）が borrowed に言い換え。"
+   },
+   {
+    "q": "What are tour participants offered?",
+    "choices": [
+     "A discount at the gift shop",
+     "A free audio guide",
+     "A museum catalog",
+     "Free parking"
+    ],
+    "answer": 0,
+    "explanation": "our gift shop offers a ten percent discount to tour participants."
+   }
+  ]
+ }
+]
