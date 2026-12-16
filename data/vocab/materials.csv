@@ -1,0 +1,81 @@
+id,word,pos,meaning,example,example_ja,note
+mt001,crystal structure,名,結晶構造,All five elements have different crystal structures at room temperature.,5 元素は室温でそれぞれ異なる結晶構造をもつ。,
+mt002,lattice,名,格子,Solute atoms distort the crystal lattice.,溶質原子は結晶格子をひずませる。,
+mt003,lattice parameter,名,格子定数,The lattice parameter of the BCC phase is about 3.3 Å.,BCC 相の格子定数は約 3.3 Å である。,lattice constant とも言う
+mt004,unit cell,名,単位胞,A BCC unit cell contains two atoms.,BCC の単位胞には 2 個の原子が含まれる。,
+mt005,body-centered cubic,名,体心立方（BCC）,"Mo, Nb, and Ta have a body-centered cubic structure.",Mo・Nb・Ta は体心立方構造をもつ。,"BCC は ""B-C-C"" と読む"
+mt006,face-centered cubic,名,面心立方（FCC）,FCC metals are generally more ductile than BCC metals.,一般に FCC 金属は BCC 金属より延性が高い。,
+mt007,hexagonal close-packed,名,六方最密（HCP）,Hf and Ti have a hexagonal close-packed structure at room temperature.,Hf と Ti は室温で六方最密構造をもつ。,
+mt008,grain,名,結晶粒,The grains are elongated along the build direction.,結晶粒は造形方向に伸びている。,
+mt009,grain boundary,名,粒界,Cracks propagated along the grain boundaries.,割れは粒界に沿って進展した。,
+mt010,grain size,名,結晶粒径,The grain size was measured from the EBSD maps.,結晶粒径は EBSD マップから測定した。,
+mt011,polycrystalline,形,多結晶の,Most engineering alloys are polycrystalline.,ほとんどの実用合金は多結晶である。,single crystal 単結晶
+mt012,orientation,名,方位,Each grain has a different crystallographic orientation.,各結晶粒は異なる結晶方位をもつ。,
+mt013,misorientation,名,方位差,Boundaries with a misorientation above 15° were defined as high-angle grain boundaries.,方位差 15° 以上の境界を大角粒界と定義した。,
+mt014,texture,名,集合組織,A strong texture develops during directional solidification.,一方向凝固中に強い集合組織が発達する。,日常語の「質感」ではない
+mt015,dislocation,名,転位,The as-built specimen contains a high density of dislocations.,造形まま材は高密度の転位を含む。,dislocation density 転位密度
+mt016,slip,名,すべり,Plastic deformation in BCC metals occurs mainly by slip on {110} planes.,BCC 金属の塑性変形は主に {110} 面でのすべりで起こる。,slip system すべり系
+mt017,vacancy,名,空孔,Vacancies play an important role in diffusion.,空孔は拡散で重要な役割を果たす。,
+mt018,interstitial,形,侵入型の,"Interstitial elements such as oxygen and nitrogen embrittle refractory metals.",酸素や窒素などの侵入型元素は耐火金属を脆化させる。,substitutional 置換型の
+mt019,substitutional,形,置換型の,Most alloying elements form substitutional solid solutions.,ほとんどの合金元素は置換型固溶体を作る。,
+mt020,defect,名,欠陥,Lattice defects affect both strength and diffusion.,格子欠陥は強度と拡散の両方に影響する。,point/line/planar defect 点/線/面欠陥
+mt021,twin,名,双晶,Deformation twins were observed after compression.,圧縮後に変形双晶が観察された。,
+mt022,diffusion,名,拡散,Diffusion is slow in alloys containing many refractory elements.,多くの耐火元素を含む合金では拡散が遅い。,
+mt023,diffusion coefficient,名,拡散係数,The diffusion coefficient follows an Arrhenius relationship.,拡散係数はアレニウスの関係に従う。,diffusivity とも言う
+mt024,activation energy,名,活性化エネルギー,The activation energy for grain growth was 350 kJ/mol.,粒成長の活性化エネルギーは 350 kJ/mol であった。,
+mt025,solid solution,名,固溶体,The alloy forms a single-phase solid solution.,この合金は単相の固溶体を形成する。,
+mt026,solute,名,溶質,Solute atoms segregate to grain boundaries.,溶質原子は粒界に偏析する。,solvent 溶媒
+mt027,solubility,名,固溶度・溶解度,The solubility of oxygen in Ti is high.,Ti 中の酸素の固溶度は高い。,
+mt028,phase,名,相,A second phase precipitated during aging.,時効中に第二相が析出した。,発音 /feɪz/
+mt029,phase diagram,名,状態図,The phase diagram was calculated using the CALPHAD method.,状態図は CALPHAD 法で計算した。,
+mt030,phase transformation,名,相変態,The BCC-to-HCP phase transformation is sluggish.,BCC から HCP への相変態は遅い。,
+mt031,equilibrium,名,平衡,The alloy is not in equilibrium in the as-built state.,造形まま状態の合金は平衡状態にない。,
+mt032,metastable,形,準安定な,A metastable phase formed during rapid cooling.,急冷中に準安定相が生成した。,
+mt033,nucleation,名,核生成,Nucleation occurs preferentially at grain boundaries.,核生成は粒界で優先的に起こる。,
+mt034,growth,名,成長,The growth of precipitates is controlled by diffusion.,析出物の成長は拡散に律速される。,
+mt035,precipitate,名,析出物,Fine precipitates were observed inside the grains.,粒内に微細な析出物が観察された。,動詞「析出する」もある。発音 名 /prɪˈsɪpɪtət/
+mt036,precipitation,名,析出,Precipitation occurred at intermediate temperatures.,中間温度域で析出が起こった。,
+mt037,matrix,名,母相,The precipitates are coherent with the BCC matrix.,析出物は BCC 母相と整合である。,複数形 matrices
+mt038,intermetallic compound,名,金属間化合物,Brittle intermetallic compounds should be avoided.,脆い金属間化合物は避けるべきである。,
+mt039,ordered,形,規則の,The B2 phase is an ordered variant of the BCC structure.,B2 相は BCC 構造の規則相である。,disordered 不規則の
+mt040,alloy,名,合金,The alloy was designed for high-temperature use.,この合金は高温用途向けに設計された。,
+mt041,element,名,元素,Hafnium is a reactive element that easily picks up oxygen.,Hf は酸素を取り込みやすい活性な元素である。,
+mt042,composition,名,組成,The chemical composition was measured by ICP analysis.,化学組成は ICP 分析で測定した。,nominal composition 狙い組成
+mt043,impurity,名,不純物,Impurities such as oxygen are difficult to remove.,酸素などの不純物は除去が難しい。,
+mt044,oxide,名,酸化物,Hf oxide particles were found at the melt pool boundaries.,溶融池境界に Hf 酸化物粒子が見つかった。,
+mt045,strength,名,強度,The alloy combines high strength with good ductility.,この合金は高強度と良好な延性を兼ね備える。,
+mt046,ductility,名,延性,Ductility is a major issue for refractory alloys.,延性は耐火合金の大きな課題である。,形容詞 ductile
+mt047,brittle,形,脆い,The as-built specimen was brittle in tension.,造形まま材は引張で脆かった。,名詞 brittleness
+mt048,hardness,名,硬さ,The hardness decreased after recrystallization.,再結晶後に硬さは低下した。,
+mt049,toughness,名,靱性,Fracture toughness is important for structural use.,構造用途には破壊靱性が重要である。,
+mt050,elastic,形,弾性の,The elastic modulus was measured by nanoindentation.,弾性率はナノインデンテーションで測定した。,
+mt051,plastic deformation,名,塑性変形,Plastic deformation introduces dislocations.,塑性変形は転位を導入する。,
+mt052,yield strength,名,降伏強度,The yield strength at 1000 °C was 600 MPa.,1000 °C での降伏強度は 600 MPa であった。,0.2% proof stress 0.2% 耐力
+mt053,work hardening,名,加工硬化,The alloy showed little work hardening.,この合金はほとんど加工硬化を示さなかった。,strain hardening とも言う
+mt054,solid-solution strengthening,名,固溶強化,Solid-solution strengthening is the main strengthening mechanism in RHEAs.,固溶強化は RHEA の主要な強化機構である。,
+mt055,precipitation strengthening,名,析出強化,Precipitation strengthening can further increase the strength.,析出強化によりさらに強度を高められる。,precipitation hardening とも言う
+mt056,Hall–Petch relationship,名,ホール・ペッチの関係,The grain size dependence of strength follows the Hall–Petch relationship.,強度の粒径依存性はホール・ペッチの関係に従う。,
+mt057,melting point,名,融点,Ta has the highest melting point among the five elements.,5 元素の中で Ta の融点が最も高い。,
+mt058,entropy,名,エントロピー,High mixing entropy stabilizes solid solutions.,高い混合エントロピーは固溶体を安定化する。,
+mt059,enthalpy,名,エンタルピー,A negative mixing enthalpy promotes compound formation.,負の混合エンタルピーは化合物形成を促す。,
+mt060,Gibbs free energy,名,ギブズ自由エネルギー,The phase with the lowest Gibbs free energy is stable.,ギブズ自由エネルギーが最も低い相が安定である。,
+mt061,driving force,名,駆動力,The driving force for grain growth is the reduction of grain boundary energy.,粒成長の駆動力は粒界エネルギーの減少である。,
+mt062,kinetics,名,速度論・反応速度,The kinetics of precipitation are slow below 800 °C.,800 °C 以下では析出の速度は遅い。,thermodynamics 熱力学と対で使う
+mt063,thermodynamics,名,熱力学,Thermodynamics tells us which phase is stable.,どの相が安定かは熱力学が教えてくれる。,
+mt064,coherent,形,整合の,Coherent precipitates are effective obstacles to dislocations.,整合析出物は転位の有効な障害物となる。,incoherent 非整合の
+mt065,lattice misfit,名,格子ミスフィット,The lattice misfit between the two phases is small.,2 相間の格子ミスフィットは小さい。,
+mt066,segregation,名,偏析,Elemental segregation was observed at the cell boundaries.,セル境界で元素の偏析が観察された。,動詞 segregate
+mt067,solidification,名,凝固,Rapid solidification produces a fine microstructure.,急速凝固は微細な組織をもたらす。,動詞 solidify
+mt068,dendrite,名,デンドライト・樹枝状晶,Coarse dendrites formed in the arc-melted ingot.,アーク溶解インゴットには粗大なデンドライトが生成した。,interdendritic デンドライト間の
+mt069,microstructure,名,（金属）組織・微細組織,The microstructure changed drastically after heat treatment.,熱処理後に組織は大きく変化した。,可算名詞としても使う
+mt070,eutectic,形,共晶の,A eutectic structure formed between the dendrites.,デンドライト間に共晶組織が生成した。,発音 /juːˈtektɪk/（a ではなく a eutectic）
+mt071,solvus,名,ソルバス（固溶限）温度,The precipitates dissolved above the solvus temperature.,析出物はソルバス温度以上で固溶した。,
+mt072,anisotropy,名,異方性,Columnar grains cause anisotropy in mechanical properties.,柱状晶は機械的性質に異方性をもたらす。,形容詞 anisotropic / isotropic 等方的な
+mt073,strain,名,ひずみ,The specimen fractured at a strain of 5%.,試料はひずみ 5% で破断した。,stress 応力と区別
+mt074,stress,名,応力,High thermal stress develops during printing.,造形中に大きな熱応力が発生する。,
+mt075,fracture,名,破壊・破断,Fracture occurred without noticeable plastic deformation.,目立った塑性変形なしに破断が起こった。,
+mt076,crack,名,き裂・割れ,Cracks initiated at pores near the surface.,き裂は表面近くの気孔から発生した。,crack initiation 発生 / propagation 進展
+mt077,stacking fault,名,積層欠陥,Stacking faults are rarely observed in BCC metals.,BCC 金属では積層欠陥はほとんど観察されない。,
+mt078,interatomic,形,原子間の,Interatomic bonding determines the elastic modulus.,原子間結合が弾性率を決める。,
+mt079,alloying element,名,合金元素,Adding Ti as an alloying element reduces the density.,合金元素として Ti を加えると密度が下がる。,
+mt080,binary,形,2 元系の,The Mo–Nb binary system forms a complete solid solution.,Mo–Nb 2 元系は全率固溶体を形成する。,ternary 3 元系 / quaternary 4 元系 / quinary 5 元系

@@ -1,0 +1,436 @@
+{
+  "title": "Microstructural Evolution of Additively Manufactured HfMoNbTaTi Refractory High-Entropy Alloy during Heat Treatment",
+  "title_ja": "積層造形 HfMoNbTaTi 耐火高エントロピー合金の熱処理に伴う組織変化",
+  "note_ja": "10 分発表（＋質疑数分）を想定した模範原稿です（約 885 語）。数値・結果は英語練習用の架空の例なので、「原稿を編集」で自分のデータに置き換えてください。話している間は 1 分あたり 110〜130 語、図を指す間を含めて全体で約 90〜100 語/分が目安です。",
+  "slides": [
+    {
+      "id": "p01",
+      "n": 1,
+      "title": "Title",
+      "title_ja": "タイトル",
+      "seconds": 25,
+      "bullets": [
+        "Microstructural Evolution of Additively Manufactured HfMoNbTaTi RHEA during Heat Treatment",
+        "Name, Affiliation"
+      ],
+      "lines": [
+        {
+          "en": "Thank you, Chair, for the kind introduction.",
+          "ja": "座長、ご紹介ありがとうございます。"
+        },
+        {
+          "en": "Good afternoon, everyone. My name is Taro Yamada from Sakura University.",
+          "ja": "皆さん、こんにちは。さくら大学の山田太郎です。"
+        },
+        {
+          "en": "Today, I'd like to talk about how the microstructure of an additively manufactured HfMoNbTaTi alloy changes during heat treatment.",
+          "ja": "本日は、積層造形した HfMoNbTaTi 合金の組織が熱処理中にどう変化するかについてお話しします。"
+        }
+      ],
+      "tip": "名前と所属は自分のものに。タイトルを全部読むより「何の話か」を一文で。最初の 30 秒はゆっくり、笑顔で。"
+    },
+    {
+      "id": "p02",
+      "n": 2,
+      "title": "Outline",
+      "title_ja": "発表の構成",
+      "seconds": 25,
+      "bullets": [
+        "Background",
+        "Objective",
+        "Experimental procedure",
+        "Results and discussion",
+        "Summary"
+      ],
+      "lines": [
+        {
+          "en": "This is the outline of my presentation.",
+          "ja": "発表の構成です。"
+        },
+        {
+          "en": "First, I'll explain the background and the objective of this study.",
+          "ja": "まず、本研究の背景と目的を説明します。"
+        },
+        {
+          "en": "Then, I'll describe the experimental procedure, and after that, I'll show the results and discuss them.",
+          "ja": "次に実験方法を説明し、その後、結果を示して考察します。"
+        },
+        {
+          "en": "Finally, I'll summarize the main findings.",
+          "ja": "最後に主な結果をまとめます。"
+        }
+      ],
+      "tip": "First / Then / After that / Finally の 4 語で構成を示す。ここは短く。"
+    },
+    {
+      "id": "p03",
+      "n": 3,
+      "title": "Background: Refractory high-entropy alloys",
+      "title_ja": "背景: 耐火高エントロピー合金",
+      "seconds": 50,
+      "bullets": [
+        "Ni-based superalloys: limited to ~1100 °C",
+        "RHEAs: high strength above 1000 °C",
+        "Issue: poor room-temperature ductility, difficult processing"
+      ],
+      "lines": [
+        {
+          "en": "Let me start with the background.",
+          "ja": "背景から始めます。"
+        },
+        {
+          "en": "Nickel-based superalloys are widely used in gas turbines, but their operating temperature is limited to about 1100 degrees Celsius.",
+          "ja": "Ni 基超合金はガスタービンに広く使われていますが、使用温度は約 1100 °C に制限されています。"
+        },
+        {
+          "en": "To go beyond this limit, refractory high-entropy alloys, or RHEAs, have attracted a lot of attention.",
+          "ja": "この限界を超えるため、耐火高エントロピー合金、RHEA が大きな注目を集めています。"
+        },
+        {
+          "en": "RHEAs consist of several refractory elements in nearly equal amounts, and many of them keep high strength above 1000 degrees.",
+          "ja": "RHEA は複数の耐火元素をほぼ等量含み、その多くは 1000 °C 以上でも高い強度を保ちます。"
+        },
+        {
+          "en": "However, they are usually brittle at room temperature, and they are very difficult to process by casting or forging.",
+          "ja": "しかし、通常は室温で脆く、鋳造や鍛造による加工が非常に困難です。"
+        }
+      ],
+      "tip": "However の前で少し間を置くと、ここからが課題だと伝わる。"
+    },
+    {
+      "id": "p04",
+      "n": 4,
+      "title": "Background: Additive manufacturing of RHEAs",
+      "title_ja": "背景: RHEA の積層造形",
+      "seconds": 45,
+      "bullets": [
+        "L-PBF: near-net-shape, complex geometry",
+        "Rapid solidification → fine cells, segregation, high dislocation density",
+        "Post-build heat treatment is necessary but not well understood"
+      ],
+      "lines": [
+        {
+          "en": "This is where additive manufacturing, especially laser powder bed fusion, comes in.",
+          "ja": "そこで積層造形、特にレーザ粉末床溶融結合法の出番です。"
+        },
+        {
+          "en": "L-PBF can produce near-net-shape parts with complex geometries, so machining is minimized.",
+          "ja": "L-PBF は複雑形状のニアネットシェイプ部品を作れるので、機械加工を最小限にできます。"
+        },
+        {
+          "en": "On the other hand, the extremely high cooling rate produces a non-equilibrium microstructure, with fine cells, elemental segregation, and a high density of dislocations.",
+          "ja": "一方で、極めて高い冷却速度により、微細なセル、元素偏析、高密度の転位をもつ非平衡組織が生じます。"
+        },
+        {
+          "en": "Therefore, post-build heat treatment is necessary to control the microstructure.",
+          "ja": "そのため、組織を制御するには造形後の熱処理が必要です。"
+        },
+        {
+          "en": "However, little is known about how the printed microstructure of RHEAs changes during heat treatment.",
+          "ja": "しかし、RHEA の造形組織が熱処理中にどう変化するかはほとんど知られていません。"
+        }
+      ],
+      "tip": "On the other hand / Therefore / However の論理の流れを強調して読む。研究ギャップ（little is known）は特にはっきり。"
+    },
+    {
+      "id": "p05",
+      "n": 5,
+      "title": "Objective",
+      "title_ja": "目的",
+      "seconds": 25,
+      "bullets": [
+        "To clarify the microstructural evolution of L-PBF HfMoNbTaTi during heat treatment",
+        "Focus: segregation, recrystallization, grain growth, hardness"
+      ],
+      "lines": [
+        {
+          "en": "So, the objective of this study is to clarify the microstructural evolution of L-PBF-processed HfMoNbTaTi during heat treatment.",
+          "ja": "そこで、本研究の目的は、L-PBF で造形した HfMoNbTaTi の熱処理中の組織変化を明らかにすることです。"
+        },
+        {
+          "en": "In particular, we focused on three points: the removal of segregation, recrystallization and grain growth, and the change in hardness.",
+          "ja": "特に、偏析の解消、再結晶と粒成長、硬さの変化の 3 点に注目しました。"
+        }
+      ],
+      "tip": "目的は発表で一番大事な一文。ゆっくり、聴衆を見て言う。three points と数を先に言う。"
+    },
+    {
+      "id": "p06",
+      "n": 6,
+      "title": "Experimental: Materials and printing",
+      "title_ja": "実験方法: 材料と造形",
+      "seconds": 50,
+      "bullets": [
+        "Gas-atomized equiatomic HfMoNbTaTi powder (15–45 μm)",
+        "L-PBF: 300 W, 600 mm/s, 80 μm hatch, 30 μm layer, 67° rotation",
+        "Ar atmosphere, O2 < 100 ppm"
+      ],
+      "lines": [
+        {
+          "en": "Let's move on to the experimental procedure.",
+          "ja": "実験方法に移ります。"
+        },
+        {
+          "en": "We used gas-atomized powder with a nominal composition of equiatomic HfMoNbTaTi and a particle size of 15 to 45 micrometers.",
+          "ja": "狙い組成が等原子比 HfMoNbTaTi、粒径 15〜45 μm のガスアトマイズ粉末を用いました。"
+        },
+        {
+          "en": "Cubic specimens were built using the conditions shown in this table.",
+          "ja": "立方体試料をこの表に示した条件で造形しました。"
+        },
+        {
+          "en": "The laser power was 300 watts, the scan speed was 600 millimeters per second, and the scan direction was rotated by 67 degrees between layers.",
+          "ja": "レーザ出力は 300 W、走査速度は 600 mm/s で、走査方向は層ごとに 67° 回転させました。"
+        },
+        {
+          "en": "The build chamber was filled with argon to keep the oxygen level below 100 ppm.",
+          "ja": "酸素濃度を 100 ppm 未満に保つため、造形チャンバーはアルゴンで満たしました。"
+        }
+      ],
+      "tip": "条件の数字は全部読まず、表を指して重要なものだけ。単位の読み方（watts, millimeters per second）を練習。"
+    },
+    {
+      "id": "p07",
+      "n": 7,
+      "title": "Experimental: Heat treatment and characterization",
+      "title_ja": "実験方法: 熱処理と評価",
+      "seconds": 40,
+      "bullets": [
+        "Annealing: 1000–1600 °C, 1–100 h, sealed in quartz tubes (Ar), water quenched",
+        "SEM-BSE, EDS, EBSD (step 0.5 μm), XRD",
+        "Vickers hardness (HV1)"
+      ],
+      "lines": [
+        {
+          "en": "The as-built specimens were sealed in quartz tubes under argon and annealed at temperatures between 1000 and 1600 degrees for 1 to 100 hours, followed by water quenching.",
+          "ja": "造形まま試料はアルゴン封入した石英管に入れ、1000〜1600 °C で 1〜100 時間焼鈍した後、水冷しました。"
+        },
+        {
+          "en": "The microstructure was characterized by SEM, EDS, EBSD, and XRD.",
+          "ja": "組織は SEM、EDS、EBSD、XRD で評価しました。"
+        },
+        {
+          "en": "Recrystallized grains were defined as grains with a grain orientation spread of less than one degree.",
+          "ja": "再結晶粒は、GOS が 1° 未満の結晶粒と定義しました。"
+        },
+        {
+          "en": "We also measured the Vickers hardness to evaluate the mechanical response.",
+          "ja": "また、機械的な応答を評価するためビッカース硬さを測定しました。"
+        }
+      ],
+      "tip": "定義（GOS < 1°）は質疑で聞かれやすいので、ここで明言しておく。"
+    },
+    {
+      "id": "p08",
+      "n": 8,
+      "title": "Results: As-built microstructure",
+      "title_ja": "結果: 造形まま組織",
+      "seconds": 70,
+      "bullets": [
+        "Relative density 99.6%, no cracks",
+        "Single BCC phase (a ≈ 3.30 Å)",
+        "Columnar grains // BD, <001> texture",
+        "Cells ~1 μm: Ta, Mo in cell cores; Hf, Ti at cell boundaries"
+      ],
+      "lines": [
+        {
+          "en": "Now, let's look at the results. First, I'll show the as-built microstructure.",
+          "ja": "では結果を見ていきます。まず造形まま組織を示します。"
+        },
+        {
+          "en": "The relative density was 99.6 percent, and no cracks were observed in the cross section.",
+          "ja": "相対密度は 99.6% で、断面に割れは観察されませんでした。"
+        },
+        {
+          "en": "The XRD pattern shows only the peaks of a single BCC phase.",
+          "ja": "XRD パターンには BCC 単相のピークだけが見られます。"
+        },
+        {
+          "en": "In this IPF map, you can see columnar grains elongated along the build direction, with a strong zero-zero-one texture.",
+          "ja": "この IPF マップでは、造形方向に伸びた柱状晶と強い <001> 集合組織が見られます。"
+        },
+        {
+          "en": "At higher magnification, there is a fine cellular structure with a cell size of about one micrometer.",
+          "ja": "高倍率では、セルサイズ約 1 μm の微細なセル組織があります。"
+        },
+        {
+          "en": "The EDS maps show that tantalum and molybdenum are enriched in the cell cores, whereas hafnium and titanium are enriched at the cell boundaries.",
+          "ja": "EDS マップから、タンタルとモリブデンはセル中心部に、ハフニウムとチタンはセル境界に濃化していることがわかります。"
+        }
+      ],
+      "tip": "図を指しながら On the left / In this map / At higher magnification と視線を誘導する。"
+    },
+    {
+      "id": "p09",
+      "n": 9,
+      "title": "Results: Microstructure after annealing",
+      "title_ja": "結果: 焼鈍後の組織",
+      "seconds": 50,
+      "bullets": [
+        "≤ 1100 °C: no visible change",
+        "1200 °C: segregation removed, grains retained (recovery)",
+        "1300 °C: recrystallization starts at melt pool boundaries",
+        "1400 °C: ~90% recrystallized, weaker texture"
+      ],
+      "lines": [
+        {
+          "en": "This slide shows the microstructures after annealing for ten hours at different temperatures.",
+          "ja": "このスライドは、各温度で 10 時間焼鈍した後の組織を示しています。"
+        },
+        {
+          "en": "Up to 1100 degrees, there was no visible change in the microstructure.",
+          "ja": "1100 °C までは、組織に目に見える変化はありませんでした。"
+        },
+        {
+          "en": "At 1200 degrees, the cellular segregation disappeared, but the columnar grains were retained.",
+          "ja": "1200 °C では、セル状偏析は消失しましたが、柱状晶は保たれていました。"
+        },
+        {
+          "en": "Recrystallization started at 1300 degrees. New equiaxed grains appeared mainly along the melt pool boundaries.",
+          "ja": "再結晶は 1300 °C で始まりました。新しい等軸粒は主に溶融池境界に沿って現れました。"
+        },
+        {
+          "en": "At 1400 degrees, about 90 percent of the area was recrystallized, and the texture became much weaker.",
+          "ja": "1400 °C では面積の約 90% が再結晶し、集合組織は大きく弱まりました。"
+        }
+      ],
+      "tip": "温度ごとの変化を「At ～ degrees, ...」の同じ型で繰り返すと聞きやすい。"
+    },
+    {
+      "id": "p10",
+      "n": 10,
+      "title": "Results: Grain growth and hardness",
+      "title_ja": "結果: 粒成長と硬さ",
+      "seconds": 60,
+      "bullets": [
+        "Grain size: 12 μm (1400 °C) → 85 μm (1600 °C)",
+        "Hardness: ~500 HV (as-built) → ~420 HV (recrystallized)",
+        "Grain growth exponent n ≈ 3"
+      ],
+      "lines": [
+        {
+          "en": "This graph shows the grain size and the hardness as a function of annealing temperature.",
+          "ja": "このグラフは、焼鈍温度に対する結晶粒径と硬さを示しています。"
+        },
+        {
+          "en": "The horizontal axis is the annealing temperature, the left axis is the grain size, and the right axis is the Vickers hardness.",
+          "ja": "横軸は焼鈍温度、左の縦軸は結晶粒径、右の縦軸はビッカース硬さです。"
+        },
+        {
+          "en": "The average grain size increased from 12 micrometers at 1400 degrees to 85 micrometers at 1600 degrees.",
+          "ja": "平均結晶粒径は 1400 °C の 12 μm から 1600 °C の 85 μm に増加しました。"
+        },
+        {
+          "en": "The hardness stayed at around 500 HV up to 1200 degrees and dropped to about 420 HV after recrystallization.",
+          "ja": "硬さは 1200 °C までは約 500 HV を保ち、再結晶後は約 420 HV に低下しました。"
+        },
+        {
+          "en": "From the time dependence, the grain growth exponent was estimated to be about three.",
+          "ja": "時間依存性から、粒成長指数は約 3 と見積もられました。"
+        }
+      ],
+      "tip": "グラフは必ず軸の説明から。2 軸グラフは left axis / right axis と言う。"
+    },
+    {
+      "id": "p11",
+      "n": 11,
+      "title": "Discussion",
+      "title_ja": "考察",
+      "seconds": 60,
+      "bullets": [
+        "Segregation: melting point difference (Ta, Mo solidify first)",
+        "Homogenization (1200 °C) < recrystallization (1300 °C)",
+        "n ≈ 3 → solute drag or oxide pinning"
+      ],
+      "lines": [
+        {
+          "en": "Let me discuss these results.",
+          "ja": "これらの結果を考察します。"
+        },
+        {
+          "en": "First, the segregation pattern can be explained by the difference in melting points. Tantalum and molybdenum solidify first, so they are enriched in the cell cores.",
+          "ja": "第一に、偏析のパターンは融点の違いで説明できます。タンタルとモリブデンが先に凝固するので、セル中心部に濃化します。"
+        },
+        {
+          "en": "Second, the segregation was removed at a lower temperature than the one required for recrystallization.",
+          "ja": "第二に、偏析は再結晶に必要な温度より低い温度で解消しました。"
+        },
+        {
+          "en": "This is because the diffusion distance needed for homogenization is only about the cell size, which is very short.",
+          "ja": "これは、均質化に必要な拡散距離がセルサイズ程度と非常に短いためです。"
+        },
+        {
+          "en": "Third, the grain growth exponent of about three, rather than two, suggests that grain boundary migration is hindered.",
+          "ja": "第三に、粒成長指数が 2 ではなく約 3 であることは、粒界移動が妨げられていることを示唆します。"
+        },
+        {
+          "en": "We think solute drag or pinning by hafnium oxide particles is responsible, but further TEM analysis is needed to clarify this.",
+          "ja": "溶質ドラッグあるいはハフニウム酸化物粒子によるピン止めが原因と考えていますが、明らかにするにはさらなる TEM 解析が必要です。"
+        }
+      ],
+      "tip": "First / Second / Third で論点を数える。断定できない部分は We think / suggests / further analysis is needed でヘッジ。"
+    },
+    {
+      "id": "p12",
+      "n": 12,
+      "title": "Summary",
+      "title_ja": "まとめ",
+      "seconds": 40,
+      "bullets": [
+        "Crack-free, dense, single BCC HfMoNbTaTi by L-PBF",
+        "Segregation removed at 1200 °C without recrystallization",
+        "Recrystallization ≥ 1300 °C; hindered grain growth (n ≈ 3)",
+        "→ Window for homogenization without grain coarsening"
+      ],
+      "lines": [
+        {
+          "en": "Let me summarize my presentation.",
+          "ja": "発表をまとめます。"
+        },
+        {
+          "en": "First, crack-free and dense HfMoNbTaTi specimens with a single BCC phase were fabricated by L-PBF.",
+          "ja": "第一に、L-PBF で割れのない緻密な BCC 単相 HfMoNbTaTi 試料を作製しました。"
+        },
+        {
+          "en": "Second, the cellular segregation was removed at 1200 degrees without recrystallization.",
+          "ja": "第二に、セル状偏析は 1200 °C で再結晶を伴わずに解消しました。"
+        },
+        {
+          "en": "Third, recrystallization required temperatures of 1300 degrees or higher, and grain growth was relatively slow.",
+          "ja": "第三に、再結晶には 1300 °C 以上が必要で、粒成長は比較的遅いものでした。"
+        },
+        {
+          "en": "These results show that there is a temperature window where we can homogenize the alloy without coarsening the grains.",
+          "ja": "これらの結果は、結晶粒を粗大化させずに合金を均質化できる温度範囲があることを示しています。"
+        }
+      ],
+      "tip": "最後の一文が take-home message。ここが一番伝わるように、ゆっくり。"
+    },
+    {
+      "id": "p13",
+      "n": 13,
+      "title": "Future work and acknowledgments",
+      "title_ja": "今後の課題と謝辞",
+      "seconds": 30,
+      "bullets": [
+        "Future: high-temperature compression, TEM of oxides, comparison with arc-melted alloy",
+        "Acknowledgments"
+      ],
+      "lines": [
+        {
+          "en": "In future work, we plan to evaluate the high-temperature compressive properties and compare the printed alloy with an arc-melted alloy.",
+          "ja": "今後は、高温圧縮特性を評価し、造形合金をアーク溶解材と比較する予定です。"
+        },
+        {
+          "en": "This work was supported by a research grant, and I would like to thank my supervisor and lab members.",
+          "ja": "本研究は研究助成の支援を受けました。指導教員と研究室のメンバーに感謝します。"
+        },
+        {
+          "en": "That's all for my presentation. Thank you for your attention.",
+          "ja": "以上で発表を終わります。ご清聴ありがとうございました。"
+        }
+      ],
+      "tip": "Thank you for your attention の後は、笑顔で座長を見て質疑を待つ。"
+    }
+  ]
+}

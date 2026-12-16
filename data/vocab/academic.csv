@@ -1,0 +1,85 @@
+id,word,pos,meaning,example,example_ja,note
+ac001,analyze,動,分析する,We analyzed the microstructure of the as-built specimens using SEM.,造形まま試料の組織を SEM で分析した。,名詞は analysis（複数形 analyses）
+ac002,significant,形,顕著な・有意な,The hardness increased significantly after annealing at 1000 °C.,1000 °C で焼鈍した後、硬さは大きく増加した。,統計の「有意な」にも使う
+ac003,indicate,動,示す,These results indicate that the BCC phase is stable at 1200 °C.,これらの結果は 1200 °C で BCC 相が安定であることを示している。,indicate that + 文
+ac004,suggest,動,示唆する・提案する,The diffraction pattern suggests the presence of a second phase.,回折パターンは第二相の存在を示唆している。,indicate より控えめな言い方
+ac005,consistent,形,一致した・矛盾しない,This trend is consistent with previous reports on refractory alloys.,この傾向は耐火合金に関する過去の報告と一致する。,be consistent with ～
+ac006,hypothesis,名,仮説,"To test this hypothesis, we performed additional annealing experiments.",この仮説を検証するため、追加の焼鈍実験を行った。,複数形 hypotheses
+ac007,approach,名,手法・アプローチ,We propose a new approach to control the grain size of printed parts.,造形体の結晶粒径を制御する新しい手法を提案する。,approach to ～（to の後は名詞・動名詞）
+ac008,investigate,動,調べる・研究する,This study investigates the effect of heat treatment on the microstructure.,本研究は熱処理が組織に及ぼす影響を調べる。,
+ac009,examine,動,調べる・観察する,We examined the cross sections parallel to the build direction.,造形方向に平行な断面を観察した。,
+ac010,evaluate,動,評価する,The mechanical properties were evaluated by compression tests.,機械的性質は圧縮試験により評価した。,
+ac011,determine,動,決定する・求める,The lattice parameter was determined from the XRD peak positions.,格子定数は XRD のピーク位置から求めた。,
+ac012,estimate,動,見積もる・推定する,The cooling rate was estimated to be about 10^5 K/s.,冷却速度は約 10^5 K/s と見積もられた。,be estimated to be ～
+ac013,identify,動,同定する・特定する,The precipitates were identified as an HCP phase.,析出物は HCP 相と同定された。,identify A as B
+ac014,obtain,動,得る,Nearly fully dense specimens were obtained under the optimized conditions.,最適化した条件でほぼ完全に緻密な試料が得られた。,
+ac015,demonstrate,動,実証する・示す,We demonstrate that cracking can be suppressed by preheating the substrate.,基板を予熱することで割れを抑制できることを示す。,
+ac016,reveal,動,明らかにする,EBSD analysis revealed columnar grains elongated along the build direction.,EBSD 解析により、造形方向に伸びた柱状晶が明らかになった。,
+ac017,confirm,動,確認する・裏付ける,TEM observation confirmed that the cell boundaries were enriched in Hf.,TEM 観察によりセル境界が Hf に富むことが確認された。,
+ac018,assume,動,仮定する,We assume that the oxygen content does not change during annealing.,焼鈍中に酸素量は変化しないと仮定する。,名詞 assumption
+ac019,factor,名,要因,Oxygen content is a key factor controlling room-temperature ductility.,酸素量は室温延性を左右する重要な要因である。,
+ac020,variable,名,変数・変動要因,Scan speed was the only variable in this series of experiments.,この一連の実験で変えたのは走査速度だけである。,
+ac021,parameter,名,パラメータ・条件,The process parameters strongly affect the density of the printed parts.,プロセス条件は造形体の密度に強く影響する。,
+ac022,phenomenon,名,現象,This phenomenon has not been reported in conventional alloys.,この現象は従来合金では報告されていない。,複数形 phenomena
+ac023,mechanism,名,機構・メカニズム,The mechanism of grain refinement is still unclear.,結晶粒微細化の機構はまだ明らかでない。,
+ac024,property,名,性質・特性,The alloy shows excellent high-temperature properties.,この合金は優れた高温特性を示す。,mechanical properties 機械的性質
+ac025,relationship,名,関係,We discuss the relationship between microstructure and hardness.,組織と硬さの関係について議論する。,relationship between A and B
+ac026,correlation,名,相関,A strong correlation was found between grain size and yield strength.,結晶粒径と降伏強度の間に強い相関が見られた。,
+ac027,trend,名,傾向,A similar trend was observed for all specimens.,すべての試料で同様の傾向が観察された。,
+ac028,tendency,名,傾向・性質,Refractory alloys have a tendency to crack during printing.,耐火合金は造形中に割れやすい傾向がある。,have a tendency to do
+ac029,aspect,名,側面・観点,Another important aspect is the thermal stability of the microstructure.,もう一つの重要な観点は組織の熱的安定性である。,
+ac030,scope,名,範囲,A detailed analysis of creep is beyond the scope of this study.,クリープの詳細な解析は本研究の範囲外である。,beyond the scope of ～
+ac031,limitation,名,限界・制約,One limitation of this study is the small number of specimens.,本研究の制約の一つは試料数が少ないことである。,
+ac032,contribute,動,寄与する,Several mechanisms contribute to the high strength.,いくつかの機構が高強度に寄与している。,contribute to ～
+ac033,affect,動,影響する,Heat treatment did not affect the lattice parameter significantly.,熱処理は格子定数にあまり影響しなかった。,動詞は affect、名詞は effect
+ac034,effect,名,効果・影響,We studied the effect of annealing temperature on grain growth.,焼鈍温度が粒成長に及ぼす影響を調べた。,the effect of A on B
+ac035,influence,名,影響,The influence of oxygen on ductility is discussed in Section 4.,延性に対する酸素の影響は 4 章で議論する。,動詞にもなる
+ac036,enhance,動,高める・向上させる,Grain refinement enhances both strength and toughness.,結晶粒微細化は強度と靱性の両方を高める。,
+ac037,improve,動,改善する,The relative density improved from 97% to 99.5%.,相対密度は 97% から 99.5% に改善した。,
+ac038,reduce,動,減らす,Preheating reduced the residual stress in the printed parts.,予熱により造形体の残留応力が減少した。,
+ac039,maintain,動,維持する,The alloy maintains its BCC structure up to its melting point.,この合金は融点まで BCC 構造を維持する。,
+ac040,achieve,動,達成する,A relative density above 99% was achieved.,99% を超える相対密度を達成した。,
+ac041,require,動,必要とする,Homogenization requires long holding times at high temperatures.,均質化には高温での長時間保持が必要である。,
+ac042,derive,動,導く・由来する,The activation energy was derived from the Arrhenius plot.,活性化エネルギーはアレニウスプロットから導出した。,be derived from ～
+ac043,consist,動,成る,The microstructure consists of a BCC matrix and fine precipitates.,組織は BCC 母相と微細な析出物から成る。,consist of ～（受動態にしない）
+ac044,comprise,動,構成する・含む,The alloy comprises five refractory elements.,この合金は 5 種類の耐火元素から成る。,A comprises B（of は不要）
+ac045,respectively,副,それぞれ,The yield strengths of the as-built and annealed specimens were 1.2 and 1.0 GPa respectively.,造形まま材と焼鈍材の降伏強度はそれぞれ 1.2 GPa と 1.0 GPa であった。,文末に置き、順番を対応させる
+ac046,whereas,接,～である一方,"The as-built specimen showed cellular segregation, whereas the annealed one was homogeneous.",造形まま材ではセル状の偏析が見られた一方、焼鈍材は均質であった。,対比を表す接続詞
+ac047,thus,副,したがって,"Thus, the cracking can be attributed to residual stress.",したがって、割れは残留応力に起因すると考えられる。,
+ac048,therefore,副,それゆえ,"Therefore, a higher energy density is required.",それゆえ、より高いエネルギー密度が必要である。,
+ac049,however,副,しかし,"However, the ductility remained limited.",しかし、延性は限られたままであった。,文頭に置き、後ろにカンマ
+ac050,moreover,副,さらに,"Moreover, no cracks were observed after annealing.",さらに、焼鈍後に割れは観察されなかった。,
+ac051,furthermore,副,さらに,"Furthermore, the hardness was almost unchanged.",さらに、硬さはほとんど変化しなかった。,
+ac052,nevertheless,副,それにもかかわらず,"Nevertheless, the alloy retained high strength at 1000 °C.",それにもかかわらず、合金は 1000 °C で高強度を保った。,
+ac053,consequently,副,その結果,"Consequently, the grains grew rapidly above 1400 °C.",その結果、1400 °C 以上で結晶粒は急速に成長した。,
+ac054,in contrast,句,対照的に,"In contrast, the cast alloy showed coarse dendrites.",対照的に、鋳造材は粗大なデンドライトを示した。,
+ac055,due to,前,～が原因で,The porosity is mainly due to lack of fusion.,気孔は主に溶融不良による。,後ろは名詞句
+ac056,attribute,動,（原因を）～に帰する,The strengthening is attributed to severe lattice distortion.,強化は著しい格子ひずみに起因すると考えられる。,attribute A to B / A is attributed to B
+ac057,approximately,副,およそ,The average grain size was approximately 20 μm.,平均結晶粒径は約 20 μm であった。,about / roughly より改まった語
+ac058,relatively,副,比較的,The alloy has a relatively high density.,この合金は比較的密度が高い。,
+ac059,considerably,副,かなり,The grain size increased considerably after annealing.,焼鈍後に結晶粒径はかなり増加した。,
+ac060,slightly,副,わずかに,The lattice parameter decreased slightly.,格子定数はわずかに減少した。,
+ac061,negligible,形,無視できるほど小さい,The weight change during annealing was negligible.,焼鈍中の重量変化は無視できるほど小さかった。,
+ac062,comparable,形,同程度の・匹敵する,The strength is comparable to that of nickel-based superalloys.,強度は Ni 基超合金と同程度である。,comparable to that of ～（that の繰り返しに注意）
+ac063,distinct,形,明確な・別個の,Two distinct peaks were observed in the XRD pattern.,XRD パターンに 2 つの明確なピークが観察された。,
+ac064,uniform,形,均一な,The elemental distribution became uniform after homogenization.,均質化後に元素分布は均一になった。,
+ac065,potential,形,潜在的な・有望な,RHEAs are potential candidates for high-temperature applications.,RHEA は高温用途の有望な候補である。,名詞では「可能性・潜在力」
+ac066,novel,形,新規の,We report a novel route to fabricate crack-free parts.,割れのない部品を作製する新しい方法を報告する。,
+ac067,conventional,形,従来の,Conventional casting often leads to coarse dendrites.,従来の鋳造では粗大なデンドライトが生じることが多い。,
+ac068,previous,形,以前の,Previous studies focused mainly on the as-built state.,従来研究は主に造形まま状態に注目していた。,
+ac069,subsequent,形,その後の,Subsequent heat treatment eliminated the segregation.,その後の熱処理により偏析は解消した。,
+ac070,initial,形,初期の,The initial grain size was about 10 μm.,初期の結晶粒径は約 10 μm であった。,
+ac071,overall,形,全体的な,The overall trend is shown in Fig. 5.,全体的な傾向を図 5 に示す。,
+ac072,criterion,名,基準,We used a misorientation criterion of 15° to define grain boundaries.,粒界の定義には 15° の方位差基準を用いた。,複数形 criteria
+ac073,insight,名,知見・洞察,This work provides new insight into microstructure control by AM.,本研究は AM による組織制御に新たな知見を与える。,insight into ～
+ac074,finding,名,知見・（研究の）結果,Our findings can be summarized as follows.,得られた知見は以下のようにまとめられる。,ふつう複数形 findings
+ac075,objective,名,目的,The objective of this study is to clarify the microstructural evolution during heat treatment.,本研究の目的は熱処理中の組織変化を明らかにすることである。,aim / purpose も同義
+ac076,clarify,動,明らかにする,We aim to clarify the origin of the cracks.,割れの原因を明らかにすることを目指す。,
+ac077,focus,動,焦点を当てる,This presentation focuses on the effect of annealing temperature.,本発表は焼鈍温度の影響に焦点を当てる。,focus on ～
+ac078,compare,動,比較する,We compared the printed alloy with the cast alloy.,造形合金と鋳造合金を比較した。,compare A with/to B
+ac079,exhibit,動,示す・呈する,The annealed specimens exhibited equiaxed grains.,焼鈍材は等軸粒を示した。,show より改まった語
+ac080,occur,動,起こる,Recrystallization occurred above 1200 °C.,1200 °C 以上で再結晶が起こった。,自動詞なので受動態にしない
+ac081,remain,動,～のままである・残る,The BCC structure remained after annealing.,焼鈍後も BCC 構造は保たれた。,remain + 形容詞
+ac082,specific,形,特定の・具体的な,We focus on one specific composition.,特定の 1 組成に注目する。,
+ac083,essential,形,不可欠な,Strict control of oxygen is essential for ductility.,延性には酸素の厳密な管理が不可欠である。,
+ac084,feasible,形,実現可能な,This result shows that printing of RHEAs is feasible.,この結果は RHEA の造形が実現可能であることを示す。,名詞 feasibility

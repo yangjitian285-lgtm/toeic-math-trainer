@@ -1,0 +1,207 @@
+[
+  {
+    "id": "t01", "level": 1, "kind": "研究室の会話", "title": "Weekly lab meeting", "title_ja": "週 1 回の研究室ミーティング",
+    "summary_ja": "学生が今週の進捗を指導教員に報告する。研究室で毎週使う表現。",
+    "script": [
+      {"speaker": "M", "text": "So, what did you do this week?", "ja": "それで、今週は何をしましたか。"},
+      {"speaker": "W", "text": "I finished the heat treatment of the first three specimens. I annealed them at 1000, 1200, and 1400 degrees for ten hours.", "ja": "最初の 3 つの試料の熱処理を終えました。1000 °C、1200 °C、1400 °C で 10 時間焼鈍しました。"},
+      {"speaker": "M", "text": "Good. Did you check the microstructure?", "ja": "いいですね。組織は確認しましたか。"},
+      {"speaker": "W", "text": "Yes, I took some SEM images yesterday. The cellular structure is still visible at 1000 degrees, but it disappears at 1200.", "ja": "はい、昨日 SEM 像を撮りました。1000 °C ではセル組織がまだ見えますが、1200 °C では消えています。"},
+      {"speaker": "M", "text": "Interesting. What about the grain size?", "ja": "興味深いですね。結晶粒径はどうですか。"},
+      {"speaker": "W", "text": "I haven't measured it yet. I'm planning to do EBSD next week.", "ja": "まだ測っていません。来週 EBSD をする予定です。"},
+      {"speaker": "M", "text": "OK. Please also measure the hardness, so we can compare it with the as-built state.", "ja": "わかりました。造形まま状態と比べられるように硬さも測ってください。"},
+      {"speaker": "W", "text": "Sure. I'll show you the results at the next meeting.", "ja": "わかりました。次のミーティングで結果をお見せします。"}
+    ],
+    "glossary": [{"en": "anneal", "ja": "焼鈍する"}, {"en": "cellular structure", "ja": "セル組織"}, {"en": "as-built state", "ja": "造形まま状態"}],
+    "questions": [
+      {"q": "At which temperatures were the specimens annealed?", "choices": ["800, 1000, and 1200 degrees", "1000, 1200, and 1400 degrees", "1200, 1400, and 1600 degrees", "Only at 1400 degrees"], "answer": 1, "explanation": "I annealed them at 1000, 1200, and 1400 degrees for ten hours. 数字の聞き取りは研究英語の基本。"},
+      {"q": "What happened to the cellular structure at 1200 degrees?", "choices": ["It became finer.", "It was still visible.", "It disappeared.", "It was not checked."], "answer": 2, "explanation": "...it disappears at 1200. but の後ろに大事な情報が来る。"},
+      {"q": "What will the student do next week?", "choices": ["Take SEM images", "Do EBSD", "Write a paper", "Print new specimens"], "answer": 1, "explanation": "I'm planning to do EBSD next week."}
+    ]
+  },
+  {
+    "id": "t02", "level": 1, "kind": "講義", "title": "What is a high-entropy alloy?", "title_ja": "高エントロピー合金とは何か",
+    "summary_ja": "HEA の定義・名前の由来・4 つのコア効果を説明する入門講義。",
+    "script": [
+      {"speaker": "W", "text": "Most traditional alloys are based on one main element. For example, steels are based on iron, and superalloys are based on nickel.", "ja": "従来の合金のほとんどは 1 つの主要元素を基にしています。例えば、鋼は鉄、超合金はニッケルが基になっています。"},
+      {"speaker": "W", "text": "In 2004, researchers proposed a completely different idea. What if we mix five or more elements in nearly equal amounts?", "ja": "2004 年、研究者たちはまったく異なる考えを提案しました。5 種類以上の元素をほぼ同じ量ずつ混ぜたらどうなるだろうか、と。"},
+      {"speaker": "W", "text": "These alloys are called high-entropy alloys, or HEAs. The name comes from their high configurational entropy.", "ja": "これらの合金は高エントロピー合金、HEA と呼ばれます。名前は高い配置エントロピーに由来します。"},
+      {"speaker": "W", "text": "For an equiatomic alloy with five elements, the configurational entropy is R times the natural log of five, which is about 1.61 R.", "ja": "5 元素の等原子比合金では、配置エントロピーは R × ln 5、つまり約 1.61 R です。"},
+      {"speaker": "W", "text": "This high entropy can stabilize simple solid solutions, such as BCC or FCC phases, instead of complex intermetallic compounds.", "ja": "この高いエントロピーは、複雑な金属間化合物の代わりに、BCC や FCC のような単純な固溶体を安定化できます。"},
+      {"speaker": "W", "text": "Four core effects are often mentioned: the high-entropy effect, severe lattice distortion, sluggish diffusion, and the cocktail effect.", "ja": "よく挙げられる 4 つのコア効果は、高エントロピー効果、著しい格子ひずみ、遅い拡散、カクテル効果です。"},
+      {"speaker": "W", "text": "However, some of these effects are still debated. For example, diffusion is not always slow in high-entropy alloys.", "ja": "ただし、これらの効果の一部はまだ議論されています。例えば、HEA で拡散が常に遅いわけではありません。"}
+    ],
+    "glossary": [{"en": "equiatomic", "ja": "等原子比の"}, {"en": "configurational entropy", "ja": "配置エントロピー"}, {"en": "sluggish diffusion", "ja": "遅い拡散"}, {"en": "debated", "ja": "議論されている"}],
+    "questions": [
+      {"q": "When was the idea of high-entropy alloys proposed?", "choices": ["In 1994", "In 2004", "In 2014", "In 2040"], "answer": 1, "explanation": "In 2004, researchers proposed ... 年号は two thousand four と読まれる。"},
+      {"q": "Where does the name 'high-entropy alloy' come from?", "choices": ["Their high melting point", "Their high strength", "Their high configurational entropy", "The name of a researcher"], "answer": 2, "explanation": "The name comes from their high configurational entropy."},
+      {"q": "What does the speaker say about sluggish diffusion?", "choices": ["It is always observed.", "It is still debated.", "It was disproved in 2004.", "It only occurs in FCC alloys."], "answer": 1, "explanation": "some of these effects are still debated ... diffusion is not always slow。However 以降が話し手の主張。"}
+    ]
+  },
+  {
+    "id": "t03", "level": 2, "kind": "講義", "title": "Laser powder bed fusion in five minutes", "title_ja": "5 分でわかる L-PBF",
+    "summary_ja": "L-PBF の手順・主要パラメータ・典型的な欠陥を説明する。",
+    "script": [
+      {"speaker": "M", "text": "Laser powder bed fusion builds a part layer by layer from metal powder.", "ja": "レーザ粉末床溶融結合法は、金属粉末から部品を一層ずつ造形します。"},
+      {"speaker": "M", "text": "First, a recoater spreads a thin layer of powder, typically thirty to fifty micrometers thick, over the build plate.", "ja": "まず、リコーターがベースプレート上に、通常 30〜50 μm の厚さの粉末を薄く敷きます。"},
+      {"speaker": "M", "text": "Then, a laser scans the cross section of the part and melts the powder. The molten metal solidifies within a fraction of a millisecond.", "ja": "次にレーザが部品の断面を走査して粉末を溶かします。溶けた金属は 1 ミリ秒もかからずに凝固します。"},
+      {"speaker": "M", "text": "The build plate is lowered by one layer thickness, and the process is repeated thousands of times.", "ja": "ベースプレートが積層厚さ 1 層分だけ下がり、この工程が何千回も繰り返されます。"},
+      {"speaker": "M", "text": "The key parameters are laser power, scan speed, hatch spacing, and layer thickness. They are often combined into a single value called the volumetric energy density.", "ja": "主要なパラメータはレーザ出力、走査速度、ハッチ間隔、積層厚さです。これらはしばしば体積エネルギー密度という 1 つの値にまとめられます。"},
+      {"speaker": "M", "text": "If the energy density is too low, the powder is not fully melted, and lack-of-fusion pores form between the tracks.", "ja": "エネルギー密度が低すぎると粉末が完全に溶けず、トラック間に溶融不良の気孔ができます。"},
+      {"speaker": "M", "text": "If it is too high, the melt pool becomes deep and unstable, and keyhole pores are trapped at the bottom.", "ja": "高すぎると溶融池が深く不安定になり、底部にキーホール気孔が閉じ込められます。"},
+      {"speaker": "M", "text": "For refractory alloys, cracking is an additional problem, because these alloys are brittle and the thermal stresses are very high.", "ja": "耐火合金では割れも問題になります。これらの合金は脆く、熱応力が非常に大きいからです。"}
+    ],
+    "glossary": [{"en": "recoater", "ja": "リコーター"}, {"en": "a fraction of a millisecond", "ja": "1 ミリ秒未満"}, {"en": "lack-of-fusion pore", "ja": "溶融不良気孔"}, {"en": "keyhole pore", "ja": "キーホール気孔"}],
+    "questions": [
+      {"q": "How thick is a typical powder layer?", "choices": ["3 to 5 micrometers", "30 to 50 micrometers", "300 to 500 micrometers", "3 to 5 millimeters"], "answer": 1, "explanation": "typically thirty to fifty micrometers thick. thirty と thirteen の聞き分けに注意（-ty は前に強勢）。"},
+      {"q": "What happens when the energy density is too low?", "choices": ["Keyhole pores form.", "Lack-of-fusion pores form.", "The melt pool becomes deep.", "Cracks disappear."], "answer": 1, "explanation": "If the energy density is too low ... lack-of-fusion pores form. too low / too high の対比構造を聞き取る。"},
+      {"q": "Why is cracking a problem for refractory alloys?", "choices": ["They have low melting points.", "They are brittle and thermal stresses are high.", "The powder is too fine.", "The scan speed is too slow."], "answer": 1, "explanation": "because these alloys are brittle and the thermal stresses are very high."}
+    ]
+  },
+  {
+    "id": "t04", "level": 2, "kind": "学会発表", "title": "As-built microstructure of printed HfMoNbTaTi", "title_ja": "造形 HfMoNbTaTi の造形まま組織（発表の結果パート）",
+    "summary_ja": "学会発表の結果スライド部分。図の説明・数値・偏析の説明。※数値は説明用の架空例。",
+    "script": [
+      {"speaker": "W", "text": "Now, let's look at the as-built microstructure.", "ja": "では、造形まま組織を見ていきましょう。"},
+      {"speaker": "W", "text": "This is an optical micrograph of the cross section parallel to the build direction. You can clearly see the melt pool boundaries, and no cracks are observed.", "ja": "これは造形方向に平行な断面の光学顕微鏡写真です。溶融池境界がはっきり見え、割れは観察されません。"},
+      {"speaker": "W", "text": "The relative density measured by the Archimedes method was ninety-nine point six percent.", "ja": "アルキメデス法で測定した相対密度は 99.6% でした。"},
+      {"speaker": "W", "text": "On the right is the XRD pattern. All the peaks can be indexed as a single BCC phase, with a lattice parameter of about three point three angstroms.", "ja": "右側は XRD パターンです。すべてのピークは単一の BCC 相として指数付けでき、格子定数は約 3.3 Å です。"},
+      {"speaker": "W", "text": "Next, this IPF map shows columnar grains that grow along the build direction across several layers. Most of the grains are oriented close to zero-zero-one.", "ja": "次に、この IPF マップは、造形方向に沿って数層にわたり成長した柱状晶を示しています。ほとんどの結晶粒は <001> 付近に配向しています。"},
+      {"speaker": "W", "text": "At higher magnification, the BSE image reveals a fine cellular structure. The cell size is around one micrometer.", "ja": "高倍率では、BSE 像により微細なセル組織が見えます。セルサイズは約 1 μm です。"},
+      {"speaker": "W", "text": "The EDS maps show that tantalum and molybdenum are enriched in the cell cores, whereas hafnium and titanium are enriched at the cell boundaries.", "ja": "EDS マップは、タンタルとモリブデンがセル中心部に、ハフニウムとチタンがセル境界に濃化していることを示しています。"},
+      {"speaker": "W", "text": "This is reasonable, because tantalum and molybdenum have the highest melting points and solidify first.", "ja": "これは妥当です。タンタルとモリブデンは融点が最も高く、最初に凝固するからです。"}
+    ],
+    "glossary": [{"en": "optical micrograph", "ja": "光学顕微鏡写真"}, {"en": "be indexed as", "ja": "～として指数付けされる"}, {"en": "cell core", "ja": "セル中心部"}, {"en": "reasonable", "ja": "妥当な"}],
+    "questions": [
+      {"q": "What was the relative density?", "choices": ["96.9%", "99.6%", "99.9%", "90.6%"], "answer": 1, "explanation": "ninety-nine point six percent. 小数点は point。"},
+      {"q": "Which phase was identified by XRD?", "choices": ["A single FCC phase", "A single BCC phase", "BCC and HCP phases", "A Laves phase"], "answer": 1, "explanation": "All the peaks can be indexed as a single BCC phase."},
+      {"q": "Where are hafnium and titanium enriched?", "choices": ["In the cell cores", "At the cell boundaries", "At the melt pool bottom", "In unmelted particles"], "answer": 1, "explanation": "whereas hafnium and titanium are enriched at the cell boundaries. whereas の前後で対比。"},
+      {"q": "Why are Ta and Mo enriched in the cell cores, according to the speaker?", "choices": ["They diffuse fast.", "They have the highest melting points and solidify first.", "They evaporate during printing.", "They react with oxygen."], "answer": 1, "explanation": "because tantalum and molybdenum have the highest melting points and solidify first."}
+    ]
+  },
+  {
+    "id": "t05", "level": 3, "kind": "学会発表", "title": "Recrystallization and grain growth during annealing", "title_ja": "焼鈍中の再結晶と粒成長（発表の結果・考察パート）",
+    "summary_ja": "焼鈍温度ごとの組織変化・硬さ・粒成長速度論の議論。※数値は説明用の架空例。",
+    "script": [
+      {"speaker": "M", "text": "So, what happens when we anneal these specimens? This slide summarizes the microstructures after ten hours at different temperatures.", "ja": "では、これらの試料を焼鈍するとどうなるでしょうか。このスライドは、各温度で 10 時間保持した後の組織をまとめたものです。"},
+      {"speaker": "M", "text": "Up to 1100 degrees, the columnar grains and the cellular structure are basically unchanged.", "ja": "1100 °C までは、柱状晶とセル組織は基本的に変化しません。"},
+      {"speaker": "M", "text": "At 1200 degrees, the cellular segregation disappears, but the grain structure is retained. We think this corresponds to recovery and homogenization without recrystallization.", "ja": "1200 °C ではセル状偏析が消えますが、結晶粒組織は保たれます。これは再結晶を伴わない回復と均質化に対応すると考えています。"},
+      {"speaker": "M", "text": "Recrystallization starts at 1300 degrees. New equiaxed grains appear mainly at the melt pool boundaries, where the local misorientation is high.", "ja": "再結晶は 1300 °C で始まります。新しい等軸粒は主に溶融池境界に現れ、そこは局所方位差が大きい場所です。"},
+      {"speaker": "M", "text": "At 1400 degrees, the recrystallized fraction reaches about ninety percent, and the texture becomes much weaker.", "ja": "1400 °C では再結晶率が約 90% に達し、集合組織は大きく弱まります。"},
+      {"speaker": "M", "text": "Let me now turn to the hardness. The hardness stays around five hundred HV up to 1200 degrees, and then drops to about four hundred and twenty after recrystallization.", "ja": "次に硬さに移ります。硬さは 1200 °C までは約 500 HV を保ち、再結晶後は約 420 に低下します。"},
+      {"speaker": "M", "text": "To analyze grain growth, we fitted the data with this equation. The grain growth exponent is close to three, rather than two, which suggests that grain boundary migration is hindered.", "ja": "粒成長を解析するため、データをこの式でフィッティングしました。粒成長指数は 2 ではなく 3 に近く、粒界移動が妨げられていることを示唆します。"},
+      {"speaker": "M", "text": "One possible reason is solute drag by the slowly diffusing elements. Another is pinning by small oxide particles. At this point, we cannot distinguish between the two.", "ja": "考えられる理由の 1 つは、拡散の遅い元素による溶質ドラッグです。もう 1 つは微細な酸化物粒子によるピン止めです。現時点では両者を区別できません。"}
+    ],
+    "glossary": [{"en": "retained", "ja": "保たれる"}, {"en": "recrystallized fraction", "ja": "再結晶率"}, {"en": "grain growth exponent", "ja": "粒成長指数"}, {"en": "solute drag", "ja": "溶質ドラッグ"}, {"en": "distinguish between", "ja": "～を区別する"}],
+    "questions": [
+      {"q": "What happens at 1200 degrees?", "choices": ["Full recrystallization", "The segregation disappears but grains are retained", "Abnormal grain growth", "A new HCP phase forms"], "answer": 1, "explanation": "At 1200 degrees, the cellular segregation disappears, but the grain structure is retained."},
+      {"q": "Where do new grains appear first?", "choices": ["At the specimen surface", "At the melt pool boundaries", "Inside the cells", "Near unmelted particles"], "answer": 1, "explanation": "New equiaxed grains appear mainly at the melt pool boundaries, where the local misorientation is high."},
+      {"q": "What does the grain growth exponent of about three suggest?", "choices": ["Grain growth is very fast.", "Grain boundary migration is hindered.", "There is no recrystallization.", "The measurement is wrong."], "answer": 1, "explanation": "which suggests that grain boundary migration is hindered. 数値 → suggests that → 解釈、の型。"},
+      {"q": "What is the speaker's conclusion about the two possible reasons?", "choices": ["Solute drag is dominant.", "Oxide pinning is dominant.", "They cannot be distinguished yet.", "Neither is relevant."], "answer": 2, "explanation": "At this point, we cannot distinguish between the two."}
+    ]
+  },
+  {
+    "id": "t06", "level": 3, "kind": "質疑応答", "title": "Q&A after the talk", "title_ja": "発表後の質疑応答",
+    "summary_ja": "座長の進行・聞き返し・未実施の実験への答え方。実際の質疑で一番使う流れ。",
+    "script": [
+      {"speaker": "W2", "text": "Thank you very much for the interesting talk. We have about three minutes for questions. Yes, please, in the back.", "ja": "興味深い発表をありがとうございました。質疑は約 3 分です。はい、後ろの方どうぞ。"},
+      {"speaker": "M2", "text": "Thank you for your nice presentation. I have a question about the oxygen content. Did it change during the heat treatment?", "ja": "素晴らしい発表をありがとうございます。酸素量について質問があります。熱処理中に変化しましたか。"},
+      {"speaker": "M", "text": "Thank you for your question. Yes, we measured it. It increased slightly, from about 0.08 to 0.10 weight percent after annealing at 1400 degrees.", "ja": "ご質問ありがとうございます。はい、測定しました。1400 °C 焼鈍後に約 0.08 wt.% から 0.10 wt.% へわずかに増加しました。"},
+      {"speaker": "M2", "text": "So do you think that oxygen affects the recrystallization behavior?", "ja": "では、酸素が再結晶挙動に影響していると思いますか。"},
+      {"speaker": "M", "text": "Sorry, could you repeat the last part of your question?", "ja": "すみません、質問の最後の部分をもう一度お願いできますか。"},
+      {"speaker": "M2", "text": "Do you think oxygen affects recrystallization, for example, through oxide particles?", "ja": "酸素が、例えば酸化物粒子を通じて再結晶に影響していると思いますか。"},
+      {"speaker": "M", "text": "I see. That's a good point. We did find some small hafnium oxide particles, and they may pin the grain boundaries. But we haven't quantified the effect yet. We are planning TEM observations to clarify this.", "ja": "なるほど。良いご指摘です。小さなハフニウム酸化物粒子は見つかっており、粒界をピン止めしている可能性があります。ただ、その効果はまだ定量化していません。これを明らかにするため TEM 観察を計画しています。"},
+      {"speaker": "M2", "text": "Thank you.", "ja": "ありがとうございます。"},
+      {"speaker": "W2", "text": "We have time for one more short question. Yes, go ahead.", "ja": "もう 1 つ短い質問の時間があります。はい、どうぞ。"},
+      {"speaker": "W", "text": "Just a quick one. Did you compare the printed alloy with an arc-melted alloy of the same composition?", "ja": "短い質問です。造形合金を同じ組成のアーク溶解材と比較しましたか。"},
+      {"speaker": "M", "text": "Not yet, but that's an important comparison. We have prepared an arc-melted ingot, and we will anneal it under the same conditions.", "ja": "まだですが、重要な比較だと思います。アーク溶解インゴットは用意してあり、同じ条件で焼鈍する予定です。"},
+      {"speaker": "W2", "text": "Thank you. Let's thank the speaker again.", "ja": "ありがとうございました。もう一度講演者に拍手をお願いします。"}
+    ],
+    "glossary": [{"en": "in the back", "ja": "後ろの方"}, {"en": "pin the grain boundaries", "ja": "粒界をピン止めする"}, {"en": "quantify", "ja": "定量化する"}, {"en": "go ahead", "ja": "どうぞ"}],
+    "questions": [
+      {"q": "How did the oxygen content change?", "choices": ["It decreased slightly.", "It increased slightly.", "It doubled.", "It was not measured."], "answer": 1, "explanation": "It increased slightly, from about 0.08 to 0.10 weight percent."},
+      {"q": "What did the presenter do when he did not catch the question?", "choices": ["He ignored it.", "He asked the questioner to repeat it.", "He asked the chair to answer.", "He moved to the next slide."], "answer": 1, "explanation": "Sorry, could you repeat the last part of your question? 聞き返しは失礼ではない。"},
+      {"q": "What does the presenter plan to do about the oxide particles?", "choices": ["Remove them by HIP", "Perform TEM observations", "Measure the hardness", "Change the powder"], "answer": 1, "explanation": "We are planning TEM observations to clarify this."},
+      {"q": "How did the presenter answer the second question?", "choices": ["He said the comparison was not important.", "He said they had not done it yet but planned to.", "He showed the results of the cast alloy.", "He asked to discuss it later."], "answer": 1, "explanation": "Not yet, but that's an important comparison ... we will anneal it under the same conditions."}
+    ]
+  },
+  {
+    "id": "t07", "level": 2, "kind": "ポスター会話", "title": "At the poster session", "title_ja": "ポスターセッションでの会話",
+    "summary_ja": "ポスター前での 30 秒説明・質問・連絡先交換。",
+    "script": [
+      {"speaker": "M2", "text": "Hi. Could you tell me a little about your poster?", "ja": "こんにちは。ポスターについて少し教えてもらえますか。"},
+      {"speaker": "W", "text": "Sure. In short, we printed a refractory high-entropy alloy by laser powder bed fusion and studied how its microstructure changes during heat treatment.", "ja": "はい。簡単に言うと、レーザ粉末床溶融結合法で耐火高エントロピー合金を造形し、熱処理中に組織がどう変わるかを調べました。"},
+      {"speaker": "M2", "text": "Which alloy did you use?", "ja": "どの合金を使ったのですか。"},
+      {"speaker": "W", "text": "Equiatomic HfMoNbTaTi. It's a single BCC phase in the as-built state.", "ja": "等原子比の HfMoNbTaTi です。造形まま状態では BCC 単相です。"},
+      {"speaker": "M2", "text": "Did you have problems with cracking? We had a lot of cracks when we printed a tungsten-containing alloy.", "ja": "割れの問題はありましたか。私たちがタングステンを含む合金を造形した時は割れがたくさん出ました。"},
+      {"speaker": "W", "text": "Yes, at first. But when we preheated the build plate and lowered the scan speed, the cracks almost disappeared.", "ja": "はい、最初は。でもベースプレートを予熱して走査速度を下げたら、割れはほとんどなくなりました。"},
+      {"speaker": "M2", "text": "That's useful to know. What preheating temperature did you use?", "ja": "それは参考になります。予熱温度は何度でしたか。"},
+      {"speaker": "W", "text": "We used two hundred degrees, which is the maximum for our machine.", "ja": "200 °C です。私たちの装置ではそれが上限です。"},
+      {"speaker": "M2", "text": "I see. Could I have your email address? I'd like to discuss this further.", "ja": "なるほど。メールアドレスをいただけますか。もっと議論したいです。"},
+      {"speaker": "W", "text": "Of course. Here's my card.", "ja": "もちろんです。名刺をどうぞ。"}
+    ],
+    "glossary": [{"en": "in short", "ja": "簡単に言うと"}, {"en": "preheat", "ja": "予熱する"}, {"en": "that's useful to know", "ja": "参考になります"}],
+    "questions": [
+      {"q": "What problem did the visitor have with his own alloy?", "choices": ["Porosity", "Cracking", "Oxidation", "Low density"], "answer": 1, "explanation": "We had a lot of cracks when we printed a tungsten-containing alloy."},
+      {"q": "How did the presenter reduce cracking?", "choices": ["By adding tungsten", "By preheating and lowering the scan speed", "By using a thicker layer", "By HIP"], "answer": 1, "explanation": "when we preheated the build plate and lowered the scan speed, the cracks almost disappeared."},
+      {"q": "What was the preheating temperature?", "choices": ["100 degrees", "200 degrees", "500 degrees", "1000 degrees"], "answer": 1, "explanation": "We used two hundred degrees, which is the maximum for our machine."}
+    ]
+  },
+  {
+    "id": "t08", "level": 3, "kind": "基調講演", "title": "Challenges for refractory alloys", "title_ja": "耐火合金の課題（基調講演風）",
+    "summary_ja": "分野全体の課題（延性・酸化・加工・評価）を俯瞰する、速めで情報量の多い講演。",
+    "script": [
+      {"speaker": "M2", "text": "Over the past decade, the number of papers on refractory high-entropy alloys has grown enormously.", "ja": "過去 10 年で、耐火高エントロピー合金に関する論文の数は爆発的に増えました。"},
+      {"speaker": "M2", "text": "Many of these alloys show remarkable strength above one thousand degrees, far beyond the capability of nickel-based superalloys.", "ja": "これらの合金の多くは 1000 °C 以上で目覚ましい強度を示し、Ni 基超合金の能力をはるかに超えています。"},
+      {"speaker": "M2", "text": "But strength alone is not enough. For real components, we need a balance of properties, and that is where the challenges begin.", "ja": "しかし強度だけでは不十分です。実際の部品には特性のバランスが必要で、そこから課題が始まります。"},
+      {"speaker": "M2", "text": "The first challenge is room-temperature ductility. Most refractory alloys are brittle, and interstitial impurities such as oxygen make the situation even worse.", "ja": "第一の課題は室温延性です。ほとんどの耐火合金は脆く、酸素のような侵入型不純物は状況をさらに悪くします。"},
+      {"speaker": "M2", "text": "The second is oxidation. Without a protective coating, many of these alloys oxidize rapidly in air at high temperatures.", "ja": "第二は酸化です。保護コーティングがなければ、これらの合金の多くは高温の大気中で急速に酸化します。"},
+      {"speaker": "M2", "text": "The third is processing. Their high melting points and limited ductility make conventional casting and forging extremely difficult.", "ja": "第三は加工です。高い融点と限られた延性のため、従来の鋳造や鍛造は極めて困難です。"},
+      {"speaker": "M2", "text": "Additive manufacturing is attractive here, but it introduces its own issues: cracking, residual stress, chemical inhomogeneity, and oxygen pickup.", "ja": "ここで積層造形は魅力的ですが、割れ、残留応力、化学的不均一性、酸素の取り込みといった独自の問題ももたらします。"},
+      {"speaker": "M2", "text": "This is why post-processing, especially heat treatment, deserves much more attention than it currently receives.", "ja": "だからこそ、後処理、特に熱処理は、現在よりもっと注目されるべきなのです。"}
+    ],
+    "glossary": [{"en": "decade", "ja": "10 年"}, {"en": "far beyond the capability of", "ja": "～の能力をはるかに超えて"}, {"en": "interstitial impurity", "ja": "侵入型不純物"}, {"en": "deserve attention", "ja": "注目に値する"}],
+    "questions": [
+      {"q": "According to the speaker, what is not enough for real components?", "choices": ["Ductility alone", "Strength alone", "Low cost", "A high melting point"], "answer": 1, "explanation": "But strength alone is not enough."},
+      {"q": "What makes the ductility problem even worse?", "choices": ["Fine grains", "Interstitial impurities such as oxygen", "Coatings", "Low temperatures in the furnace"], "answer": 1, "explanation": "interstitial impurities such as oxygen make the situation even worse."},
+      {"q": "Which is NOT listed as an issue introduced by additive manufacturing?", "choices": ["Cracking", "Residual stress", "Oxygen pickup", "High cost of coating"], "answer": 3, "explanation": "挙げられたのは cracking, residual stress, chemical inhomogeneity, oxygen pickup。NOT 問題は列挙を聞き取る練習。"},
+      {"q": "What is the speaker's main message?", "choices": ["RHEAs should not be printed.", "Heat treatment deserves more attention.", "Superalloys are better.", "Coatings solve all problems."], "answer": 1, "explanation": "This is why post-processing, especially heat treatment, deserves much more attention. 最後の This is why ～ が主張。"}
+    ]
+  },
+  {
+    "id": "t09", "level": 1, "kind": "座長アナウンス", "title": "Session chair announcements", "title_ja": "座長のアナウンス",
+    "summary_ja": "セッション開始・講演者紹介・時間の合図。自分の発表中に聞き取るべき言葉。",
+    "script": [
+      {"speaker": "W2", "text": "Good morning, everyone. Welcome to the session on high-entropy alloys. I'm the chair of this session.", "ja": "皆さん、おはようございます。高エントロピー合金のセッションへようこそ。このセッションの座長です。"},
+      {"speaker": "W2", "text": "Each speaker has twelve minutes for the presentation and three minutes for discussion.", "ja": "各講演者は発表 12 分、討論 3 分です。"},
+      {"speaker": "W2", "text": "I'll show a sign when you have two minutes left.", "ja": "残り 2 分になったら合図を出します。"},
+      {"speaker": "W2", "text": "Our first speaker is Ms. Tanaka from Sakura University. The title of her talk is Heat Treatment Response of Additively Manufactured HfMoNbTaTi. Please go ahead.", "ja": "最初の講演者はさくら大学の田中さんです。講演タイトルは「積層造形 HfMoNbTaTi の熱処理応答」です。どうぞ。"},
+      {"speaker": "W2", "text": "Excuse me, you have one minute left. Could you please wrap up?", "ja": "すみません、残り 1 分です。まとめに入っていただけますか。"},
+      {"speaker": "W2", "text": "Thank you. Now the floor is open for questions.", "ja": "ありがとうございました。では質問をどうぞ。"}
+    ],
+    "glossary": [{"en": "chair", "ja": "座長"}, {"en": "wrap up", "ja": "まとめる"}, {"en": "the floor is open", "ja": "（会場から）発言を受け付けます"}],
+    "questions": [
+      {"q": "How long is each presentation?", "choices": ["Ten minutes", "Twelve minutes", "Fifteen minutes", "Twenty minutes"], "answer": 1, "explanation": "twelve minutes for the presentation and three minutes for discussion. twelve と twenty の聞き分け。"},
+      {"q": "When will the chair show a sign?", "choices": ["At the start", "When two minutes are left", "When one minute is left", "At the end of the Q&A"], "answer": 1, "explanation": "I'll show a sign when you have two minutes left."},
+      {"q": "What does the chair mean by 'Could you please wrap up?'", "choices": ["Please speak louder.", "Please finish your talk soon.", "Please take questions.", "Please go back to the first slide."], "answer": 1, "explanation": "wrap up = 締めくくる。聞こえたら結論スライドへ。"}
+    ]
+  },
+  {
+    "id": "t10", "level": 2, "kind": "講義", "title": "How to read an EBSD map", "title_ja": "EBSD マップの読み方",
+    "summary_ja": "IPF マップ・KAM マップ・GOS の読み方と、再結晶の判定方法を説明するチュートリアル。",
+    "script": [
+      {"speaker": "W", "text": "EBSD gives us the crystal orientation at each point on the surface. The most common way to show this information is an inverse pole figure map, or IPF map.", "ja": "EBSD は表面の各点の結晶方位を与えてくれます。この情報を示す最も一般的な方法が逆極点図マップ、つまり IPF マップです。"},
+      {"speaker": "W", "text": "In an IPF map, the color shows which crystal direction is parallel to a chosen sample direction, for example, the build direction.", "ja": "IPF マップでは、色は選んだ試料方向（例えば造形方向）にどの結晶方向が平行かを示します。"},
+      {"speaker": "W", "text": "Red means zero-zero-one, green means zero-one-one, and blue means one-one-one. So if a map is mostly red, the material has a strong zero-zero-one texture.", "ja": "赤は <001>、緑は <011>、青は <111> を意味します。つまり、マップがほとんど赤なら、その材料は強い <001> 集合組織をもっています。"},
+      {"speaker": "W", "text": "A KAM map shows the local misorientation between neighboring points. High KAM values mean a high density of dislocations, so deformed or as-built regions look bright.", "ja": "KAM マップは隣り合う点同士の局所的な方位差を示します。KAM 値が高いことは転位密度が高いことを意味するので、変形した領域や造形まま領域は明るく見えます。"},
+      {"speaker": "W", "text": "To identify recrystallized grains, we often use the grain orientation spread, or GOS. Grains with a GOS below about one degree are usually considered recrystallized.", "ja": "再結晶粒を特定するには、粒内方位分散（GOS）をよく使います。GOS が約 1° 未満の結晶粒は、通常再結晶粒とみなされます。"},
+      {"speaker": "W", "text": "Finally, always check the step size and the indexing rate. If the step size is too large, small grains will be missed.", "ja": "最後に、ステップサイズと指数付け率を必ず確認してください。ステップサイズが大きすぎると小さな結晶粒を見落とします。"}
+    ],
+    "glossary": [{"en": "inverse pole figure", "ja": "逆極点図"}, {"en": "neighboring points", "ja": "隣接する測定点"}, {"en": "indexing rate", "ja": "指数付け率"}],
+    "questions": [
+      {"q": "In a standard IPF color key, what does red mean?", "choices": ["<111>", "<011>", "<001>", "A grain boundary"], "answer": 2, "explanation": "Red means zero-zero-one."},
+      {"q": "What do high KAM values indicate?", "choices": ["Large grains", "A high density of dislocations", "A different phase", "Low oxygen content"], "answer": 1, "explanation": "High KAM values mean a high density of dislocations."},
+      {"q": "Which grains are usually considered recrystallized?", "choices": ["Grains with a GOS below about 1 degree", "Grains with high KAM", "Red grains", "Grains larger than 100 micrometers"], "answer": 0, "explanation": "Grains with a GOS below about one degree are usually considered recrystallized."}
+    ]
+  }
+]

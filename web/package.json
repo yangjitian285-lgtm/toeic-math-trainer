@@ -1,5 +1,5 @@
 {
-  "name": "toeic-math-trainer-web",
+  "name": "research-english-trainer-web",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -8,16 +8,14 @@
     "dev": "npm run sync-data && vite",
     "build": "npm run sync-data && tsc -b && vite build",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "npm run sync-data && vitest run"
   },
   "dependencies": {
-    "katex": "^0.16.21",
     "lucide-react": "^0.475.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/katex": "^0.16.7",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.4",

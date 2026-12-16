@@ -1,102 +1,83 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
-  Activity,
   BarChart3,
   BookOpen,
-  Brain,
-  CalendarPlus,
-  ClipboardList,
-  GraduationCap,
-  Map as MapIcon,
+  Compass,
+  FlaskConical,
+  Hash,
+  Headphones,
+  Home,
   Menu,
-  Mic,
+  MessageCircleQuestion,
   Moon,
-  Settings,
-  Sigma,
+  Presentation,
+  Quote,
+  SpellCheck,
   Sun,
-  Timer,
-  TrendingUp,
   X,
 } from 'lucide-react';
-import { createDrillSession, type DrillSessionState } from './components/DrillRunner';
-import type { ItemTypeKey, TrainingKind } from './math/config';
-import { Engine } from './math/engine';
-import { AnalyticsPage } from './pages/AnalyticsPage';
-import { DashboardPage } from './pages/DashboardPage';
-import { DiagnosticPage } from './pages/DiagnosticPage';
-import { DrillPage } from './pages/DrillPage';
-import { LogPage } from './pages/LogPage';
-import { MockPage } from './pages/MockPage';
-import { StrategyPage, type StrategyNav } from './pages/StrategyPage';
-import { TrainingPage } from './pages/TrainingPage';
-import { NotebookPage } from './pages/NotebookPage';
-import { SettingsPage } from './pages/SettingsPage';
-import { TheoryPage } from './pages/TheoryPage';
-import { WordlistPage } from './pages/WordlistPage';
+import { Engine } from './core/engine';
+import { GrammarPage } from './pages/GrammarPage';
+import { GuidePage } from './pages/GuidePage';
+import { HomePage } from './pages/HomePage';
+import { ListeningPage } from './pages/ListeningPage';
+import { NumbersPage } from './pages/NumbersPage';
+import { PresentPage } from './pages/PresentPage';
+import { QAPage } from './pages/QAPage';
+import { SentencePage } from './pages/SentencePage';
+import { StatsPage } from './pages/StatsPage';
+import { VocabPage } from './pages/VocabPage';
 
-type PageId =
-  | 'dashboard'
-  | 'strategy'
-  | 'drill'
-  | 'training'
-  | 'mock'
-  | 'diagnostic'
-  | 'notebook'
-  | 'wordlist'
-  | 'log'
-  | 'analytics'
-  | 'settings'
-  | 'theory';
+export type PageId = 'home' | 'guide' | 'vocab' | 'grammar' | 'sentences' | 'numbers' | 'listening' | 'present' | 'qa' | 'stats';
 
-const NAV_GROUPS: {
-  title: string;
-  items: { id: PageId; label: string; icon: typeof Activity }[];
-}[] = [
+const NAV_GROUPS: { title: string; items: { id: PageId; label: string; icon: typeof Home }[] }[] = [
   {
-    title: '学習',
+    title: 'はじめに',
     items: [
-      { id: 'dashboard', label: 'ダッシュボード', icon: TrendingUp },
-      { id: 'strategy', label: '攻略ロードマップ', icon: MapIcon },
-      { id: 'drill', label: '学習ドリル', icon: GraduationCap },
-      { id: 'training', label: 'トレーニング', icon: Mic },
-      { id: 'mock', label: 'ミニ模試', icon: Timer },
-      { id: 'diagnostic', label: '実力診断 (CAT)', icon: Brain },
-      { id: 'notebook', label: '間違いノート', icon: ClipboardList },
-      { id: 'wordlist', label: '単語帳', icon: BookOpen },
+      { id: 'home', label: 'ホーム', icon: Home },
+      { id: 'guide', label: '学習ガイド', icon: Compass },
     ],
   },
   {
-    title: '記録と分析',
+    title: '積み上げる',
     items: [
-      { id: 'log', label: '学習記録・模試', icon: CalendarPlus },
-      { id: 'analytics', label: 'データ分析', icon: BarChart3 },
+      { id: 'vocab', label: '単語', icon: BookOpen },
+      { id: 'grammar', label: '文法', icon: SpellCheck },
+      { id: 'sentences', label: '例文・フレーズ', icon: Quote },
+      { id: 'numbers', label: '数字・記号の読み方', icon: Hash },
     ],
   },
   {
-    title: 'その他',
+    title: '聞く・話す',
     items: [
-      { id: 'settings', label: '設定・データ', icon: Settings },
-      { id: 'theory', label: '数理モデル解説', icon: Sigma },
+      { id: 'listening', label: '研究発表リスニング', icon: Headphones },
+      { id: 'present', label: '発表練習', icon: Presentation },
+      { id: 'qa', label: '質疑応答', icon: MessageCircleQuestion },
     ],
+  },
+  {
+    title: '記録',
+    items: [{ id: 'stats', label: '記録・設定', icon: BarChart3 }],
   },
 ];
 
-export function App() {
-  const engine = useMemo(() => new Engine(), []);
+const PAGE_KEY = 'research_english_page';
+
+export function App({ engine: injected }: { engine?: Engine } = {}) {
+  const engine = useMemo(() => injected ?? new Engine(), [injected]);
   const [version, setVersion] = useState(0);
-  const [page, setPage] = useState<PageId>('dashboard');
+  const [page, setPage] = useState<PageId>(() => {
+    try {
+      const p = window.sessionStorage.getItem(PAGE_KEY) as PageId | null;
+      return p && NAV_GROUPS.some((g) => g.items.some((i) => i.id === p)) ? p : 'home';
+    } catch {
+      return 'home';
+    }
+  });
   const [menuOpen, setMenuOpen] = useState(false);
-
-  const [drillMode, setDrillMode] = useState<ItemTypeKey | 'review'>('vocab');
-  const [drillSession, setDrillSession] = useState<DrillSessionState | null>(null);
-  const [diagSession, setDiagSession] = useState<DrillSessionState | null>(null);
-  const [noteSession, setNoteSession] = useState<DrillSessionState | null>(null);
-  const [mockSession, setMockSession] = useState<DrillSessionState | null>(null);
-  const [trainingTab, setTrainingTab] = useState<TrainingKind>('dictation');
-
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     try {
-      const saved = window.localStorage.getItem('toeic_theme');
+      const saved = window.localStorage.getItem('research_english_theme');
       if (saved === 'dark' || saved === 'light') return saved;
       return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     } catch {
@@ -107,80 +88,59 @@ export function App() {
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
     try {
-      window.localStorage.setItem('toeic_theme', theme);
+      window.localStorage.setItem('research_english_theme', theme);
     } catch {
       // ignore
     }
   }, [theme]);
 
   const bump = () => setVersion((v) => v + 1);
-
-  const totalDue = useMemo(() => {
-    const due = engine.dueCounts(Date.now() / 86400000);
-    return Object.values(due).reduce((a, b) => a + b, 0);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [engine, version]);
-
-  const launchDrillFromDashboard = (mode: ItemTypeKey | 'review') => {
-    setDrillMode(mode);
-    const units = engine.buildSession(mode);
-    if (units.length > 0) {
-      setDrillSession(createDrillSession(mode, units));
-    }
-    setPage('drill');
-    setMenuOpen(false);
-  };
-
   const navigate = (id: PageId) => {
     setPage(id);
     setMenuOpen(false);
+    try {
+      window.sessionStorage.setItem(PAGE_KEY, id);
+    } catch {
+      // ignore
+    }
+    window.scrollTo?.(0, 0);
   };
 
-  const launchTraining = (kind: TrainingKind) => {
-    setTrainingTab(kind);
-    setPage('training');
-    setMenuOpen(false);
-  };
+  const dueByPage = useMemo(() => {
+    return {
+      vocab: engine.stats('vocab').due,
+      grammar: engine.stats('grammar').due,
+      sentences: engine.stats('sentence').due + engine.stats('phrase').due,
+      numbers: engine.stats('reading').due,
+      qa: engine.stats('qa').due,
+    } as Partial<Record<PageId, number>>;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [engine, version]);
 
-  const strategyNavigate = (nav: StrategyNav) => {
-    if (nav.page === 'training') launchTraining(nav.tab);
-    else if (nav.page === 'drill') {
-      setDrillMode(nav.mode);
-      setPage('drill');
-    } else navigate(nav.page);
-  };
-
-  const nQuestions = useMemo(() => Object.keys(engine.items).length, [engine]);
+  const props = { engine, version, onDataChanged: bump };
 
   return (
     <div className="app-shell">
-      {/* Mobile Header */}
       <header className="mobile-header">
         <button type="button" className="btn btn-sm" onClick={() => setMenuOpen((o) => !o)} aria-label="メニュー">
           {menuOpen ? <X size={18} /> : <Menu size={18} />}
         </button>
-        <strong style={{ fontSize: '0.95rem' }}>TOEIC 数理最適化トレーナー</strong>
-        <button
-          type="button"
-          className="btn btn-sm"
-          onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}
-          aria-label="テーマ切替"
-        >
+        <strong style={{ fontSize: '0.95rem' }}>研究英語トレーナー</strong>
+        <button type="button" className="btn btn-sm" onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))} aria-label="テーマ切替">
           {theme === 'light' ? <Moon size={16} /> : <Sun size={16} />}
         </button>
       </header>
 
       <div className={`mobile-backdrop ${menuOpen ? 'open' : ''}`} onClick={() => setMenuOpen(false)} />
 
-      {/* Sidebar */}
       <aside className={`sidebar ${menuOpen ? 'open' : ''}`}>
         <div className="brand">
           <div className="brand-icon">
-            <TrendingUp size={18} />
+            <FlaskConical size={18} />
           </div>
           <div>
-            <div className="brand-title">TOEIC 数理トレーナー</div>
-            <div className="brand-sub">IRT × FSRS × Kalman</div>
+            <div className="brand-title">研究英語トレーナー</div>
+            <div className="brand-sub">基礎 → 金属組織制御の研究発表</div>
           </div>
         </div>
 
@@ -189,16 +149,12 @@ export function App() {
             <div className="nav-group-title">{grp.title}</div>
             {grp.items.map((item) => {
               const Icon = item.icon;
+              const due = dueByPage[item.id] ?? 0;
               return (
-                <button
-                  key={item.id}
-                  type="button"
-                  className={`nav-btn ${page === item.id ? 'active' : ''}`}
-                  onClick={() => navigate(item.id)}
-                >
+                <button key={item.id} type="button" className={`nav-btn ${page === item.id ? 'active' : ''}`} onClick={() => navigate(item.id)}>
                   <Icon size={17} />
                   <span>{item.label}</span>
-                  {item.id === 'drill' && totalDue > 0 && <span className="nav-badge">{totalDue}</span>}
+                  {due > 0 && <span className="nav-badge">{due}</span>}
                 </button>
               );
             })}
@@ -206,64 +162,24 @@ export function App() {
         ))}
 
         <div className="sidebar-footer">
-          <span className="muted" style={{ fontSize: '0.75rem' }}>ローカル保存 (全{nQuestions}問)</span>
-          <button
-            type="button"
-            className="btn btn-sm"
-            onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}
-            title="ライト / ダーク切替"
-          >
+          <span className="muted" style={{ fontSize: '0.75rem' }}>記録はこの端末に保存</span>
+          <button type="button" className="btn btn-sm" onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))} title="ライト / ダーク切替">
             {theme === 'light' ? <Moon size={14} /> : <Sun size={14} />}
           </button>
         </div>
       </aside>
 
-      {/* Main Page View */}
       <main className="main-content">
-        {page === 'dashboard' && (
-          <DashboardPage
-            engine={engine}
-            onLaunchDrill={launchDrillFromDashboard}
-            onLaunchTraining={launchTraining}
-            onOpenStrategy={() => navigate('strategy')}
-          />
-        )}
-        {page === 'strategy' && <StrategyPage engine={engine} onNavigate={strategyNavigate} />}
-        {page === 'training' && <TrainingPage engine={engine} onDataChanged={bump} initialTab={trainingTab} />}
-        {page === 'mock' && (
-          <MockPage engine={engine} session={mockSession} onUpdateSession={setMockSession} onDataChanged={bump} />
-        )}
-        {page === 'drill' && (
-          <DrillPage
-            engine={engine}
-            session={drillSession}
-            onUpdateSession={setDrillSession}
-            defaultMode={drillMode}
-            onModeChange={setDrillMode}
-            onDataChanged={bump}
-          />
-        )}
-        {page === 'diagnostic' && (
-          <DiagnosticPage
-            engine={engine}
-            session={diagSession}
-            onUpdateSession={setDiagSession}
-            onDataChanged={bump}
-          />
-        )}
-        {page === 'notebook' && (
-          <NotebookPage
-            engine={engine}
-            session={noteSession}
-            onUpdateSession={setNoteSession}
-            onDataChanged={bump}
-          />
-        )}
-        {page === 'wordlist' && <WordlistPage engine={engine} version={version} />}
-        {page === 'log' && <LogPage engine={engine} onDataChanged={bump} />}
-        {page === 'analytics' && <AnalyticsPage engine={engine} onDataChanged={bump} />}
-        {page === 'settings' && <SettingsPage engine={engine} onDataChanged={bump} />}
-        {page === 'theory' && <TheoryPage />}
+        {page === 'home' && <HomePage engine={engine} version={version} onNavigate={navigate} />}
+        {page === 'guide' && <GuidePage />}
+        {page === 'vocab' && <VocabPage {...props} />}
+        {page === 'grammar' && <GrammarPage {...props} />}
+        {page === 'sentences' && <SentencePage {...props} />}
+        {page === 'numbers' && <NumbersPage {...props} />}
+        {page === 'listening' && <ListeningPage {...props} />}
+        {page === 'present' && <PresentPage {...props} />}
+        {page === 'qa' && <QAPage {...props} />}
+        {page === 'stats' && <StatsPage {...props} />}
       </main>
     </div>
   );

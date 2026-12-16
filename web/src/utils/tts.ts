@@ -1,4 +1,7 @@
-import type { ScriptLine } from '../math/content';
+export interface ScriptLine {
+  speaker: string;
+  text: string;
+}
 
 export interface TtsSegment {
   text: string;

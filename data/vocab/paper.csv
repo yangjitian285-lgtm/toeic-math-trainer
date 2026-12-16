@@ -1,0 +1,71 @@
+id,word,pos,meaning,example,example_ja,note
+pa001,present,動,発表する・示す,"In this talk, I will present our recent results on printed RHEAs.",この発表では造形 RHEA に関する最近の結果をお話しします。,発音 動 /prɪˈzent/（名 /ˈprezənt/）
+pa002,propose,動,提案する,We propose a two-step heat treatment.,2 段階熱処理を提案する。,
+pa003,report,動,報告する,Few studies have reported the heat treatment response of printed RHEAs.,造形 RHEA の熱処理応答を報告した研究は少ない。,
+pa004,describe,動,記述する・説明する,Section 2 describes the experimental procedure.,2 章では実験手順を述べる。,
+pa005,discuss,動,議論する,We discuss the origin of the segregation.,偏析の起源について議論する。,discuss about は誤り
+pa006,highlight,動,強調する,These results highlight the importance of oxygen control.,これらの結果は酸素管理の重要性を浮き彫りにする。,
+pa007,address,動,取り組む・扱う,This study addresses the problem of cracking.,本研究は割れの問題に取り組む。,
+pa008,summarize,動,要約する,Let me summarize the main points.,要点をまとめます。,
+pa009,conclude,動,結論づける,We conclude that homogenization above 1400 °C is necessary.,1400 °C 以上での均質化が必要であると結論づける。,
+pa010,outline,動,概説する,I will first outline the background of this research.,まずこの研究の背景を概説します。,名詞「概要」
+pa011,emphasize,動,強調する,I would like to emphasize that the as-built alloy is single-phase.,造形まま合金が単相であることを強調したいと思います。,
+pa012,interpret,動,解釈する,These results can be interpreted in terms of recovery.,これらの結果は回復の観点から解釈できる。,
+pa013,account for,句,説明する・占める,Solid-solution strengthening accounts for most of the yield strength.,固溶強化が降伏強度の大部分を占める。,
+pa014,explain,動,説明する,This model cannot explain the abnormal grain growth.,このモデルでは異常粒成長を説明できない。,explain about は誤り
+pa015,in agreement with,句,～と一致して,The measured values are in good agreement with the calculations.,測定値は計算値とよく一致している。,
+pa016,deviate,動,外れる,The data deviate from the linear relationship above 1400 °C.,1400 °C 以上でデータは直線関係から外れる。,deviate from ～
+pa017,be responsible for,句,～の原因である,Oxygen is likely responsible for the embrittlement.,脆化の原因はおそらく酸素である。,
+pa018,give rise to,句,引き起こす,Rapid solidification gives rise to microsegregation.,急速凝固はミクロ偏析を引き起こす。,
+pa019,result in,句,～という結果になる,Higher laser power resulted in keyhole pores.,レーザ出力を上げるとキーホール気孔が生じた。,原因 result in 結果
+pa020,result from,句,～に起因する,The cracks result from thermal stress.,割れは熱応力に起因する。,結果 result from 原因
+pa021,lead to,句,～につながる,Long annealing times led to grain coarsening.,長時間の焼鈍は結晶粒の粗大化につながった。,
+pa022,play a role,句,役割を果たす,Grain boundaries play a key role in crack propagation.,粒界はき裂進展において重要な役割を果たす。,play a role in ～
+pa023,shed light on,句,～を解明する,This work sheds light on the thermal stability of printed RHEAs.,本研究は造形 RHEA の熱的安定性を解明する手がかりとなる。,
+pa024,take into account,句,考慮に入れる,Oxygen content must be taken into account.,酸素量を考慮に入れなければならない。,
+pa025,as shown in,句,～に示すように,"As shown in Fig. 4, the grains coarsened at 1500 °C.",図 4 に示すように、1500 °C で結晶粒は粗大化した。,
+pa026,in terms of,句,～の観点から,The two alloys are similar in terms of hardness.,2 つの合金は硬さの点では似ている。,
+pa027,in addition,句,加えて,"In addition, we performed TEM observations.",加えて、TEM 観察も行った。,
+pa028,on the other hand,句,一方で,"On the other hand, the cast alloy showed no cracking.",一方、鋳造材には割れが見られなかった。,対比の前提がある時に使う
+pa029,to the best of our knowledge,句,我々の知る限り,"To the best of our knowledge, this is the first report on printed HfMoNbTaTi.",我々の知る限り、これは造形 HfMoNbTaTi に関する初めての報告である。,新規性の主張の定番
+pa030,it is worth noting that,句,注目すべきことに,It is worth noting that no secondary phases formed.,注目すべきことに、第二相は生成しなかった。,
+pa031,it should be noted that,句,留意すべきは,It should be noted that the oxygen content increased slightly.,酸素量がわずかに増加したことに留意すべきである。,
+pa032,the present study,名,本研究,The present study focuses on the as-built and annealed states.,本研究では造形まま状態と焼鈍状態に注目する。,this study / this work とも
+pa033,preliminary,形,予備的な,These are preliminary results.,これらは予備的な結果です。,
+pa034,future work,名,今後の課題,Future work will focus on tensile properties at high temperatures.,今後は高温での引張特性に取り組む予定である。,
+pa035,remain unclear,句,不明のままである,The origin of the HCP phase remains unclear.,HCP 相の起源は不明のままである。,
+pa036,implication,名,含意・意味合い,These findings have important implications for alloy design.,これらの知見は合金設計にとって重要な意味をもつ。,
+pa037,novelty,名,新規性,The novelty of this work lies in the combination of AM and heat treatment.,本研究の新規性は AM と熱処理の組み合わせにある。,
+pa038,abstract,名,要旨,The abstract should be within 300 words.,要旨は 300 語以内とする。,
+pa039,introduction,名,緒言・序論,The introduction reviews previous work on RHEAs.,序論では RHEA に関する従来研究を概観する。,
+pa040,acknowledgment,名,謝辞,We thank the technical staff in the acknowledgments.,謝辞で技術職員に感謝を述べる。,英国式 acknowledgement
+pa041,citation,名,引用,Check the citation format required by the journal.,雑誌が求める引用形式を確認すること。,cite 動 引用する
+pa042,figure caption,名,図のキャプション,Each figure caption should be self-explanatory.,各図のキャプションはそれだけで理解できるようにすべきである。,
+pa043,supplementary material,名,補足資料,Additional EBSD maps are provided in the supplementary material.,追加の EBSD マップは補足資料に示す。,
+pa044,manuscript,名,原稿,We submitted the manuscript to Acta Materialia.,原稿を Acta Materialia に投稿した。,
+pa045,peer review,名,査読,The paper is currently under peer review.,論文は現在査読中である。,reviewer 査読者
+pa046,revision,名,修正,The reviewers requested a major revision.,査読者は大幅な修正を求めた。,minor revision 軽微な修正
+pa047,submit,動,投稿する・提出する,We plan to submit the paper next month.,来月論文を投稿する予定である。,
+pa048,journal,名,学術誌,Additive Manufacturing is a leading journal in this field.,Additive Manufacturing はこの分野の主要な学術誌である。,
+pa049,proceedings,名,会議録・予稿集,The paper was published in the conference proceedings.,論文は会議録に掲載された。,
+pa050,poster,名,ポスター,I will give a poster presentation at the conference.,学会でポスター発表をします。,
+pa051,oral presentation,名,口頭発表,Each oral presentation is 15 minutes including questions.,口頭発表は質疑込みで 1 件 15 分である。,talk とも
+pa052,session,名,セッション,Our talk is in the session on high-entropy alloys.,私たちの発表は高エントロピー合金のセッションにある。,
+pa053,chair,名,座長,The chair introduced the next speaker.,座長が次の講演者を紹介した。,chairperson / session chair
+pa054,keynote,名,基調講演,The keynote lecture was given by a leading researcher.,基調講演は第一線の研究者が行った。,plenary 全体講演
+pa055,audience,名,聴衆,Make eye contact with the audience.,聴衆とアイコンタクトをとりましょう。,
+pa056,slide,名,スライド,Please look at this slide.,このスライドをご覧ください。,
+pa057,Q&A session,名,質疑応答,We have five minutes for the Q&A session.,質疑応答の時間は 5 分です。,"""Q and A"" と読む"
+pa058,collaborator,名,共同研究者,I would like to thank my collaborators.,共同研究者に感謝したいと思います。,co-author 共著者
+pa059,supervisor,名,指導教員,My supervisor suggested this research topic.,指導教員がこの研究テーマを提案した。,advisor（米）
+pa060,laboratory,名,研究室,Our laboratory focuses on microstructure control of alloys.,私たちの研究室は合金の組織制御に取り組んでいる。,lab と略す
+pa061,funding,名,研究資金,This work was supported by JSPS KAKENHI.,本研究は JSPS 科研費の支援を受けた。,grant 助成金
+pa062,background,名,背景,Let me start with the background.,背景から始めます。,
+pa063,motivation,名,動機・研究の動機づけ,The motivation for this work is the need for crack-free RHEA parts.,本研究の動機は割れのない RHEA 部品が求められていることにある。,
+pa064,challenge,名,課題・難題,The main challenge is the low ductility at room temperature.,主な課題は室温での延性の低さである。,problem より前向きな語
+pa065,outlook,名,今後の展望,I will close with a brief outlook.,最後に簡単な展望を述べて終わります。,
+pa066,take-home message,名,持ち帰ってほしい要点,The take-home message is that heat treatment can tune the microstructure.,持ち帰っていただきたい要点は、熱処理で組織を調整できるということです。,
+pa067,elaborate,動,詳しく述べる,Could you elaborate on the heat treatment conditions?,熱処理条件について詳しく説明していただけますか。,elaborate on ～
+pa068,clarification,名,確認・説明,Just a quick clarification: was the annealing done in vacuum?,一点確認ですが、焼鈍は真空中で行いましたか。,
+pa069,state of the art,名,最先端,This method represents the state of the art in RHEA printing.,この手法は RHEA 造形の最先端である。,形容詞 state-of-the-art
+pa070,benchmark,名,基準・比較対象,We used the cast alloy as a benchmark.,鋳造材を比較基準として用いた。,

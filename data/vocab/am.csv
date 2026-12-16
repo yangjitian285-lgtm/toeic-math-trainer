@@ -1,0 +1,66 @@
+id,word,pos,meaning,example,example_ja,note
+am001,additive manufacturing,名,積層造形（AM）,Additive manufacturing enables complex geometries that are difficult to machine.,積層造形は機械加工が難しい複雑形状を可能にする。,3D printing とも言う
+am002,laser powder bed fusion,名,レーザ粉末床溶融結合（L-PBF）,The specimens were fabricated by laser powder bed fusion.,試料はレーザ粉末床溶融結合法で作製した。,LPBF / L-PBF / PBF-LB。旧称 selective laser melting (SLM)
+am003,directed energy deposition,名,指向性エネルギー堆積（DED）,Directed energy deposition allows in situ alloying of elemental powders.,DED は元素粉末のその場合金化を可能にする。,laser metal deposition (LMD) とも
+am004,electron beam melting,名,電子ビーム溶融（EBM）,Electron beam melting is performed at high preheating temperatures.,電子ビーム溶融は高い予熱温度で行われる。,PBF-EB とも
+am005,feedstock,名,原料,Gas-atomized powder was used as the feedstock.,原料にはガスアトマイズ粉末を用いた。,
+am006,powder,名,粉末,The powder was dried in vacuum before printing.,粉末は造形前に真空乾燥した。,
+am007,gas atomization,名,ガスアトマイズ,Gas atomization of refractory alloys is challenging because of their high melting points.,耐火合金は融点が高いためガスアトマイズが難しい。,plasma rotating electrode process (PREP) も一般的
+am008,prealloyed powder,名,プレアロイ粉末,Prealloyed powder gives a more homogeneous composition than blended powder.,プレアロイ粉末は混合粉末より均一な組成を与える。,
+am009,elemental powder,名,元素粉末,A blend of elemental powders was used for in situ alloying.,その場合金化のため元素粉末の混合物を用いた。,blended elemental powder 混合元素粉末
+am010,in situ alloying,名,その場合金化,In situ alloying often leaves unmelted Ta and Mo particles.,その場合金化では未溶融の Ta や Mo 粒子が残ることが多い。,"in situ は ""イン・サイトゥ"""
+am011,flowability,名,流動性,Spherical particles improve the flowability of the powder.,球状粒子は粉末の流動性を向上させる。,
+am012,particle size distribution,名,粒度分布,The particle size distribution was 15–53 μm.,粒度分布は 15〜53 μm であった。,D10 / D50 / D90
+am013,recoater,名,リコーター,The recoater spreads a thin layer of powder over the build plate.,リコーターはベースプレート上に粉末を薄く敷く。,
+am014,build plate,名,ベースプレート・造形板,The parts were removed from the build plate by wire cutting.,造形体はワイヤカットでベースプレートから外した。,substrate / base plate とも
+am015,layer thickness,名,積層厚さ,A layer thickness of 30 μm was used.,積層厚さは 30 μm とした。,
+am016,hatch spacing,名,ハッチ間隔,The hatch spacing was set to 80 μm.,ハッチ間隔は 80 μm に設定した。,hatch distance とも
+am017,scan speed,名,走査速度,Increasing the scan speed reduced the melt pool depth.,走査速度を上げると溶融池深さが減少した。,scanning speed とも
+am018,laser power,名,レーザ出力,The laser power was varied from 200 to 400 W.,レーザ出力は 200 W から 400 W まで変化させた。,
+am019,volumetric energy density,名,体積エネルギー密度,The volumetric energy density is defined as E = P/(vht).,体積エネルギー密度は E = P/(vht) で定義される。,単位 J/mm^3
+am020,scan strategy,名,走査戦略,A scan strategy with a 67° rotation between layers was used.,層ごとに 67° 回転させる走査戦略を用いた。,
+am021,melt pool,名,溶融池,The melt pool boundaries are clearly visible in the cross section.,断面では溶融池境界がはっきりと見える。,molten pool とも
+am022,keyhole,名,キーホール,Keyhole pores form at excessively high energy densities.,エネルギー密度が高すぎるとキーホール気孔が生じる。,keyhole mode キーホールモード
+am023,lack of fusion,名,溶融不良,Lack-of-fusion defects were observed at low energy densities.,低エネルギー密度では溶融不良欠陥が観察された。,形容詞的に lack-of-fusion pores
+am024,spatter,名,スパッタ,Spatter particles can cause defects in the next layer.,スパッタ粒子は次の層で欠陥の原因となりうる。,
+am025,balling,名,ボーリング（球状化）,Balling occurred because of poor wetting.,濡れ性が悪いためボーリングが生じた。,
+am026,porosity,名,気孔率・多孔性,The porosity was below 0.5% under the optimized conditions.,最適条件で気孔率は 0.5% 未満であった。,pore 気孔
+am027,relative density,名,相対密度,The relative density exceeded 99.5%.,相対密度は 99.5% を超えた。,
+am028,cracking,名,割れ,Cracking is a major problem in printing refractory alloys.,割れは耐火合金の造形における大きな問題である。,
+am029,solidification cracking,名,凝固割れ,Solidification cracking occurs in the last stage of solidification.,凝固割れは凝固の最終段階で生じる。,hot cracking 高温割れ
+am030,cold cracking,名,低温割れ,Cold cracking is caused by thermal stress in brittle materials.,低温割れは脆い材料での熱応力によって生じる。,
+am031,residual stress,名,残留応力,High residual stress remains in the as-built parts.,造形まま部品には高い残留応力が残る。,
+am032,thermal gradient,名,温度勾配,The ratio of the thermal gradient to the solidification rate (G/R) determines the solidification mode.,温度勾配と凝固速度の比 (G/R) が凝固形態を決める。,G で表す
+am033,solidification rate,名,凝固速度,A high solidification rate leads to fine cells.,高い凝固速度は微細なセルをもたらす。,R または V で表す
+am034,cooling rate,名,冷却速度,Cooling rates in L-PBF reach 10^5–10^7 K/s.,L-PBF の冷却速度は 10^5〜10^7 K/s に達する。,
+am035,epitaxial growth,名,エピタキシャル成長,Epitaxial growth from the previous layer produces columnar grains.,前の層からのエピタキシャル成長により柱状晶が生じる。,
+am036,columnar grain,名,柱状晶,Columnar grains extend over several layers.,柱状晶は数層にわたって伸びる。,
+am037,equiaxed grain,名,等軸晶,Equiaxed grains formed near the top of the melt pool.,溶融池の上部付近に等軸晶が生成した。,
+am038,cellular structure,名,セル組織,A fine cellular structure with a cell size of about 1 μm was observed.,セルサイズ約 1 μm の微細なセル組織が観察された。,cellular/dendritic structure
+am039,cell boundary,名,セル境界,Ti and Hf were enriched at the cell boundaries.,セル境界に Ti と Hf が濃化していた。,
+am040,build direction,名,造形方向,The tensile axis was parallel to the build direction.,引張軸は造形方向に平行とした。,BD と略す
+am041,scan direction,名,走査方向,The grains were tilted toward the scan direction.,結晶粒は走査方向に傾いていた。,SD
+am042,melt pool boundary,名,溶融池境界,Oxide particles were concentrated at the melt pool boundaries.,酸化物粒子は溶融池境界に集中していた。,
+am043,remelting,名,再溶融,Remelting of the previous layer ensures good bonding.,前の層の再溶融により良好な接合が得られる。,
+am044,heat-affected zone,名,熱影響部,The heat-affected zone below the melt pool experiences repeated heating.,溶融池下の熱影響部は繰り返し加熱を受ける。,HAZ
+am045,thermal cycle,名,熱サイクル,Each layer experiences multiple thermal cycles.,各層は複数回の熱サイクルを受ける。,intrinsic heat treatment 造形中の自己熱処理
+am046,unmelted particle,名,未溶融粒子,Unmelted Ta particles were found in the matrix.,母相中に未溶融の Ta 粒子が見つかった。,partially melted 部分溶融した
+am047,surface roughness,名,表面粗さ,The surface roughness of the side surfaces was Ra = 10 μm.,側面の表面粗さは Ra = 10 μm であった。,
+am048,support structure,名,サポート構造,Support structures are needed for overhanging features.,張り出し形状にはサポート構造が必要である。,
+am049,near-net-shape,形,ニアネットシェイプの,AM can produce near-net-shape components.,AM はニアネットシェイプ部品を製造できる。,
+am050,preheating,名,予熱,Preheating the build plate to 500 °C reduced cracking.,ベースプレートを 500 °C に予熱すると割れが減少した。,
+am051,printability,名,造形性,The printability of RHEAs is limited by cracking.,RHEA の造形性は割れによって制限される。,
+am052,process window,名,プロセスウィンドウ（適正条件範囲）,We identified a narrow process window for crack-free printing.,割れのない造形のための狭い適正条件範囲を特定した。,
+am053,fabricate,動,作製する,Cubic specimens of 10 mm were fabricated.,10 mm の立方体試料を作製した。,
+am054,build,名,造形（1 回分）・造形体,The oxygen content was measured for each build.,各造形ごとに酸素量を測定した。,動詞「造形する」
+am055,deposit,動,堆積する,Each layer was deposited with a laser power of 300 W.,各層はレーザ出力 300 W で堆積した。,
+am056,shielding gas,名,シールドガス,High-purity argon was used as the shielding gas.,シールドガスには高純度アルゴンを用いた。,
+am057,oxygen pickup,名,酸素の取り込み,Oxygen pickup during printing reduces ductility.,造形中の酸素の取り込みは延性を低下させる。,
+am058,wire arc additive manufacturing,名,ワイヤアーク積層造形（WAAM）,Wire arc additive manufacturing is suitable for large parts.,WAAM は大型部品に適している。,
+am059,geometry,名,形状,The part geometry affects the local cooling rate.,部品形状は局所的な冷却速度に影響する。,
+am060,layer-by-layer,形,層ごとの,AM builds parts in a layer-by-layer manner.,AM は層を重ねて部品を造形する。,
+am061,overlap,名,重なり,The overlap between adjacent tracks was about 30%.,隣接トラック間の重なりは約 30% であった。,
+am062,track,名,トラック（溶融ビード）,Single-track experiments were performed to screen the parameters.,条件を絞り込むためシングルトラック実験を行った。,single-track / single-bead
+am063,Marangoni convection,名,マランゴニ対流,Marangoni convection drives mixing in the melt pool.,マランゴニ対流が溶融池内の混合を駆動する。,
+am064,vaporization,名,蒸発,Selective vaporization of Ti may change the composition.,Ti の選択的な蒸発により組成が変わる可能性がある。,evaporation とも
+am065,machine,名,装置（造形機）,The specimens were printed using a commercial L-PBF machine.,試料は市販の L-PBF 装置で造形した。,printer / system とも

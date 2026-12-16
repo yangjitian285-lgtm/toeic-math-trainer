@@ -1,0 +1,73 @@
+id,word,pos,meaning,example,example_ja,note
+sc001,specimen,名,試験片・試料,The specimens were cut by electrical discharge machining.,試験片は放電加工で切り出した。,発音 /ˈspesəmən/。sample とほぼ同義
+sc002,sample,名,試料・サンプル,All samples were polished to a mirror finish.,すべての試料を鏡面に研磨した。,
+sc003,measure,動,測定する,We measured the hardness at ten points on each specimen.,各試料の 10 点で硬さを測定した。,
+sc004,measurement,名,測定,Each measurement was repeated three times.,各測定は 3 回繰り返した。,
+sc005,temperature,名,温度,The annealing temperature ranged from 800 to 1600 °C.,焼鈍温度は 800 °C から 1600 °C の範囲とした。,
+sc006,room temperature,名,室温,The compression tests were carried out at room temperature.,圧縮試験は室温で行った。,RT と略す
+sc007,atmosphere,名,雰囲気,The specimens were annealed in an argon atmosphere.,試料はアルゴン雰囲気中で焼鈍した。,in air / in vacuum とも言う
+sc008,vacuum,名,真空,Heat treatment was performed under a vacuum of 10^-3 Pa.,熱処理は 10^-3 Pa の真空中で行った。,under vacuum / in vacuum
+sc009,furnace,名,炉,The samples were cooled in the furnace.,試料は炉内で冷却した。,furnace cooling 炉冷
+sc010,heating rate,名,昇温速度,The heating rate was 10 °C/min.,昇温速度は 10 °C/min とした。,cooling rate 冷却速度
+sc011,magnitude,名,大きさ・規模,The magnitude of residual stress was estimated by XRD.,残留応力の大きさを XRD で見積もった。,
+sc012,order of magnitude,名,桁,The cooling rate in AM is several orders of magnitude higher than in casting.,AM の冷却速度は鋳造より数桁高い。,one order of magnitude = 10 倍
+sc013,ratio,名,比,The aspect ratio of the grains decreased after annealing.,焼鈍後に結晶粒のアスペクト比は減少した。,
+sc014,proportional,形,比例した,The yield strength is proportional to the inverse square root of the grain size.,降伏強度は結晶粒径の平方根の逆数に比例する。,be proportional to ～ / inversely proportional 反比例
+sc015,linear,形,線形の・直線の,The data show a linear relationship.,データは線形の関係を示す。,
+sc016,exponential,形,指数関数的な,Diffusion has an exponential dependence on temperature.,拡散は温度に対して指数関数的に依存する。,
+sc017,as a function of,句,～の関数として,Figure 4 shows the hardness as a function of annealing time.,図 4 は焼鈍時間に対する硬さを示す。,グラフ説明の定番
+sc018,axis,名,軸,The horizontal axis shows the annealing temperature.,横軸は焼鈍温度を示す。,複数形 axes。vertical axis 縦軸
+sc019,plot,動,プロットする・図示する,The grain size is plotted against annealing time.,結晶粒径を焼鈍時間に対してプロットした。,plot A against B（B が横軸）
+sc020,curve,名,曲線,The stress–strain curves are shown in Fig. 6.,応力–ひずみ曲線を図 6 に示す。,
+sc021,slope,名,傾き,The slope of the line gives the activation energy.,直線の傾きから活性化エネルギーが得られる。,
+sc022,peak,名,ピーク・最大値,The hardness reached a peak after 10 h of aging.,硬さは 10 時間の時効で最大に達した。,
+sc023,intensity,名,強度（信号の）,The intensity of the (110) peak increased.,(110) ピークの強度が増加した。,機械的な「強度」は strength
+sc024,average,名,平均,The average grain size was calculated by the line intercept method.,平均結晶粒径は線分法で求めた。,
+sc025,standard deviation,名,標準偏差,Error bars represent the standard deviation.,エラーバーは標準偏差を表す。,
+sc026,error bar,名,エラーバー,The error bars are smaller than the symbols.,エラーバーはシンボルより小さい。,
+sc027,scatter,名,ばらつき,There is considerable scatter in the data.,データにはかなりのばらつきがある。,
+sc028,accuracy,名,正確さ,The accuracy of the measurement is about ±2%.,測定の正確さは約 ±2% である。,precision は「精度・再現性」
+sc029,uncertainty,名,不確かさ,The uncertainty in the lattice parameter is less than 0.001 Å.,格子定数の不確かさは 0.001 Å 未満である。,
+sc030,reproducibility,名,再現性,We confirmed the reproducibility using three different builds.,3 回の造形で再現性を確認した。,
+sc031,resolution,名,分解能,The spatial resolution of EDS is limited to about 1 μm.,EDS の空間分解能は約 1 μm に限られる。,
+sc032,magnification,名,倍率,The images were taken at a magnification of 5000×.,画像は 5000 倍で撮影した。,
+sc033,scale bar,名,スケールバー,The scale bar corresponds to 10 μm.,スケールバーは 10 μm に相当する。,
+sc034,schematic,名,模式図,A schematic of the scan strategy is shown in Fig. 1.,走査戦略の模式図を図 1 に示す。,形容詞としても使う（schematic illustration）
+sc035,cross section,名,断面,The cross section perpendicular to the build direction was observed.,造形方向に垂直な断面を観察した。,
+sc036,surface,名,表面,The top surface was rough due to spatter.,スパッタのため上面は粗かった。,
+sc037,interface,名,界面,The interface between the matrix and the precipitate is coherent.,母相と析出物の界面は整合である。,
+sc038,thickness,名,厚さ,The layer thickness was set to 30 μm.,積層厚さは 30 μm に設定した。,
+sc039,diameter,名,直径,The powder particles have a diameter of 15–45 μm.,粉末粒子の直径は 15〜45 μm である。,
+sc040,volume fraction,名,体積分率,The volume fraction of precipitates increased with aging time.,析出物の体積分率は時効時間とともに増加した。,area fraction 面積率
+sc041,density,名,密度,The density was measured by the Archimedes method.,密度はアルキメデス法で測定した。,
+sc042,equation,名,式,The grain growth kinetics follow Eq. (2).,粒成長の速度論は式 (2) に従う。,Eq. と略す
+sc043,coefficient,名,係数,The diffusion coefficient decreases at lower temperatures.,拡散係数は低温ほど小さくなる。,
+sc044,constant,名,定数,R is the gas constant.,R は気体定数である。,
+sc045,calculation,名,計算,Thermodynamic calculations predict a single BCC phase.,熱力学計算は BCC 単相を予測する。,
+sc046,simulation,名,シミュレーション,Finite element simulation was used to estimate the temperature field.,温度場の推定に有限要素シミュレーションを用いた。,
+sc047,theoretical,形,理論的な,The theoretical density was calculated from the composition.,理論密度は組成から計算した。,
+sc048,experimental,形,実験の,The experimental results agree well with the calculation.,実験結果は計算とよく一致する。,
+sc049,empirical,形,経験的な,An empirical rule is often used to predict phase formation.,相形成の予測には経験則がよく用いられる。,
+sc050,quantitative,形,定量的な,A quantitative analysis of segregation was performed by EDS.,EDS で偏析の定量分析を行った。,qualitative 定性的な
+sc051,increase,動,増加する,The grain size increases with increasing temperature.,温度の上昇とともに結晶粒径は増加する。,with increasing ～ ～の増加とともに
+sc052,decrease,動,減少する,The hardness decreased gradually with annealing time.,硬さは焼鈍時間とともに徐々に減少した。,
+sc053,saturate,動,飽和する,The hardness saturated after 20 h.,硬さは 20 時間後に飽和した。,名詞 saturation
+sc054,threshold,名,しきい値,Cracking occurred above a threshold energy density.,あるエネルギー密度のしきい値を超えると割れが生じた。,
+sc055,range,名,範囲,The scan speed was varied in the range of 200–1000 mm/s.,走査速度は 200〜1000 mm/s の範囲で変化させた。,in the range of A–B
+sc056,maximum,名,最大値,The maximum hardness was 520 HV.,最大硬さは 520 HV であった。,minimum 最小値
+sc057,gradient,名,勾配,A steep thermal gradient forms near the melt pool.,溶融池の近くで急な温度勾配が生じる。,
+sc058,distribution,名,分布,The grain size distribution became wider after annealing.,焼鈍後に粒径分布は広がった。,
+sc059,condition,名,条件,The specimens were printed under six different conditions.,試料は 6 つの異なる条件で造形した。,under ～ conditions
+sc060,procedure,名,手順,The same procedure was applied to all specimens.,すべての試料に同じ手順を適用した。,
+sc061,conduct,動,行う,The experiments were conducted in a glove box.,実験はグローブボックス内で行った。,conduct an experiment
+sc062,equipment,名,装置・設備,The equipment is equipped with an oxygen sensor.,この装置には酸素センサーが付いている。,不可算名詞（an equipment は誤り）
+sc063,instrument,名,機器・装置,All instruments were calibrated before use.,すべての機器は使用前に校正した。,
+sc064,calibrate,動,校正する,The thermocouple was calibrated against the melting point of pure Ni.,熱電対は純 Ni の融点を基準に校正した。,
+sc065,polish,動,研磨する,The specimens were mechanically polished with colloidal silica.,試料はコロイダルシリカで機械研磨した。,
+sc066,etch,動,エッチングする,The surface was etched to reveal the grain boundaries.,粒界を現出させるため表面をエッチングした。,
+sc067,dimension,名,寸法,The specimen dimensions were 3 × 3 × 6 mm.,試験片の寸法は 3 × 3 × 6 mm であった。,three by three by six millimeters と読む
+sc068,fluctuate,動,変動する,The oxygen level fluctuated during the build.,造形中に酸素濃度が変動した。,
+sc069,correspond,動,対応する,Each color corresponds to a different orientation.,各色は異なる方位に対応する。,correspond to ～
+sc070,parallel,形,平行な,The tensile axis was parallel to the build direction.,引張軸は造形方向に平行であった。,perpendicular 垂直な
+sc071,perpendicular,形,垂直な,Cracks propagated perpendicular to the scan direction.,割れは走査方向に垂直に進展した。,
+sc072,dependence,名,依存性,The temperature dependence of the yield strength is weak.,降伏強度の温度依存性は小さい。,depend on ～ の名詞

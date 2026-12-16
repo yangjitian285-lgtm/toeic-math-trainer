@@ -1,0 +1,66 @@
+id,word,pos,meaning,example,example_ja,note
+ch001,scanning electron microscope,名,走査電子顕微鏡（SEM）,The microstructure was observed using a scanning electron microscope.,組織は走査電子顕微鏡で観察した。,"SEM は ""S-E-M"" または ""セム"""
+ch002,backscattered electron image,名,反射電子像（BSE 像）,The BSE image shows compositional contrast.,BSE 像は組成コントラストを示す。,heavier elements appear brighter（重い元素ほど明るい）
+ch003,secondary electron,名,二次電子（SE）,Secondary electron images are sensitive to surface topography.,二次電子像は表面の凹凸に敏感である。,
+ch004,energy-dispersive X-ray spectroscopy,名,エネルギー分散型 X 線分光法（EDS）,EDS mapping revealed Ta enrichment in the cell interiors.,EDS マッピングでセル内部の Ta 濃化が明らかになった。,EDX とも言う
+ch005,elemental map,名,元素マップ,Elemental maps of Hf and Ta are shown in Fig. 3.,Hf と Ta の元素マップを図 3 に示す。,EDS map
+ch006,line scan,名,ライン分析,An EDS line scan across the cell boundary showed Ti enrichment.,セル境界を横切る EDS ライン分析で Ti の濃化が見られた。,
+ch007,electron backscatter diffraction,名,電子線後方散乱回折（EBSD）,EBSD was performed with a step size of 0.5 μm.,EBSD はステップサイズ 0.5 μm で行った。,
+ch008,inverse pole figure map,名,逆極点図マップ（IPF マップ）,The IPF map shows the grain orientations along the build direction.,IPF マップは造形方向に沿った結晶方位を示す。,
+ch009,pole figure,名,極点図,The {100} pole figure indicates a strong cube texture.,{100} 極点図は強い立方体集合組織を示す。,
+ch010,kernel average misorientation,名,KAM（局所方位差）,High KAM values indicate a high density of geometrically necessary dislocations.,高い KAM 値は幾何学的に必要な転位の密度が高いことを示す。,GND density の目安
+ch011,grain orientation spread,名,GOS（粒内方位分散）,Grains with GOS below 1° were regarded as recrystallized.,GOS が 1° 未満の結晶粒を再結晶粒とみなした。,
+ch012,step size,名,ステップサイズ,A smaller step size improves the spatial resolution.,ステップサイズを小さくすると空間分解能が上がる。,
+ch013,indexing rate,名,指数付け率,The indexing rate exceeded 95%.,指数付け率は 95% を超えた。,
+ch014,X-ray diffraction,名,X 線回折（XRD）,XRD patterns showed only BCC peaks.,XRD パターンには BCC のピークのみが見られた。,
+ch015,diffraction peak,名,回折ピーク,A new diffraction peak appeared after aging.,時効後に新たな回折ピークが現れた。,
+ch016,peak broadening,名,ピークの広がり,Peak broadening indicates a high dislocation density.,ピークの広がりは高い転位密度を示す。,
+ch017,peak shift,名,ピークシフト,The peak shift to higher angles indicates a smaller lattice parameter.,高角側へのピークシフトは格子定数の減少を示す。,
+ch018,full width at half maximum,名,半値幅（FWHM）,The FWHM of the (110) peak decreased after annealing.,焼鈍後に (110) ピークの半値幅が減少した。,
+ch019,transmission electron microscope,名,透過電子顕微鏡（TEM）,TEM was used to observe the dislocation structure.,転位組織の観察に TEM を用いた。,
+ch020,scanning transmission electron microscopy,名,走査透過電子顕微鏡法（STEM）,STEM-EDS revealed nanoscale segregation.,STEM-EDS によりナノスケールの偏析が明らかになった。,
+ch021,high-angle annular dark-field,名,高角度環状暗視野（HAADF）,HAADF images show Z-contrast.,HAADF 像は Z コントラスト（原子番号コントラスト）を示す。,
+ch022,selected area electron diffraction,名,制限視野電子回折（SAED）,The SAED pattern was taken along the [001] zone axis.,SAED パターンは [001] 晶帯軸入射で取得した。,
+ch023,zone axis,名,晶帯軸,Superlattice reflections were observed along the [001] zone axis.,[001] 晶帯軸で超格子反射が観察された。,
+ch024,focused ion beam,名,集束イオンビーム（FIB）,TEM lamellae were prepared by focused ion beam milling.,TEM 薄片は FIB 加工で作製した。,lamella（複数 lamellae）薄片
+ch025,atom probe tomography,名,3 次元アトムプローブ（APT）,Atom probe tomography revealed solute clusters.,APT により溶質クラスターが明らかになった。,
+ch026,optical microscope,名,光学顕微鏡,Melt pool boundaries were observed with an optical microscope.,溶融池境界を光学顕微鏡で観察した。,OM
+ch027,image analysis,名,画像解析,The porosity was quantified by image analysis.,気孔率は画像解析で定量した。,
+ch028,Vickers hardness,名,ビッカース硬さ,Vickers hardness was measured under a load of 1 kgf.,ビッカース硬さは荷重 1 kgf で測定した。,HV。HV1 = 荷重 1 kgf
+ch029,nanoindentation,名,ナノインデンテーション,Nanoindentation was used to measure the hardness of individual phases.,各相の硬さの測定にナノインデンテーションを用いた。,
+ch030,compression test,名,圧縮試験,Compression tests were conducted at a strain rate of 10^-3 s^-1.,圧縮試験はひずみ速度 10^-3 s^-1 で行った。,
+ch031,tensile test,名,引張試験,Tensile tests were not possible because of the low ductility.,延性が低いため引張試験はできなかった。,
+ch032,stress–strain curve,名,応力–ひずみ曲線,The stress–strain curves show a clear yield point.,応力–ひずみ曲線は明瞭な降伏点を示す。,
+ch033,ultimate tensile strength,名,引張強さ,The ultimate tensile strength reached 1.3 GPa.,引張強さは 1.3 GPa に達した。,UTS
+ch034,elongation,名,伸び,The elongation to failure was only 2%.,破断伸びはわずか 2% であった。,
+ch035,fracture surface,名,破面,The fracture surface showed cleavage facets.,破面にはへき開ファセットが見られた。,
+ch036,fractography,名,フラクトグラフィー（破面解析）,Fractography was carried out using SEM.,破面解析は SEM で行った。,
+ch037,cleavage,名,へき開,Cleavage fracture is typical of brittle BCC metals.,へき開破壊は脆い BCC 金属に典型的である。,
+ch038,dimple,名,ディンプル,Dimples on the fracture surface indicate ductile fracture.,破面のディンプルは延性破壊を示す。,
+ch039,intergranular,形,粒界の,Intergranular fracture occurred along the melt pool boundaries.,溶融池境界に沿って粒界破壊が起こった。,transgranular 粒内の
+ch040,strain rate,名,ひずみ速度,The strain rate was kept constant during the test.,試験中はひずみ速度を一定に保った。,
+ch041,Archimedes method,名,アルキメデス法,The density was measured by the Archimedes method in ethanol.,密度はエタノール中でアルキメデス法により測定した。,
+ch042,X-ray computed tomography,名,X 線 CT,X-ray computed tomography revealed the 3D distribution of pores.,X 線 CT により気孔の 3 次元分布が明らかになった。,X-ray CT / μCT
+ch043,differential scanning calorimetry,名,示差走査熱量測定（DSC）,DSC was used to detect phase transformations during heating.,加熱中の相変態の検出に DSC を用いた。,
+ch044,inert gas fusion,名,不活性ガス融解法,The oxygen content was measured by inert gas fusion.,酸素量は不活性ガス融解法で測定した。,O/N analyzer
+ch045,grinding,名,研削・粗研磨,Grinding was performed with SiC papers up to #2000.,研磨は #2000 までの SiC 紙で行った。,"#2000 は ""grit two thousand"" と読む"
+ch046,colloidal silica,名,コロイダルシリカ,Final polishing was done with colloidal silica for EBSD.,EBSD 用の最終研磨はコロイダルシリカで行った。,
+ch047,electropolishing,名,電解研磨,Electropolishing removed the deformed surface layer.,電解研磨で加工変質層を除去した。,
+ch048,accelerating voltage,名,加速電圧,EBSD was performed at an accelerating voltage of 20 kV.,EBSD は加速電圧 20 kV で行った。,
+ch049,working distance,名,作動距離,The working distance was set to 15 mm.,作動距離は 15 mm に設定した。,WD
+ch050,phase map,名,相マップ,The EBSD phase map shows the distribution of the HCP phase.,EBSD 相マップは HCP 相の分布を示す。,
+ch051,Rietveld refinement,名,リートベルト解析,The phase fractions were obtained by Rietveld refinement.,相分率はリートベルト解析で求めた。,
+ch052,thermocouple,名,熱電対,The temperature was monitored with a thermocouple.,温度は熱電対でモニターした。,発音 /ˈθɜːrmoʊˌkʌpəl/
+ch053,contrast,名,コントラスト,Bright contrast in the BSE image corresponds to Ta-rich regions.,BSE 像の明るいコントラストは Ta リッチ領域に対応する。,
+ch054,characterization,名,キャラクタリゼーション（評価・解析）,Microstructural characterization was carried out by SEM and EBSD.,組織評価は SEM と EBSD で行った。,動詞 characterize
+ch055,quantify,動,定量化する,We quantified the degree of segregation using the segregation ratio.,偏析比を用いて偏析の程度を定量化した。,
+ch056,micrograph,名,顕微鏡写真,Representative SEM micrographs are shown in Fig. 2.,代表的な SEM 写真を図 2 に示す。,
+ch057,overview,名,全体像・低倍像,An overview of the cross section is shown on the left.,左に断面の全体像を示す。,
+ch058,inset,名,挿入図,The inset shows a magnified view of the cell boundary.,挿入図はセル境界の拡大像を示す。,
+ch059,magnified view,名,拡大図,A magnified view of the boxed region is shown in (b).,四角で囲んだ領域の拡大図を (b) に示す。,enlarged view とも
+ch060,indent,名,圧痕,No cracks were observed around the indents.,圧痕の周りに割れは観察されなかった。,
+ch061,load,名,荷重,A load of 500 gf was applied for 15 s.,500 gf の荷重を 15 秒間負荷した。,
+ch062,lattice spacing,名,面間隔,The lattice spacing was calculated using Bragg's law.,面間隔はブラッグの法則で計算した。,d-spacing
+ch063,Bragg's law,名,ブラッグの法則,"According to Bragg's law, nλ = 2d sin θ.",ブラッグの法則によれば nλ = 2d sin θ である。,"""n lambda equals two d sine theta"""
+ch064,synchrotron,名,放射光,In situ synchrotron XRD was performed during heating.,加熱中にその場放射光 XRD を行った。,
+ch065,in situ,形,その場の,In situ observation enables direct tracking of recrystallization.,その場観察により再結晶を直接追跡できる。,ex situ 外部（事後）での

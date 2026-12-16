@@ -1,0 +1,69 @@
+id,word,pos,meaning,example,example_ja,note
+ht001,heat treatment,名,熱処理,Heat treatment is essential to homogenize the as-built microstructure.,造形まま組織を均質化するには熱処理が不可欠である。,heat-treated 熱処理した
+ht002,anneal,動,焼鈍する・焼きなます,The specimens were annealed at 1200 °C for 10 h.,試料を 1200 °C で 10 時間焼鈍した。,名詞 annealing
+ht003,homogenization,名,均質化（処理）,Homogenization at 1500 °C eliminated the microsegregation.,1500 °C の均質化処理によりミクロ偏析が解消した。,動詞 homogenize
+ht004,solution treatment,名,溶体化処理,Solution treatment was followed by water quenching.,溶体化処理の後に水焼入れを行った。,solution-treated 溶体化した
+ht005,aging,名,時効,Aging at 800 °C led to the precipitation of a second phase.,800 °C の時効により第二相が析出した。,英国式 ageing。peak aging / overaging
+ht006,quench,動,焼入れする・急冷する,The samples were quenched in water to retain the high-temperature phase.,高温相を残すため試料を水焼入れした。,water quenching 水焼入れ
+ht007,furnace cooling,名,炉冷,Furnace cooling may cause precipitation during cooling.,炉冷では冷却中に析出が起こる可能性がある。,air cooling 空冷
+ht008,holding time,名,保持時間,The holding time was varied from 1 to 100 h.,保持時間は 1 時間から 100 時間まで変化させた。,dwell time / soaking time とも言う
+ht009,isothermal,形,等温の,Isothermal annealing was performed at five temperatures.,5 つの温度で等温焼鈍を行った。,isochronal 等時の
+ht010,stress relief,名,応力除去,Stress relief annealing was conducted before removing the parts from the build plate.,造形体をベースプレートから外す前に応力除去焼鈍を行った。,stress-relief annealing
+ht011,recovery,名,回復,Recovery reduces the dislocation density without forming new grains.,回復は新しい結晶粒を作らずに転位密度を減少させる。,
+ht012,recrystallization,名,再結晶,Recrystallization started at around 1300 °C.,再結晶は約 1300 °C で始まった。,動詞 recrystallize
+ht013,recrystallized fraction,名,再結晶率,The recrystallized fraction was determined from the GOS maps.,再結晶率は GOS マップから求めた。,
+ht014,grain growth,名,粒成長,Grain growth was slow due to sluggish diffusion.,拡散が遅いため粒成長は緩やかだった。,
+ht015,abnormal grain growth,名,異常粒成長,Abnormal grain growth occurred in some regions.,一部の領域で異常粒成長が起こった。,secondary recrystallization とも
+ht016,coarsening,名,粗大化,Coarsening of precipitates reduced the hardness.,析出物の粗大化により硬さが低下した。,Ostwald ripening オストワルド成長
+ht017,dissolution,名,固溶・溶解,The dissolution of the precipitates was confirmed by XRD.,析出物の固溶を XRD で確認した。,動詞 dissolve
+ht018,encapsulate,動,封入する,The specimens were encapsulated in quartz tubes backfilled with argon.,試料はアルゴンを封入した石英管に封入した。,
+ht019,hot isostatic pressing,名,熱間等方圧加圧（HIP）,Hot isostatic pressing closed most of the internal pores.,HIP により内部気孔の大部分が閉じた。,"HIP は ""ヒップ"" と読む"
+ht020,densification,名,緻密化,HIP led to almost full densification.,HIP によりほぼ完全に緻密化した。,
+ht021,decomposition,名,分解,The BCC phase decomposed into two BCC phases.,BCC 相は 2 つの BCC 相に分解した。,動詞 decompose
+ht022,spinodal decomposition,名,スピノーダル分解,Spinodal decomposition produced a modulated structure.,スピノーダル分解により変調構造が生じた。,
+ht023,phase separation,名,相分離,Phase separation was detected by atom probe tomography.,3 次元アトムプローブで相分離が検出された。,
+ht024,partitioning,名,分配,Elemental partitioning between the two phases was measured by EDS.,2 相間の元素分配を EDS で測定した。,partition 動 分配する
+ht025,microsegregation,名,ミクロ偏析,Microsegregation in the as-built state originates from rapid solidification.,造形まま状態のミクロ偏析は急速凝固に由来する。,
+ht026,interdiffusion,名,相互拡散,Interdiffusion between Ta-rich and Ti-rich regions is slow.,Ta リッチ領域と Ti リッチ領域の相互拡散は遅い。,
+ht027,thermal stability,名,熱的安定性,The cellular structure showed poor thermal stability.,セル組織の熱的安定性は低かった。,
+ht028,stored energy,名,蓄積エネルギー,The stored energy from residual strain drives recrystallization.,残留ひずみによる蓄積エネルギーが再結晶を駆動する。,
+ht029,subgrain,名,亜結晶粒,Subgrains formed during recovery.,回復中に亜結晶粒が形成された。,
+ht030,low-angle grain boundary,名,小角粒界,Low-angle grain boundaries were defined as boundaries with misorientations of 2–15°.,小角粒界は方位差 2〜15° の境界と定義した。,LAGB / HAGB 大角粒界
+ht031,grain boundary migration,名,粒界移動,Grain boundary migration was pinned by oxide particles.,粒界移動は酸化物粒子によりピン止めされた。,
+ht032,Zener pinning,名,ゼナーピン止め,Zener pinning by oxides limited grain growth.,酸化物によるゼナーピン止めが粒成長を抑えた。,
+ht033,microstructural evolution,名,組織変化・組織発達,We tracked the microstructural evolution during annealing.,焼鈍中の組織変化を追跡した。,研究テーマの中心表現
+ht034,as-built,形,造形ままの,The as-built specimens showed fine cellular structures.,造形まま試料は微細なセル組織を示した。,as-printed / as-fabricated とも言う
+ht035,as-cast,形,鋳造ままの,The as-cast alloy has a dendritic microstructure.,鋳造まま合金はデンドライト組織をもつ。,
+ht036,thermomechanical processing,名,加工熱処理,Thermomechanical processing is difficult for brittle RHEAs.,脆い RHEA では加工熱処理が難しい。,
+ht037,cold rolling,名,冷間圧延,Cold rolling followed by annealing refines the grains.,冷間圧延後の焼鈍で結晶粒が微細化する。,hot rolling 熱間圧延
+ht038,microstructure control,名,組織制御,Microstructure control is the key to balancing strength and ductility.,組織制御は強度と延性を両立させる鍵である。,tailor the microstructure 組織を作り込む
+ht039,tailor,動,目的に合わせて調整する,Heat treatment can be used to tailor the grain size.,熱処理で結晶粒径を調整できる。,
+ht040,retain,動,保持する・残す,Water quenching retained the single BCC phase.,水焼入れにより BCC 単相が保持された。,retained phase 残留相
+ht041,overaging,名,過時効,Overaging caused coarsening and softening.,過時効により粗大化と軟化が起こった。,peak aging ピーク時効
+ht042,softening,名,軟化,Significant softening occurred after recrystallization.,再結晶後に顕著な軟化が起こった。,
+ht043,oxidation,名,酸化,Oxidation of Hf and Ti must be avoided during heat treatment.,熱処理中の Hf と Ti の酸化は避けなければならない。,
+ht044,contamination,名,汚染,Oxygen contamination was checked after annealing.,焼鈍後に酸素汚染を確認した。,
+ht045,TTT diagram,名,TTT 図（等温変態図）,A simplified TTT diagram was constructed from the aging experiments.,時効実験から簡易的な TTT 図を作成した。,time–temperature–transformation
+ht046,Arrhenius plot,名,アレニウスプロット,An Arrhenius plot of the grain growth rate gives a straight line.,粒成長速度のアレニウスプロットは直線になる。,ln(k) を 1/T に対してプロット
+ht047,single-phase region,名,単相域,The alloy was annealed in the single-phase region.,合金を単相域で焼鈍した。,two-phase region 二相域
+ht048,precipitate-free zone,名,無析出帯,A precipitate-free zone was observed along the grain boundaries.,粒界に沿って無析出帯が観察された。,PFZ
+ht049,heating,名,加熱,Rapid heating may cause thermal cracking.,急速加熱は熱割れを起こす可能性がある。,
+ht050,cooling,名,冷却,The cooling rate after annealing affects precipitation.,焼鈍後の冷却速度は析出に影響する。,
+ht051,elevated temperature,名,高温,The alloy retains its strength at elevated temperatures.,この合金は高温でも強度を保つ。,high temperature とほぼ同義の改まった言い方
+ht052,intermediate temperature,名,中間温度域,Secondary phases often form at intermediate temperatures.,中間温度域では第二相がしばしば生成する。,
+ht053,grain coarsening,名,結晶粒の粗大化,Grain coarsening reduced the yield strength.,結晶粒の粗大化により降伏強度が低下した。,
+ht054,equiaxed,形,等軸の,The columnar grains transformed into equiaxed grains after recrystallization.,再結晶後に柱状晶は等軸粒に変化した。,
+ht055,elongated,形,伸長した・細長い,Elongated grains were retained after stress relief.,応力除去後も伸長粒が残った。,
+ht056,annealing twin,名,焼鈍双晶,Annealing twins are rare in BCC alloys.,BCC 合金では焼鈍双晶はまれである。,
+ht057,nucleation site,名,核生成サイト,Triple junctions act as nucleation sites for recrystallization.,三重点が再結晶の核生成サイトとして働く。,
+ht058,incubation time,名,潜伏期間,An incubation time of about 1 h was required before precipitation.,析出が起こるまでに約 1 時間の潜伏期間が必要だった。,
+ht059,dissolve,動,固溶する・溶け込む,The Hf-rich particles dissolved during homogenization.,Hf リッチ粒子は均質化処理中に固溶した。,
+ht060,eliminate,動,除去する・解消する,Annealing at 1400 °C eliminated the cellular structure.,1400 °C の焼鈍でセル組織は消失した。,
+ht061,suppress,動,抑制する,Rapid cooling suppressed the formation of the HCP phase.,急冷により HCP 相の生成が抑制された。,
+ht062,promote,動,促進する,Residual strain promotes recrystallization.,残留ひずみは再結晶を促進する。,
+ht063,stabilize,動,安定化する,High entropy may stabilize the solid solution at high temperatures.,高エントロピーは高温で固溶体を安定化しうる。,
+ht064,transform,動,変態する・変化する,The microstructure transformed from columnar to equiaxed.,組織は柱状から等軸へと変化した。,
+ht065,pinning,名,ピン止め,Pinning by particles stabilizes the grain structure.,粒子によるピン止めが結晶粒組織を安定化する。,
+ht066,growth kinetics,名,成長速度論,The grain growth kinetics were described by d^n − d0^n = kt.,粒成長速度論は d^n − d0^n = kt で記述した。,
+ht067,time exponent,名,時間指数,The time exponent n was close to 3.,時間指数 n は 3 に近かった。,grain growth exponent 粒成長指数
+ht068,post-processing,名,後処理,Post-processing is necessary for most AM parts.,ほとんどの AM 部品には後処理が必要である。,

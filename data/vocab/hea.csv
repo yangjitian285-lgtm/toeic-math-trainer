@@ -1,0 +1,56 @@
+id,word,pos,meaning,example,example_ja,note
+he001,high-entropy alloy,名,高エントロピー合金（HEA）,High-entropy alloys contain five or more principal elements.,高エントロピー合金は 5 種以上の主要元素を含む。,HEA は H-E-A と読む
+he002,refractory high-entropy alloy,名,耐火高エントロピー合金（RHEA）,Refractory high-entropy alloys are promising for use above 1000 °C.,耐火高エントロピー合金は 1000 °C 以上での使用が期待される。,RHEA は R-H-E-A と読むことが多い
+he003,multi-principal element alloy,名,多主元素合金（MPEA）,Multi-principal element alloys offer a vast compositional space.,多主元素合金は広大な組成空間をもつ。,compositionally complex alloy (CCA) とも
+he004,principal element,名,主要元素,Each principal element is present at 5–35 at.%.,各主要元素は 5〜35 at.% 含まれる。,
+he005,equiatomic,形,等原子比の,We studied the equiatomic HfMoNbTaTi alloy.,等原子比の HfMoNbTaTi 合金を研究した。,near-equiatomic ほぼ等原子比の
+he006,configurational entropy,名,配置エントロピー,The configurational entropy of an equiatomic five-component alloy is R ln 5.,等原子比 5 元合金の配置エントロピーは R ln 5 である。,"R ln 5 は ""R log five"" または ""R ell-en five"" と読む"
+he007,mixing entropy,名,混合エントロピー,A high mixing entropy lowers the Gibbs free energy of the solid solution.,高い混合エントロピーは固溶体のギブズ自由エネルギーを下げる。,ΔS_mix
+he008,mixing enthalpy,名,混合エンタルピー,The mixing enthalpy was calculated using Miedema's model.,混合エンタルピーは Miedema モデルで計算した。,ΔH_mix
+he009,atomic size difference,名,原子半径差,The atomic size difference δ was calculated to be about 5%.,原子半径差 δ は約 5% と計算された。,δ は delta と読む
+he010,valence electron concentration,名,価電子濃度（VEC）,The valence electron concentration of HfMoNbTaTi is 4.8.,HfMoNbTaTi の価電子濃度は 4.8 である。,Hf 4・Mo 6・Nb 5・Ta 5・Ti 4 の平均
+he011,electronegativity,名,電気陰性度,A large electronegativity difference favors compound formation.,電気陰性度の差が大きいと化合物ができやすい。,
+he012,core effect,名,コア効果,The four core effects of HEAs are often discussed.,HEA の 4 つのコア効果がよく議論される。,高エントロピー効果・格子ひずみ・遅い拡散・カクテル効果
+he013,high-entropy effect,名,高エントロピー効果,The high-entropy effect stabilizes simple solid solutions.,高エントロピー効果は単純な固溶体を安定化する。,
+he014,lattice distortion,名,格子ひずみ,Severe lattice distortion contributes to solid-solution strengthening.,著しい格子ひずみは固溶強化に寄与する。,severe lattice distortion
+he015,sluggish diffusion,名,遅い拡散,Sluggish diffusion is often cited to explain the slow grain growth.,遅い拡散は緩やかな粒成長の説明によく挙げられる。,議論の余地がある効果なので断定を避けるのが無難
+he016,cocktail effect,名,カクテル効果,The cocktail effect refers to synergistic effects of mixing elements.,カクテル効果とは元素を混ぜることによる相乗効果を指す。,
+he017,refractory metal,名,耐火金属・高融点金属,"Refractory metals such as W, Ta, and Mo have melting points above 2400 °C.",W・Ta・Mo などの耐火金属は 2400 °C 以上の融点をもつ。,
+he018,hafnium,名,ハフニウム（Hf）,Hafnium has a strong affinity for oxygen.,ハフニウムは酸素との親和性が強い。,発音 /ˈhæfniəm/
+he019,molybdenum,名,モリブデン（Mo）,Molybdenum increases the strength but reduces the ductility.,モリブデンは強度を上げるが延性を下げる。,発音 /məˈlɪbdənəm/（リブに強勢）
+he020,niobium,名,ニオブ（Nb）,Niobium is relatively ductile among refractory metals.,ニオブは耐火金属の中では比較的延性が高い。,発音 /naɪˈoʊbiəm/
+he021,tantalum,名,タンタル（Ta）,Tantalum has a melting point of about 3017 °C.,タンタルの融点は約 3017 °C である。,発音 /ˈtæntələm/
+he022,titanium,名,チタン（Ti）,Titanium lowers the density of the alloy.,チタンは合金の密度を下げる。,発音 /taɪˈteɪniəm/（「チタン」と言わない）
+he023,zirconium,名,ジルコニウム（Zr）,HfNbTaTiZr is one of the most studied RHEAs.,HfNbTaTiZr は最もよく研究されている RHEA の一つである。,発音 /zɜːrˈkoʊniəm/
+he024,tungsten,名,タングステン（W）,Tungsten has the highest melting point of all metals.,タングステンは全金属中で最も融点が高い。,
+he025,high-temperature strength,名,高温強度,RHEAs retain high-temperature strength above 1200 °C.,RHEA は 1200 °C 以上でも高温強度を保つ。,
+he026,room-temperature ductility,名,室温延性,Poor room-temperature ductility limits the application of RHEAs.,室温延性の低さが RHEA の応用を制限している。,
+he027,oxidation resistance,名,耐酸化性,The oxidation resistance of RHEAs is generally poor.,RHEA の耐酸化性は一般に低い。,
+he028,specific strength,名,比強度,Adding Ti improves the specific strength.,Ti の添加は比強度を向上させる。,強度 ÷ 密度
+he029,CALPHAD,名,CALPHAD（計算状態図）,CALPHAD calculations predicted a single BCC phase above 1000 °C.,CALPHAD 計算は 1000 °C 以上で BCC 単相を予測した。,"""カルファド"" のように読む"
+he030,phase stability,名,相安定性,The phase stability of RHEAs at intermediate temperatures is still debated.,中間温度域における RHEA の相安定性はまだ議論が続いている。,
+he031,short-range order,名,短範囲規則,Short-range order may affect the mechanical behavior.,短範囲規則は力学的挙動に影響しうる。,SRO
+he032,chemical fluctuation,名,化学的ゆらぎ,Local chemical fluctuations influence dislocation motion.,局所的な化学的ゆらぎは転位運動に影響する。,
+he033,B2 phase,名,B2 相,An ordered B2 phase was detected by TEM.,TEM で規則 B2 相が検出された。,"""ビー・ツー"" と読む"
+he034,Laves phase,名,ラーベス相,Laves phases are hard but brittle.,ラーベス相は硬いが脆い。,
+he035,single-phase,形,単相の,The as-built alloy has a single-phase BCC structure.,造形まま合金は BCC 単相構造をもつ。,
+he036,superalloy,名,超合金,Nickel-based superalloys are limited to about 1100 °C.,Ni 基超合金の使用温度は約 1100 °C が上限である。,
+he037,gas turbine,名,ガスタービン,Higher operating temperatures improve gas turbine efficiency.,運転温度が上がるとガスタービンの効率が向上する。,
+he038,aerospace,名,航空宇宙,RHEAs are candidates for aerospace applications.,RHEA は航空宇宙用途の候補である。,
+he039,creep,名,クリープ,Creep resistance is required for turbine blades.,タービン翼にはクリープ耐性が必要である。,
+he040,embrittlement,名,脆化,Oxygen embrittlement is a serious concern for Hf-containing alloys.,Hf を含む合金では酸素脆化が深刻な問題となる。,
+he041,alloy design,名,合金設計,Alloy design guidelines based on VEC were proposed.,VEC に基づく合金設計の指針が提案された。,
+he042,compositional space,名,組成空間,Only a small part of the compositional space has been explored.,組成空間のごく一部しか探索されていない。,
+he043,rule of mixtures,名,複合則・混合則,The density estimated by the rule of mixtures was 10.8 g/cm^3.,混合則で見積もった密度は 10.8 g/cm^3 であった。,
+he044,trade-off,名,トレードオフ,There is a trade-off between strength and ductility.,強度と延性の間にはトレードオフがある。,strength–ductility trade-off
+he045,high melting point,名,高融点,The high melting points of Ta and Mo make printing difficult.,Ta と Mo の高い融点が造形を難しくしている。,
+he046,melting point difference,名,融点差,The large melting point difference between Ti and Ta causes inhomogeneous melting.,Ti と Ta の大きな融点差が不均一な溶融を引き起こす。,
+he047,solid-solution alloy,名,固溶体合金,Single-phase solid-solution alloys are relatively easy to analyze.,単相固溶体合金は比較的解析しやすい。,
+he048,lattice strain,名,格子ひずみ（量）,The lattice strain was estimated from XRD peak broadening.,格子ひずみは XRD のピーク幅の広がりから見積もった。,
+he049,element-specific,形,元素ごとの,Element-specific diffusion data are scarce for RHEAs.,RHEA では元素ごとの拡散データが乏しい。,
+he050,application,名,用途・応用,Potential applications include turbine blades and nuclear components.,想定される用途にはタービン翼や原子力部品がある。,
+he051,nuclear fusion,名,核融合,Some RHEAs are studied as materials for nuclear fusion reactors.,一部の RHEA は核融合炉材料として研究されている。,
+he052,biomedical,形,生体医療の,TiNbTaZr-based alloys are investigated for biomedical implants.,TiNbTaZr 系合金は生体インプラント用に研究されている。,
+he053,affinity,名,親和性,Hf and Ti have a high affinity for oxygen.,Hf と Ti は酸素との親和性が高い。,
+he054,ductile-to-brittle transition,名,延性脆性遷移,BCC metals show a ductile-to-brittle transition at low temperatures.,BCC 金属は低温で延性脆性遷移を示す。,DBTT 延性脆性遷移温度
+he055,inhomogeneity,名,不均一性,Chemical inhomogeneity remained after printing.,造形後も化学的な不均一性が残った。,形容詞 inhomogeneous
