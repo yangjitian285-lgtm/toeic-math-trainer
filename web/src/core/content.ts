@@ -1,7 +1,9 @@
 import raw from '../data/content.json';
 
 // --------------------------------------------------------------------------- 学習段階（基礎 → 研究発表）
-export type StageKey = 'basic' | 'academic' | 'science' | 'materials' | 'heat' | 'am' | 'hea' | 'charac' | 'paper';
+export type StageKey =
+  | 'basic' | 'academic' | 'science' | 'lab' | 'materials' | 'cryst' | 'defect' | 'phase'
+  | 'heat' | 'deform' | 'am' | 'hea' | 'prep' | 'charac' | 'data' | 'paper';
 
 export interface StageDef {
   key: StageKey;
@@ -13,62 +15,107 @@ export interface StageDef {
   color: string;
 }
 
-export const STAGES: readonly StageDef[] = [
+const STAGE_LIST: Omit<StageDef, 'n'>[] = [
   {
-    key: 'basic', n: 0, label: '基礎英語（日常・ビジネス）', short: '基礎',
+    key: 'basic', label: '基礎英語（日常・ビジネス）', short: '基礎',
     desc: '中学〜高校レベルの一般語彙と、学会出張・メール・予約で使うビジネス語彙。すべての土台。',
     goal: '基本動詞・前置詞・日常語を 1 秒で意味が出る状態に。',
     color: '#64748b',
   },
   {
-    key: 'academic', n: 1, label: 'アカデミック基礎', short: 'アカデミック',
+    key: 'academic', label: 'アカデミック基礎', short: 'アカデミック',
     desc: 'analyze / indicate / consistent など、分野を問わず論文と発表に出る語と論理語。',
     goal: '論文の Abstract の骨格（何をして・何がわかったか）が読める。',
-    color: '#257de0',
+    color: '#2563eb',
   },
   {
-    key: 'science', n: 2, label: '理工系の共通語（実験・数値・グラフ）', short: '理工共通',
+    key: 'science', label: '理工系の共通語（実験・数値・グラフ）', short: '理工共通',
     desc: 'specimen / as a function of / error bar など、実験・測定・グラフ説明の語。',
     goal: 'グラフの軸・傾向・数値を英語で説明できる。',
-    color: '#0ea5a4',
+    color: '#0d9488',
   },
   {
-    key: 'materials', n: 3, label: '材料科学の基礎', short: '材料基礎',
+    key: 'lab', label: '実験装置・器具・ラボ生活', short: '装置・器具',
+    desc: '管状炉・真空ポンプ・ガス・造形機の部品・切断機・試験機・電子顕微鏡の各部・安全用語など、研究室で毎日使う装置と器具。',
+    goal: '装置の使い方・トラブル・安全上の注意を英語で説明できる。',
+    color: '#0891b2',
+  },
+  {
+    key: 'materials', label: '材料科学の基礎', short: '材料基礎',
     desc: '結晶構造・格子欠陥・拡散・相・強化機構など、金属材料学の基本用語。',
     goal: '材料系の教科書・講義の英語が追える。',
-    color: '#00b894',
+    color: '#16a34a',
   },
   {
-    key: 'heat', n: 4, label: '熱処理・組織制御', short: '熱処理',
-    desc: '焼鈍・均質化・再結晶・粒成長・析出・粗大化など、研究テーマの中心語。',
+    key: 'cryst', label: '結晶学・回折', short: '結晶・回折',
+    desc: 'ミラー指数・逆格子・構造因子・規則格子反射・集合組織・菊池パターンなど、XRD / EBSD / TEM の解釈に必要な語。',
+    goal: '回折図形と方位マップの読み方を英語で説明できる。',
+    color: '#65a30d',
+  },
+  {
+    key: 'defect', label: '転位・格子欠陥', short: '転位・欠陥',
+    desc: '刃状・らせん転位、バーガースベクトル、すべり系、パイエルス応力、交差すべり、上昇運動、GND、小角粒界、整合・非整合など。',
+    goal: '転位の振る舞いから回復・再結晶・強化を英語で議論できる。',
+    color: '#ca8a04',
+  },
+  {
+    key: 'phase', label: '相変態・拡散・熱力学', short: '相変態・拡散',
+    desc: '核生成・過冷・オストワルド成長・JMAK・共析/包晶・混和性ギャップ・シャイル計算・拡散対・DSC の語など。',
+    goal: '状態図・計算状態図と変態の速度論を英語で説明できる。',
+    color: '#d97706',
+  },
+  {
+    key: 'heat', label: '熱処理・組織制御', short: '熱処理',
+    desc: '焼鈍・均質化・再結晶・粒成長・析出・粗大化・焼入れ・時効・酸化など、研究テーマの中心語。',
     goal: '自分の熱処理条件と組織変化を英語で正確に言える。',
-    color: '#f2a600',
+    color: '#ea580c',
   },
   {
-    key: 'am', n: 5, label: '積層造形（AM）', short: '積層造形',
-    desc: 'L-PBF・溶融池・エネルギー密度・柱状晶・セル組織・割れ・残留応力など。',
+    key: 'deform', label: '変形・強度・破壊', short: '変形・破壊',
+    desc: 'ヤング率・真応力・加工硬化指数・動的再結晶・せん断帯・強化機構の足し合わせ・クリープ・破壊靭性・破面の語など。',
+    goal: '機械的性質の結果と壊れ方を英語で説明できる。',
+    color: '#dc2626',
+  },
+  {
+    key: 'am', label: '積層造形（AM）', short: '積層造形',
+    desc: 'L-PBF・粉末特性・スキャン戦略・溶融池・キーホール・柱状晶・セル組織・割れ・残留応力など。',
     goal: '造形条件と造形まま組織を英語で説明できる。',
-    color: '#f47230',
+    color: '#e11d48',
   },
   {
-    key: 'hea', n: 6, label: '高エントロピー合金・耐火金属', short: 'HEA',
-    desc: 'RHEA・配置エントロピー・VEC・4 つのコア効果・元素名の発音など。',
+    key: 'hea', label: '高エントロピー合金・耐火金属', short: 'HEA',
+    desc: 'RHEA・配置エントロピー・VEC・4 つのコア効果・代表合金・元素名の発音など。',
     goal: 'HfMoNbTaTi の背景と位置づけを英語で語れる。',
-    color: '#ee7fac',
+    color: '#db2777',
   },
   {
-    key: 'charac', n: 7, label: '評価・解析手法', short: '評価手法',
-    desc: 'SEM / EBSD / XRD / TEM / 硬さ・圧縮試験 / 破面解析の用語と定型表現。',
+    key: 'prep', label: '試料作製・観察の手順', short: '試料作製',
+    desc: '切断・埋込み・研磨（番手・懸濁液・振動研磨）・エッチング・電解研磨・FIB リフトアウト・帯電・EDS の測定条件など。',
+    goal: 'Methods の試料作製と観察条件を英語で正確に書ける。',
+    color: '#c026d3',
+  },
+  {
+    key: 'charac', label: '評価・解析手法', short: '評価手法',
+    desc: 'SEM / EBSD / XRD / TEM / APT / 熱分析 / 硬さ・圧縮試験 / 破面解析の用語と定型表現。',
     goal: '方法（Methods）の章と図の説明を英語で書ける・話せる。',
-    color: '#8b5cf6',
+    color: '#9333ea',
   },
   {
-    key: 'paper', n: 8, label: '論文・発表の言い回し', short: '論文・発表',
+    key: 'data', label: 'データ解析・計算', short: 'データ・計算',
+    desc: '二値化・線分法・面積率・統計（標準誤差・信頼区間・有意差）・フィッティング・DFT / MD / FEM・誤差の語など。',
+    goal: '解析方法と誤差・統計を英語で説明できる。',
+    color: '#7c3aed',
+  },
+  {
+    key: 'paper', label: '論文・発表の言い回し', short: '論文・発表',
     desc: 'result in / attribute to / take-home message など、論文執筆と学会発表の動詞・定型句。',
     goal: '発表・質疑・論文で論理をつなげる表現を使いこなす。',
-    color: '#ef4444',
+    color: '#4f46e5',
   },
 ];
+
+export const STAGES: readonly StageDef[] = STAGE_LIST.map((s, n) => ({ ...s, n }));
+export const ALL_STAGE_KEYS: StageKey[] = STAGES.map((s) => s.key);
 
 export const STAGE_BY_KEY: Record<StageKey, StageDef> = Object.fromEntries(STAGES.map((s) => [s.key, s])) as Record<
   StageKey,

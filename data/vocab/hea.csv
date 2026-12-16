@@ -54,3 +54,23 @@ he052,biomedical,形,生体医療の,TiNbTaZr-based alloys are investigated for 
 he053,affinity,名,親和性,Hf and Ti have a high affinity for oxygen.,Hf と Ti は酸素との親和性が高い。,
 he054,ductile-to-brittle transition,名,延性脆性遷移,BCC metals show a ductile-to-brittle transition at low temperatures.,BCC 金属は低温で延性脆性遷移を示す。,DBTT 延性脆性遷移温度
 he055,inhomogeneity,名,不均一性,Chemical inhomogeneity remained after printing.,造形後も化学的な不均一性が残った。,形容詞 inhomogeneous
+he056,HfMoNbTaTi,名,HfMoNbTaTi 合金（読み方）,We study the heat treatment of the HfMoNbTaTi alloy.,私たちは HfMoNbTaTi 合金の熱処理を研究している。,"元素名で ""hafnium molybdenum niobium tantalum titanium"" か、記号を 1 字ずつ ""H-F-M-O-N-B-T-A-T-I"" と読む"
+he057,medium-entropy alloy,名,中エントロピー合金（MEA）,NbTaTi is often called a medium-entropy alloy.,NbTaTi はよく中エントロピー合金と呼ばれる。,略 MEA
+he058,compositionally complex alloy,名,組成複雑合金（CCA）,Compositionally complex alloys may contain several phases.,組成複雑合金は複数の相を含むことがある。,略 CCA
+he059,NbMoTaW,名,NbMoTaW 合金（代表的な RHEA）,NbMoTaW keeps a high strength at 1600 °C but is brittle at room temperature.,NbMoTaW は 1600 °C でも高強度を保つが、室温では脆い。,元素記号を 1 字ずつ読むことが多い
+he060,HfNbTaTiZr,名,HfNbTaTiZr 合金（延性 RHEA の代表）,HfNbTaTiZr is known for its room-temperature ductility.,HfNbTaTiZr は室温延性で知られる。,
+he061,vanadium,名,バナジウム,Vanadium is used as a lighter element in some RHEAs.,一部の RHEA ではより軽い元素としてバナジウムが使われる。,発音 /vəˈneɪdiəm/
+he062,chromium,名,クロム,Chromium and aluminum are added to improve oxidation resistance.,耐酸化性を高めるためにクロムとアルミニウムが添加される。,発音 /ˈkroʊmiəm/
+he063,aluminum,名,アルミニウム,Aluminum additions can induce B2 ordering in RHEAs.,アルミニウムの添加は RHEA で B2 規則化を引き起こし得る。,英国綴り aluminium /ˌæljəˈmɪniəm/
+he064,atomic radius,名,原子半径,Hf has the largest atomic radius among the five elements.,5 元素の中で Hf の原子半径が最大である。,
+he065,binary pair,名,二元系の組み合わせ（元素ペア）,The Hf–Mo pair has a negative mixing enthalpy.,Hf–Mo の組み合わせは負の混合エンタルピーをもつ。,
+he066,Ω parameter,名,Ω パラメータ（固溶体形成の指標）,An Ω parameter above 1.1 favors the formation of a solid solution.,Ω が 1.1 を超えると固溶体の形成が有利になる。,"Ω は ""omega"" と読む"
+he067,lightweight,形,軽量の,Ti-rich RHEAs are relatively lightweight.,Ti の多い RHEA は比較的軽量である。,
+he068,raw material cost,名,原料コスト,Ta and Hf raise the raw material cost.,Ta と Hf は原料コストを押し上げる。,
+he069,Maresca–Curtin model,名,マレスカ・カーティンモデル（BCC 高濃度合金の固溶強化モデル）,The Maresca–Curtin model predicts strengthening by edge dislocations in BCC HEAs.,マレスカ・カーティンモデルは BCC HEA における刃状転位による強化を予測する。,
+he070,nickel-based superalloy,名,ニッケル基超合金,RHEAs aim to exceed the temperature limit of nickel-based superalloys.,RHEA はニッケル基超合金の温度限界を超えることを目指している。,
+he071,operating temperature,名,使用温度,Turbine blades are limited by their operating temperature.,タービンブレードは使用温度で制約される。,service temperature とも
+he072,plasma-facing material,名,プラズマ対向材料,Tungsten-based HEAs are studied as plasma-facing materials.,W 系 HEA はプラズマ対向材料として研究されている。,
+he073,multicomponent,形,多成分の,Multicomponent alloys have a vast composition space.,多成分合金は広大な組成空間をもつ。,
+he074,near-equiatomic,形,ほぼ等原子比の,A near-equiatomic composition was confirmed by EDS.,EDS でほぼ等原子比の組成を確認した。,
+he075,nonequiatomic,形,非等原子比の,Nonequiatomic compositions can improve ductility.,非等原子比の組成で延性を改善できる。,

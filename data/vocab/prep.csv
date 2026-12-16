@@ -1,0 +1,74 @@
+id,word,pos,meaning,example,example_ja,note
+pr001,sectioning,名,切断（断面出し）,Sectioning was done parallel to the build direction.,切断は造形方向と平行に行った。,
+pr002,mounting,名,埋込み（樹脂埋め）,Samples were hot-mounted in conductive resin.,試料は導電性樹脂で熱間埋込みした。,cold mounting 冷間埋込み
+pr003,conductive resin,名,導電性樹脂,Conductive resin prevents charging in the SEM.,導電性樹脂は SEM での帯電を防ぐ。,
+pr004,epoxy,名,エポキシ樹脂,Porous samples were vacuum-impregnated with epoxy.,多孔質の試料にはエポキシを真空含浸させた。,impregnate 含浸させる
+pr005,SiC paper,名,SiC 研磨紙（耐水ペーパー）,Samples were ground with SiC paper from #320 to #2000.,試料は #320 から #2000 の SiC 研磨紙で研削した。,"#320 は ""grit three-twenty"" と読む"
+pr006,grit,名,番手（粒度）,Move to a finer grit only after the previous scratches are gone.,前の傷が消えてから細かい番手に進む。,
+pr007,diamond suspension,名,ダイヤモンド懸濁液,Polishing continued with 3 μm and 1 μm diamond suspensions.,3 μm と 1 μm のダイヤモンド懸濁液で研磨を続けた。,
+pr008,polishing cloth,名,研磨布（バフ）,Use a separate polishing cloth for each abrasive size.,研磨剤のサイズごとに別の研磨布を使う。,
+pr009,abrasive,名,研磨剤（砥粒）,Embedded abrasive particles can be mistaken for precipitates.,埋まった砥粒が析出物と間違われることがある。,
+pr010,vibratory polishing,名,振動研磨,Vibratory polishing for 12 h gave a strain-free surface for EBSD.,12 時間の振動研磨で EBSD 用のひずみのない表面が得られた。,
+pr011,final polishing,名,仕上げ研磨,Final polishing was performed with colloidal silica.,仕上げ研磨はコロイダルシリカで行った。,
+pr012,mirror finish,名,鏡面仕上げ,Polish the sample until a mirror finish is obtained.,鏡面仕上げになるまで試料を研磨する。,
+pr013,scratch,名,傷（研磨傷）,Fine scratches remained after the 1 μm step.,1 μm の工程後も細かい傷が残った。,
+pr014,deformed layer,名,加工変質層,The deformed layer from grinding must be removed before EBSD.,EBSD の前に研削による加工変質層を除去する必要がある。,damaged layer とも
+pr015,relief,名,段差（研磨レリーフ）,Hard phases cause polishing relief.,硬い相は研磨による段差の原因となる。,
+pr016,pull-out,名,脱落（粒子の抜け）,Pull-out of particles left holes on the surface.,粒子の脱落で表面に穴が残った。,
+pr017,etchant,名,エッチング液（腐食液）,Kroll's reagent was used as the etchant.,エッチング液としてクロール液を用いた。,
+pr018,reagent,名,試薬,Prepare the reagent fresh just before use.,試薬は使用直前に調製する。,
+pr019,chemical etching,名,化学エッチング,Chemical etching revealed the melt pool boundaries.,化学エッチングで溶融池境界が現れた。,
+pr020,overetching,名,過腐食,Overetching occurred when the etching time exceeded 20 s.,エッチング時間が 20 秒を超えると過腐食になった。,etching time エッチング時間
+pr021,swab,動,（綿などで）塗布する・拭う,The surface was swabbed with the etchant for 10 s.,表面にエッチング液を 10 秒間綿で塗布した。,
+pr022,immerse,動,浸漬する,The sample was immersed in the solution for 30 s.,試料を溶液に 30 秒浸漬した。,immersion 名
+pr023,rinse,動,すすぐ・洗い流す,Rinse the sample with water immediately after etching.,エッチング後すぐに試料を水ですすぐ。,
+pr024,electrolyte,名,電解液,The electrolyte was cooled to −30 °C.,電解液を −30 °C に冷却した。,
+pr025,twin-jet electropolishing,名,ツインジェット電解研磨,TEM foils were prepared by twin-jet electropolishing.,TEM 薄膜はツインジェット電解研磨で作製した。,
+pr026,perforation,名,穿孔（薄膜に穴が開くこと）,Polishing stopped automatically at perforation.,穿孔した時点で研磨は自動停止した。,
+pr027,thin foil,名,薄膜試料,Thin foils were examined at 200 kV.,薄膜試料は 200 kV で観察した。,
+pr028,disc punch,名,ディスクパンチ（打ち抜き器）,Discs of 3 mm diameter were punched from the thinned sheet.,薄くした板から直径 3 mm のディスクを打ち抜いた。,disc / disk どちらの綴りも使う
+pr029,lift-out,名,リフトアウト（FIB での試料摘出）,A TEM lamella was prepared by the FIB lift-out technique.,TEM 用ラメラは FIB リフトアウト法で作製した。,
+pr030,lamella,名,ラメラ（FIB で切り出した薄片）,The lamella was thinned to below 100 nm.,ラメラは 100 nm 以下まで薄くした。,複数形 lamellae
+pr031,protective layer,名,保護膜,A Pt protective layer was deposited before milling.,ミリングの前に Pt 保護膜を堆積した。,
+pr032,milling,名,ミリング（イオンビームで削ること）,Final milling at 5 kV reduced the beam damage.,5 kV での最終ミリングでビーム損傷を減らした。,
+pr033,ion milling,名,イオンミリング,Low-energy ion milling removed the amorphous layer.,低エネルギーのイオンミリングで非晶質層を除去した。,
+pr034,beam damage,名,ビーム損傷,Ga ions can cause beam damage near the surface.,Ga イオンは表面近傍にビーム損傷を与えることがある。,
+pr035,amorphous layer,名,非晶質層（アモルファス層）,A thin amorphous layer formed on the FIB-cut surface.,FIB 加工面に薄い非晶質層ができた。,
+pr036,micromanipulator,名,マイクロマニピュレーター,The lamella was transferred with a micromanipulator.,ラメラはマイクロマニピュレーターで移送した。,
+pr037,grid,名,グリッド（TEM 試料の支持体）,The lamella was welded onto a copper grid.,ラメラは銅グリッドに溶着した。,
+pr038,annular milling,名,環状ミリング（APT 針状試料の先鋭化）,Needle-shaped specimens were sharpened by annular milling.,針状試料は環状ミリングで先鋭化した。,needle-shaped specimen 針状試料
+pr039,region of interest,名,関心領域（ROI）,The region of interest was marked before FIB milling.,FIB ミリングの前に関心領域に印を付けた。,略 ROI
+pr040,carbon coating,名,カーボンコーティング（炭素蒸着）,A thin carbon coating avoided charging.,薄い炭素蒸着で帯電を避けた。,
+pr041,charging,名,帯電（チャージアップ）,Charging caused the image to drift.,帯電により像がドリフトした。,
+pr042,drift,名・動,ドリフト（像が流れること）,Sample drift was corrected during the long EDS map.,長時間の EDS マップ中に試料ドリフトを補正した。,
+pr043,oxide film,名,酸化膜,A thin oxide film formed on the polished surface overnight.,一晩で研磨面に薄い酸化膜ができた。,
+pr044,sample orientation,名,試料の向き,Mark the sample orientation relative to the build direction.,造形方向に対する試料の向きに印を付ける。,
+pr045,top view,名,上面観察（XY 面）,Top views show the scan tracks.,上面観察では走査トラックが見える。,XY plane
+pr046,side view,名,側面観察（XZ 面）,Side views show the melt pool boundaries.,側面観察では溶融池境界が見える。,XZ plane
+pr047,representative area,名,代表的な領域,Images were taken from representative areas.,画像は代表的な領域から撮影した。,
+pr048,field of view,名,視野,Each EBSD map covered a field of view of 500 × 500 μm².,各 EBSD マップの視野は 500 × 500 μm² である。,略 FOV
+pr049,stitching,名,（画像の）つなぎ合わせ,Large-area maps were obtained by stitching 25 tiles.,25 枚をつなぎ合わせて広域マップを得た。,stitch 動
+pr050,astigmatism,名,非点収差,Correct the astigmatism before taking high-magnification images.,高倍率で撮影する前に非点収差を補正する。,stigmator 非点補正装置
+pr051,brightness and contrast,名,明るさとコントラスト,Brightness and contrast were kept constant for all images.,すべての画像で明るさとコントラストを一定にした。,
+pr052,beam current,名,ビーム電流（プローブ電流）,A higher beam current improves the EDS count rate.,ビーム電流を上げると EDS の計数率が上がる。,probe current とも
+pr053,spot size,名,（電子線の）スポットサイズ,A small spot size gives better resolution but a weaker signal.,スポットサイズを小さくすると分解能は上がるが信号は弱くなる。,
+pr054,acquisition time,名,取得時間（積算時間）,The acquisition time for each EDS map was 10 min.,各 EDS マップの取得時間は 10 分だった。,
+pr055,count rate,名,計数率,Keep the count rate within the optimal range of the detector.,計数率を検出器の最適範囲に保つ。,counts per second (cps)
+pr056,dead time,名,デッドタイム（不感時間）,A dead time of about 30% is often recommended for EDS.,EDS ではデッドタイム約 30% がよく推奨される。,
+pr057,interaction volume,名,相互作用体積（電子の広がり）,The interaction volume limits the spatial resolution of EDS.,相互作用体積は EDS の空間分解能を制限する。,
+pr058,peak overlap,名,ピークの重なり,Peak overlap between the Hf and Ta lines complicates EDS quantification.,Hf と Ta の特性 X 線の重なりが EDS の定量を難しくする。,
+pr059,standardless quantification,名,標準試料なし定量,Standardless quantification has an uncertainty of a few at.%.,標準試料なし定量には数 at.% の不確かさがある。,
+pr060,electron probe microanalysis,名,電子線マイクロアナライザ分析（EPMA）,EPMA gave more accurate compositions than EDS.,EPMA は EDS より正確な組成を与えた。,略 EPMA
+pr061,wavelength-dispersive spectroscopy,名,波長分散型 X 線分光（WDS）,WDS separated the overlapping peaks.,WDS により重なったピークを分離できた。,略 WDS
+pr062,ICP-OES,名,ICP 発光分光分析,The bulk composition was confirmed by ICP-OES.,バルク組成は ICP 発光分光分析で確認した。,inductively coupled plasma optical emission spectroscopy
+pr063,replicate measurement,名,繰り返し測定,Three replicate measurements were averaged.,3 回の繰り返し測定を平均した。,
+pr064,dummy sample,名,ダミー試料（練習・条件出し用）,Practice on a dummy sample before etching the real one.,本番の試料をエッチングする前にダミー試料で練習する。,
+pr065,sample preparation,名,試料作製,Careful sample preparation is essential for reliable EBSD.,信頼できる EBSD には丁寧な試料作製が欠かせない。,
+pr066,artifact,名,アーティファクト（作製・測定に由来する偽の像）,"The dark spots were preparation artifacts, not pores.",黒い点は気孔ではなく試料作製に由来するアーティファクトだった。,英国綴り artefact
+pr067,hydride formation,名,水素化物の生成,Hydride formation during electropolishing is a problem for Ti- and Hf-rich alloys.,電解研磨中の水素化物生成は Ti や Hf の多い合金で問題になる。,
+pr068,metallography,名,金属組織観察（金属組織学）,Standard metallography was used to reveal the microstructure.,組織を現すために標準的な金属組織観察の手法を用いた。,metallographic 形
+pr069,macrostructure,名,マクロ組織,The macrostructure was observed after macro-etching.,マクロエッチング後にマクロ組織を観察した。,
+pr070,specimen geometry,名,試料形状,The specimen geometry follows the ASTM standard.,試料形状は ASTM 規格に従う。,
+pr071,in accordance with,句,〜に従って（規格などに準拠して）,Hardness tests were performed in accordance with ASTM E384.,硬さ試験は ASTM E384 に従って行った。,according to とも
+pr072,applied force,名,押し付け力（研磨荷重）,Reduce the applied force in the final step.,最終工程では押し付け力を下げる。,
+pr073,rotation speed,名,回転数,The platen rotation speed was 150 rpm.,定盤の回転数は 150 rpm とした。,"platen 定盤・rpm は ""revolutions per minute"""

@@ -64,3 +64,44 @@ am062,track,名,トラック（溶融ビード）,Single-track experiments were 
 am063,Marangoni convection,名,マランゴニ対流,Marangoni convection drives mixing in the melt pool.,マランゴニ対流が溶融池内の混合を駆動する。,
 am064,vaporization,名,蒸発,Selective vaporization of Ti may change the composition.,Ti の選択的な蒸発により組成が変わる可能性がある。,evaporation とも
 am065,machine,名,装置（造形機）,The specimens were printed using a commercial L-PBF machine.,試料は市販の L-PBF 装置で造形した。,printer / system とも
+am066,powder bed,名,粉末床,A thin powder bed is spread for each layer.,各層ごとに薄い粉末床を敷く。,
+am067,spreadability,名,（粉末の）敷きやすさ,Satellite particles reduce the spreadability of the powder.,サテライト粒子は粉末の敷きやすさを下げる。,
+am068,satellite particle,名,サテライト粒子（付着した微粒子）,Small satellite particles stick to larger ones during atomization.,アトマイズ中に小さなサテライト粒子が大きな粒子に付着する。,
+am069,sphericity,名,球形度,Plasma-atomized powder has a high sphericity.,プラズマアトマイズ粉末は球形度が高い。,
+am070,plasma atomization,名,プラズマアトマイズ,Plasma atomization produces clean spherical powder.,プラズマアトマイズは清浄な球状粉末を作る。,
+am071,D50,名,D50（メジアン径）,The powder had a D50 of 35 μm.,粉末の D50 は 35 μm だった。,"""D fifty"" と読む"
+am072,tap density,名,タップ密度,Tap density is higher than apparent density.,タップ密度はかさ密度より高い。,apparent density かさ密度
+am073,Hall flowmeter,名,ホールフローメーター（流動度計）,Flowability was measured with a Hall flowmeter.,流動性はホールフローメーターで測定した。,
+am074,powder blend,名,混合粉末,"A powder blend of elemental Hf, Mo, Nb, Ta, and Ti was used.",Hf・Mo・Nb・Ta・Ti の元素粉末を混ぜた混合粉末を用いた。,blend 動 混合する
+am075,partially melted particle,名,部分溶融粒子,Partially melted Ta particles remained in the matrix.,部分的に溶けた Ta 粒子が母相中に残った。,
+am076,energy input,名,入熱,A higher energy input reduced the number of unmelted particles.,入熱を上げると未溶融粒子が減った。,heat input とも
+am077,linear energy density,名,線エネルギー密度,Linear energy density is the laser power divided by the scan speed.,線エネルギー密度はレーザー出力を走査速度で割ったものである。,P/v
+am078,scan rotation,名,スキャン回転（層ごとの走査方向の回転）,A scan rotation of 67° between layers was applied.,層間で 67° のスキャン回転を適用した。,
+am079,chessboard scan strategy,名,チェス盤スキャン（アイランドスキャン）,A chessboard scan strategy reduced the residual stress.,チェス盤スキャンで残留応力を減らした。,island scanning とも
+am080,bidirectional scanning,名,往復スキャン,Bidirectional scanning without rotation produced a strong texture.,回転なしの往復スキャンは強い集合組織を生んだ。,unidirectional 一方向の
+am081,contour scan,名,輪郭スキャン（コンター）,A contour scan improved the quality of the side surfaces.,輪郭スキャンで側面の品質が向上した。,
+am082,rescanning,名,再走査,Rescanning each layer improved the chemical homogeneity.,各層を再走査すると化学的均一性が向上した。,double scanning とも
+am083,melt pool depth,名,溶融池深さ,The melt pool depth was about three times the layer thickness.,溶融池深さは層厚の約 3 倍だった。,melt pool width 溶融池幅
+am084,conduction mode,名,熱伝導型溶融（コンダクションモード）,Melting in conduction mode produces shallow melt pools.,コンダクションモードの溶融は浅い溶融池を作る。,keyhole mode キーホールモード
+am085,keyhole porosity,名,キーホール気孔,Keyhole porosity forms at high power and low speed.,高出力・低速ではキーホール気孔が生じる。,
+am086,gas porosity,名,ガス気孔,Spherical gas porosity originated from trapped argon.,球状のガス気孔は閉じ込められたアルゴンに由来した。,
+am087,denudation,名,デヌデーション（溶融池周囲の粉末の消失）,Denudation leaves powder-free zones next to the track.,デヌデーションによりトラックの脇に粉のない領域ができる。,
+am088,recoil pressure,名,反跳圧,Recoil pressure from evaporation deepens the keyhole.,蒸発による反跳圧がキーホールを深くする。,
+am089,selective evaporation,名,選択蒸発,Selective evaporation of Ti changed the composition slightly.,Ti の選択蒸発で組成がわずかに変化した。,
+am090,build height,名,造形高さ,The hardness varied along the build height.,造形高さに沿って硬さが変化した。,
+am091,in situ monitoring,名,インプロセスモニタリング（造形中の監視）,In situ monitoring detected spatter events.,インプロセスモニタリングでスパッタの発生を検出した。,
+am092,part distortion,名,部品のゆがみ（変形）,Residual stress caused part distortion after removal from the plate.,プレートから切り離した後、残留応力で部品がゆがんだ。,warping 反り
+am093,delamination,名,層間剥離,Delamination occurred between layers at a low energy density.,低エネルギー密度では層間剥離が起こった。,
+am094,crack density,名,割れ密度,The crack density decreased with preheating.,予熱で割れ密度が減少した。,
+am095,crack-free,形,割れのない,Crack-free samples were obtained with 300 °C preheating.,300 °C の予熱で割れのない試料が得られた。,
+am096,fully dense,形,ほぼ完全に緻密な,Fully dense parts are needed for mechanical testing.,機械試験にはほぼ完全に緻密な部品が必要である。,
+am097,parameter optimization,名,条件最適化（パラメータ最適化）,Parameter optimization was based on the relative density.,条件最適化は相対密度を基準にした。,
+am098,design of experiments,名,実験計画法（DoE）,A design of experiments approach reduced the number of builds.,実験計画法で造形回数を減らした。,略 DoE
+am099,single-track experiment,名,シングルトラック実験,Single-track experiments were used to screen the laser power.,レーザー出力の絞り込みにシングルトラック実験を用いた。,
+am100,Rosenthal equation,名,ローゼンタールの式,The Rosenthal equation gives a rough estimate of the melt pool size.,ローゼンタールの式で溶融池サイズを大まかに見積もれる。,
+am101,solidification front,名,凝固界面（凝固前線）,The velocity of the solidification front is highest at the top of the melt pool.,凝固界面の速度は溶融池の上部で最大になる。,
+am102,cellular-dendritic,形,セル状デンドライトの,A cellular-dendritic structure formed inside the melt pools.,溶融池内部にセル状デンドライト組織が形成された。,
+am103,chemical heterogeneity,名,化学的不均一,Chemical heterogeneity at the cell scale was removed by annealing.,セル規模の化学的不均一は焼鈍で解消された。,
+am104,as-printed,形,造形まま（印刷まま）の,As-printed and as-built mean the same thing.,as-printed と as-built は同じ意味である。,
+am105,inter-track,形,トラック間の,Inter-track lack of fusion appeared at a large hatch spacing.,ハッチ間隔が大きいとトラック間の融合不良が現れた。,
+am106,interlayer,形,層間の,Interlayer cracks propagated parallel to the build plate.,層間割れが造形プレートと平行に進展した。,

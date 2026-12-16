@@ -8,7 +8,7 @@
 
 | 教材 | 量 | 中身 |
 |---|---|---|
-| 単語 | 1,434 語（9 段階） | 0 基礎（日常・ビジネス 875 語）→ 1 アカデミック基礎 → 2 理工系の共通語 → 3 材料科学の基礎 → 4 熱処理・組織制御 → 5 積層造形 → 6 高エントロピー合金・耐火金属 → 7 評価・解析手法 → 8 論文・発表の言い回し。研究語彙 559 語はすべて研究文脈の例文と和訳・語法メモ付き |
+| 単語 | 2,159 語（16 段階） | 0 基礎（日常・ビジネス 875 語）→ 1 アカデミック → 2 理工共通 → 3 実験装置・器具 → 4 材料基礎 → 5 結晶学・回折 → 6 転位・格子欠陥 → 7 相変態・拡散・熱力学 → 8 熱処理 → 9 変形・強度・破壊 → 10 積層造形 → 11 HEA・耐火金属 → 12 試料作製 → 13 評価・解析手法 → 14 データ解析・計算 → 15 論文・発表。研究語彙 1,284 語はすべて研究文脈の例文・和訳・語法メモ付き |
 | 文法 | 56 問 | 論文の時制・受動態・冠詞・可算/不可算・前置詞（at 1200 °C for 10 h）・比較・関係詞・分詞構文・ヘッジ（may / suggest）・語法（attribute A to B）など、研究の英文で 4 択 |
 | 論文の例文 | 75 文 | 序論・方法・結果・図の説明・考察・結論・要旨の型 |
 | フレーズ | 120 個 | 発表（冒頭〜締め）・質疑（聞き返し・答え方・わからない時・質問する）・座長の言葉・ポスター・学会での交流・研究室・メール |
@@ -51,7 +51,7 @@ npm run build    # web/dist/index.html（単一ファイル）を生成
 
 | ファイル | 形式 |
 |---|---|
-| `data/vocab/<段階>.csv` | `id,word,pos,meaning,example,example_ja,note`（`basic.csv` のみ旧形式 `id,word,pos,meaning,level,example`） |
+| `data/vocab/<段階>.csv`（段階の順番は `web/src/core/content.ts` の STAGE_LIST と `web/scripts/export-content.mjs`） | `id,word,pos,meaning,example,example_ja,note`（`basic.csv` のみ旧形式 `id,word,pos,meaning,level,example`） |
 | `data/grammar.json` | `{id, topic, level, question（空所は -------）, choices[4], answer, ja, explanation}` |
 | `data/sentences.json` | `{id, section, level, en, ja, point}` |
 | `data/phrases.json` | `{id, scene, en, ja, note}` |

@@ -1,0 +1,70 @@
+id,word,pos,meaning,example,example_ja,note
+da001,image processing,名,画像処理,Image processing was done with open-source software.,画像処理はオープンソースのソフトで行った。,
+da002,thresholding,名,二値化（しきい値処理）,Pores were segmented by thresholding.,気孔は二値化で抽出した。,threshold value しきい値
+da003,segmentation,名,セグメンテーション（領域分割）,Phase segmentation was based on the BSE contrast.,相の領域分割は BSE コントラストに基づいた。,
+da004,line intercept method,名,線分法（切断法）,The grain size was measured by the line intercept method.,粒径は線分法で測定した。,mean linear intercept 平均切片長
+da005,equivalent circle diameter,名,円相当径,Particle size is given as the equivalent circle diameter.,粒子径は円相当径で示す。,略 ECD
+da006,aspect ratio,名,アスペクト比（縦横比）,The columnar grains had an aspect ratio above 5.,柱状晶のアスペクト比は 5 を超えた。,
+da007,area fraction,名,面積率,The area fraction of the HCP phase was 12%.,HCP 相の面積率は 12% だった。,断面の面積率は体積率とみなせる
+da008,number density,名,数密度,The number density of precipitates decreased with time.,析出物の数密度は時間とともに減少した。,
+da009,size distribution,名,サイズ分布（粒径分布）,The grain size distribution became bimodal.,粒径分布が二峰性になった。,
+da010,bimodal,形,二峰性の,A bimodal grain structure formed after partial recrystallization.,部分再結晶後に二峰性の粒組織ができた。,unimodal 単峰性の
+da011,log-normal distribution,名,対数正規分布,The particle sizes followed a log-normal distribution.,粒子径は対数正規分布に従った。,
+da012,histogram,名,ヒストグラム（度数分布図）,The histogram shows the distribution of grain sizes.,ヒストグラムは粒径の分布を示す。,
+da013,bin,名,（ヒストグラムの）階級・ビン,A bin width of 5 μm was used.,ビン幅は 5 μm とした。,
+da014,median,名,中央値,The median grain size is less sensitive to outliers than the mean.,粒径の中央値は平均値より外れ値の影響を受けにくい。,mean 平均値
+da015,outlier,名,外れ値,One outlier was excluded because of a pore under the indent.,圧痕の下に気孔があったため、外れ値を 1 つ除外した。,
+da016,standard error,名,標準誤差,Error bars represent the standard error of the mean.,エラーバーは平均の標準誤差を表す。,SEM と略すと顕微鏡と紛らわしい
+da017,confidence interval,名,信頼区間,The 95% confidence interval was ±20 MPa.,95% 信頼区間は ±20 MPa だった。,
+da018,sample size,名,サンプル数（標本サイズ）,The sample size was too small for a reliable conclusion.,サンプル数が少なすぎて確かな結論は出せない。,記号 n
+da019,statistically significant,形,統計的に有意な,The difference was not statistically significant.,差は統計的に有意ではなかった。,p < 0.05
+da020,t-test,名,t 検定,A t-test was used to compare the two conditions.,2 条件の比較に t 検定を用いた。,
+da021,linear regression,名,線形回帰,Linear regression gave a slope of 0.45.,線形回帰で傾き 0.45 を得た。,
+da022,least-squares fitting,名,最小二乗フィッティング,The parameters were obtained by least-squares fitting.,パラメータは最小二乗法によるフィッティングで得た。,
+da023,coefficient of determination,名,決定係数（R²）,The coefficient of determination R² was 0.98.,決定係数 R² は 0.98 だった。,"R² は ""R squared"" と読む"
+da024,fitting parameter,名,フィッティングパラメータ,Only two fitting parameters were used.,フィッティングパラメータは 2 つだけ用いた。,
+da025,extrapolate,動,外挿する,The data were extrapolated to zero time.,データを時間ゼロに外挿した。,
+da026,interpolate,動,内挿する（補間する）,Missing values were interpolated linearly.,欠損値は線形に補間した。,
+da027,normalize,動,規格化する（正規化する）,Intensities were normalized to the strongest peak.,強度は最強ピークで規格化した。,
+da028,logarithmic scale,名,対数目盛,Time is plotted on a logarithmic scale.,時間は対数目盛でプロットしている。,log scale とも
+da029,double-logarithmic plot,名,両対数プロット,The slope of the double-logarithmic plot gives the time exponent.,両対数プロットの傾きが時間指数を与える。,log–log plot とも
+da030,data point,名,データ点,Each data point is the average of five measurements.,各データ点は 5 回の測定の平均である。,
+da031,raw data,名,生データ,Raw data are available upon request.,生データは要望に応じて提供可能である。,data は複数扱いが多い
+da032,dataset,名,データセット,The EBSD dataset contained two million points.,EBSD データセットは 200 万点を含んでいた。,
+da033,noise,名,ノイズ（雑音）,Smoothing reduced the noise in the DSC curve.,平滑化で DSC 曲線のノイズを減らした。,
+da034,signal-to-noise ratio,名,S/N 比（信号対雑音比）,A longer exposure improved the signal-to-noise ratio.,露光を長くして S/N 比を改善した。,略 SNR
+da035,smoothing,名,平滑化,Savitzky–Golay smoothing was applied.,サビツキー・ゴーレイ平滑化を適用した。,
+da036,baseline,名,ベースライン,A linear baseline was subtracted from the DSC signal.,DSC 信号から直線のベースラインを差し引いた。,
+da037,integrate,動,積分する（面積を求める）,The peak was integrated to obtain the enthalpy.,ピークを積分してエンタルピーを求めた。,integration 名
+da038,derivative,名,微分（導関数）,The first derivative of the curve shows the inflection point.,曲線の一次微分が変曲点を示す。,
+da039,inflection point,名,変曲点,The inflection point marks the onset of softening.,変曲点は軟化の開始を示す。,
+da040,script,名,スクリプト（解析プログラム）,A Python script automated the grain size analysis.,Python スクリプトで粒径解析を自動化した。,
+da041,open-source,形,オープンソースの,MTEX is an open-source toolbox for texture analysis.,MTEX は集合組織解析のためのオープンソースのツールボックスである。,
+da042,density functional theory,名,密度汎関数理論（DFT）,DFT calculations were performed with a 54-atom supercell.,DFT 計算は 54 原子のスーパーセルで行った。,略 DFT
+da043,supercell,名,スーパーセル,A special quasirandom structure was used as the supercell.,スーパーセルとして SQS を用いた。,
+da044,special quasirandom structure,名,特殊準ランダム構造（SQS）,An SQS mimics a random solid solution in a small cell.,SQS は小さなセルでランダム固溶体を模擬する。,略 SQS
+da045,molecular dynamics,名,分子動力学（MD）,Molecular dynamics simulations showed the motion of dislocations.,分子動力学シミュレーションで転位の運動が示された。,略 MD
+da046,interatomic potential,名,原子間ポテンシャル,The accuracy of MD depends on the interatomic potential.,MD の精度は原子間ポテンシャルに依存する。,
+da047,machine learning,名,機械学習,Machine learning was used to screen alloy compositions.,合金組成の探索に機械学習を用いた。,
+da048,finite element method,名,有限要素法（FEM）,The temperature field was simulated by the finite element method.,温度場は有限要素法でシミュレーションした。,略 FEM / FEA
+da049,boundary condition,名,境界条件,The boundary conditions strongly affect the predicted residual stress.,境界条件は予測される残留応力に強く影響する。,
+da050,mesh,名,メッシュ（計算格子）,A finer mesh was used near the melt pool.,溶融池付近には細かいメッシュを用いた。,
+da051,convergence,名,収束,The results were checked for mesh convergence.,結果がメッシュに対して収束しているか確認した。,converge 動
+da052,input parameter,名,入力パラメータ,Material properties are key input parameters.,材料物性は重要な入力パラメータである。,
+da053,validate,動,検証する（妥当性を確かめる）,The model was validated against experimental data.,モデルを実験データと照らして検証した。,validation 名
+da054,sensitivity analysis,名,感度解析,A sensitivity analysis showed that the diffusivity was the key parameter.,感度解析により拡散係数が鍵となるパラメータだとわかった。,
+da055,order-of-magnitude estimate,名,桁の見積もり（オーダー評価）,A quick order-of-magnitude estimate supports this explanation.,簡単なオーダー評価がこの説明を支持する。,back-of-the-envelope calculation 概算
+da056,assumption,名,仮定,This model is based on the assumption of spherical particles.,このモデルは粒子が球形だという仮定に基づく。,
+da057,approximation,名,近似,"As a first approximation, the interface energy is assumed to be isotropic.",第一近似として界面エネルギーを等方的と仮定する。,
+da058,dimensionless,形,無次元の,The Péclet number is a dimensionless quantity.,ペクレ数は無次元量である。,
+da059,unit conversion,名,単位換算,Be careful with the unit conversion between at.% and wt.%.,at.% と wt.% の単位換算に注意する。,
+da060,significant figures,名,有効数字,Report the hardness with three significant figures.,硬さは有効数字 3 桁で報告する。,
+da061,rounding,名,四捨五入（丸め）,Small differences may come from rounding.,小さな差は丸めによるものかもしれない。,round off 四捨五入する
+da062,color map,名,カラーマップ（色の割り当て）,Use a perceptually uniform color map for the hardness map.,硬さマップには知覚的に均一なカラーマップを使う。,
+da063,heat map,名,ヒートマップ,The hardness heat map revealed soft regions near the edge.,硬さのヒートマップで端付近の軟らかい領域がわかった。,
+da064,legend,名,凡例,The legend explains the symbols for each condition.,凡例は各条件の記号を説明する。,
+da065,error propagation,名,誤差の伝播,The uncertainty was estimated by error propagation.,不確かさは誤差の伝播から見積もった。,
+da066,systematic error,名,系統誤差,Thermal drift introduced a systematic error.,熱ドリフトが系統誤差をもたらした。,
+da067,random error,名,偶然誤差,Repeating the measurement reduces the random error.,測定を繰り返すと偶然誤差が小さくなる。,
+da068,high-throughput,形,ハイスループットの（大量・高速な）,High-throughput screening narrowed down the candidate alloys.,ハイスループット探索で候補合金を絞り込んだ。,
+da069,digital image correlation,名,デジタル画像相関法（DIC）,Strain fields were mapped by digital image correlation.,ひずみ場はデジタル画像相関法でマッピングした。,略 DIC

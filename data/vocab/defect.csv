@@ -1,0 +1,101 @@
+id,word,pos,meaning,example,example_ja,note
+df001,point defect,名,点欠陥,Vacancies and interstitials are point defects.,空孔と格子間原子は点欠陥である。,
+df002,line defect,名,線欠陥,A dislocation is a line defect.,転位は線欠陥である。,
+df003,planar defect,名,面欠陥,Grain boundaries and stacking faults are planar defects.,粒界と積層欠陥は面欠陥である。,
+df004,volume defect,名,体積欠陥,Pores and inclusions are volume defects.,気孔や介在物は体積欠陥である。,bulk defect とも
+df005,edge dislocation,名,刃状転位,An edge dislocation has its Burgers vector perpendicular to the line.,刃状転位のバーガースベクトルは転位線に垂直である。,
+df006,screw dislocation,名,らせん転位,Screw dislocations control plasticity in many bcc metals.,多くの bcc 金属では、らせん転位が塑性を支配する。,
+df007,mixed dislocation,名,混合転位,Most dislocations in real crystals are mixed dislocations.,実際の結晶中の転位の多くは混合転位である。,
+df008,Burgers vector,名,バーガースベクトル,The Burgers vector in bcc is a/2<111>.,bcc のバーガースベクトルは a/2<111> である。,"""a over two, one-one-one"" と読む"
+df009,dislocation line,名,転位線,The dislocation line bowed out between the precipitates.,転位線は析出物の間で張り出した。,bow out 張り出す
+df010,line tension,名,線張力,Line tension resists the bowing of dislocations.,線張力は転位の張り出しに抵抗する。,
+df011,slip system,名,すべり系,bcc metals have many potential slip systems.,bcc 金属には多くのすべり系がある。,
+df012,slip plane,名,すべり面,The {110} planes are the main slip planes in bcc.,bcc では {110} 面が主なすべり面である。,
+df013,slip direction,名,すべり方向,The slip direction is always a close-packed direction.,すべり方向は常に最密方向である。,
+df014,Schmid factor,名,シュミット因子,Grains with a high Schmid factor yielded first.,シュミット因子の高い粒が先に降伏した。,
+df015,resolved shear stress,名,分解せん断応力,Slip starts when the resolved shear stress reaches a critical value.,分解せん断応力が臨界値に達するとすべりが始まる。,CRSS = critical resolved shear stress
+df016,Peierls stress,名,パイエルス応力,The high Peierls stress of screw dislocations makes bcc metals sensitive to temperature.,らせん転位の高いパイエルス応力のため、bcc 金属は温度に敏感である。,
+df017,lattice friction,名,格子摩擦（格子抵抗）,Lattice friction is high at low temperatures in bcc alloys.,bcc 合金では低温で格子摩擦が大きい。,
+df018,kink-pair mechanism,名,キンク対機構,Screw dislocations move by the kink-pair mechanism.,らせん転位はキンク対機構で移動する。,
+df019,kink,名,キンク（転位線の折れ曲がり）,"Kinks lie in the slip plane, whereas jogs do not.",キンクはすべり面内にあるが、ジョグはそうではない。,
+df020,jog,名,ジョグ,Jogs on screw dislocations can drag vacancies.,らせん転位上のジョグは空孔を引きずることがある。,
+df021,glide,名・動,すべり運動（する）,Dislocations glide on their slip plane.,転位はすべり面上をすべり運動する。,
+df022,climb,名・動,上昇運動（する）,At high temperatures edge dislocations can climb by absorbing vacancies.,高温では刃状転位が空孔を吸収して上昇運動できる。,
+df023,cross-slip,名・動,交差すべり（する）,Screw dislocations can cross-slip onto another plane.,らせん転位は別の面へ交差すべりできる。,
+df024,dislocation density,名,転位密度,The dislocation density in the as-built state was about 10^14 m^-2.,造形ままの転位密度は約 10^14 m^-2 だった。,"""ten to the fourteen per square meter"""
+df025,geometrically necessary dislocation,名,幾何学的に必要な転位（GND）,The GND density was estimated from the local misorientation.,GND 密度は局所方位差から見積もった。,略 GND
+df026,statistically stored dislocation,名,統計的に蓄積される転位（SSD）,Statistically stored dislocations do not produce a net lattice curvature.,SSD は正味の格子湾曲を生まない。,略 SSD
+df027,dislocation network,名,転位網（転位ネットワーク）,A dense dislocation network was found at the cell walls.,セル壁には密な転位網が見られた。,
+df028,dislocation cell,名,転位セル,Dislocation cells formed within the solidification cells.,凝固セルの中に転位セルが形成された。,
+df029,cell wall,名,セル壁,Solute atoms segregated to the cell walls.,溶質原子がセル壁に偏析した。,
+df030,dislocation tangle,名,転位のからみ合い,Dislocation tangles were observed after 5% compression.,5% 圧縮後に転位のからみ合いが観察された。,
+df031,pile-up,名,転位の堆積（パイルアップ）,Dislocation pile-ups at grain boundaries cause the Hall–Petch effect.,粒界での転位の堆積がホール・ペッチ効果の原因となる。,動詞は pile up
+df032,Frank–Read source,名,フランク・リード源,A Frank–Read source can generate many dislocation loops.,フランク・リード源は多くの転位ループを生み出せる。,
+df033,dislocation loop,名,転位ループ,Prismatic dislocation loops formed after irradiation.,照射後にプリズマティック転位ループが形成された。,
+df034,dislocation multiplication,名,転位の増殖,Dislocation multiplication leads to work hardening.,転位の増殖が加工硬化につながる。,
+df035,annihilation,名,（転位の）対消滅,Dislocations of opposite sign annihilate during recovery.,回復中に異符号の転位が対消滅する。,annihilate 動
+df036,rearrangement,名,再配列,Dislocation rearrangement forms low-energy structures.,転位の再配列により低エネルギーの構造ができる。,
+df037,polygonization,名,ポリゴニゼーション（多角形化）,Polygonization produces subgrains during recovery.,回復中のポリゴニゼーションで亜結晶粒ができる。,
+df038,dislocation wall,名,転位壁,Dislocation walls evolved into low-angle boundaries.,転位壁が小角粒界へと発達した。,
+df039,tilt boundary,名,傾角粒界,A low-angle tilt boundary consists of edge dislocations.,小角傾角粒界は刃状転位からなる。,
+df040,twist boundary,名,ねじれ粒界,A twist boundary is made of screw dislocations.,ねじれ粒界はらせん転位からなる。,
+df041,high-angle grain boundary,名,大角粒界,High-angle grain boundaries are defined as misorientations above 15°.,大角粒界は方位差 15° 超と定義される。,略 HAGB
+df042,grain boundary energy,名,粒界エネルギー,Grain growth reduces the total grain boundary energy.,粒成長は全粒界エネルギーを減らす。,
+df043,triple junction,名,三重点（粒界三重線）,Precipitates nucleated at triple junctions.,析出物は粒界三重点で核生成した。,
+df044,interfacial energy,名,界面エネルギー,A low interfacial energy favors coherent precipitates.,界面エネルギーが低いと整合析出物が有利になる。,
+df045,coherency strain,名,整合ひずみ,Coherency strain develops around fine precipitates.,微細析出物のまわりに整合ひずみが生じる。,
+df046,semicoherent,形,半整合の,Larger precipitates become semicoherent with misfit dislocations.,大きな析出物はミスフィット転位を伴う半整合になる。,
+df047,incoherent,形,非整合の,Incoherent particles are bypassed by Orowan looping.,非整合粒子はオロワン機構で迂回される。,
+df048,misfit dislocation,名,ミスフィット転位,Misfit dislocations relax the lattice mismatch at the interface.,ミスフィット転位が界面の格子不整合を緩和する。,
+df049,Orowan mechanism,名,オロワン機構（転位の迂回）,Coarse precipitates strengthen the alloy by the Orowan mechanism.,粗大な析出物はオロワン機構で合金を強化する。,Orowan looping
+df050,particle shearing,名,粒子の切断（せん断）,Fine coherent precipitates are sheared by dislocations.,微細な整合析出物は転位に切断される。,
+df051,solute drag,名,溶質ドラッグ（溶質引きずり）,Solute drag slows down grain boundary migration.,溶質ドラッグは粒界移動を遅らせる。,
+df052,Cottrell atmosphere,名,コットレル雰囲気,Interstitial oxygen forms Cottrell atmospheres around dislocations.,格子間酸素は転位のまわりにコットレル雰囲気を作る。,
+df053,dynamic strain aging,名,動的ひずみ時効,Serrated flow indicates dynamic strain aging.,鋸歯状の流動は動的ひずみ時効を示す。,略 DSA
+df054,serration,名,セレーション（応力の鋸歯状変動）,Serrations appeared on the stress–strain curve at 400 °C.,400 °C で応力–ひずみ曲線にセレーションが現れた。,serrated flow
+df055,vacancy concentration,名,空孔濃度,The equilibrium vacancy concentration increases with temperature.,平衡空孔濃度は温度とともに増加する。,
+df056,vacancy formation energy,名,空孔形成エネルギー,The vacancy formation energy of Mo is relatively high.,Mo の空孔形成エネルギーは比較的高い。,
+df057,migration energy,名,移動エネルギー,Diffusion requires both vacancy formation and migration energies.,拡散には空孔の形成エネルギーと移動エネルギーの両方が必要である。,
+df058,Frenkel pair,名,フレンケル対,Irradiation creates Frenkel pairs.,照射によってフレンケル対が生じる。,
+df059,self-interstitial,名,自己格子間原子,Self-interstitials are highly mobile.,自己格子間原子は動きやすい。,略 SIA
+df060,interstitial solute,名,侵入型溶質,Oxygen and nitrogen are interstitial solutes in bcc metals.,酸素と窒素は bcc 金属中の侵入型溶質である。,
+df061,solute atom,名,溶質原子,Large solute atoms distort the surrounding lattice.,大きな溶質原子は周囲の格子をゆがめる。,
+df062,size misfit,名,原子サイズミスフィット,Strengthening increases with the atomic size misfit.,強化は原子サイズのミスフィットとともに大きくなる。,modulus misfit 弾性率ミスフィット
+df063,stress field,名,応力場,Each dislocation has a long-range stress field.,各転位は長距離の応力場をもつ。,
+df064,elastic interaction,名,弾性相互作用,Elastic interaction between solutes and dislocations causes strengthening.,溶質と転位の弾性相互作用が強化を生む。,
+df065,dislocation core,名,転位芯,A non-planar core of screw dislocations is typical of bcc metals.,らせん転位の非平面的な芯は bcc 金属に特有である。,core structure 芯構造
+df066,partial dislocation,名,部分転位,A perfect dislocation can dissociate into two partial dislocations.,完全転位は 2 本の部分転位に分解し得る。,dissociate 分解する
+df067,Shockley partial,名,ショックレー部分転位,Two Shockley partials bound a stacking fault.,2 本のショックレー部分転位が積層欠陥を挟む。,
+df068,stacking fault energy,名,積層欠陥エネルギー,A low stacking fault energy promotes twinning.,低い積層欠陥エネルギーは双晶変形を促す。,略 SFE
+df069,deformation twin,名,変形双晶,Deformation twins appeared at cryogenic temperatures.,極低温で変形双晶が現れた。,cf. annealing twin 焼鈍双晶
+df070,twinning,名,双晶変形,Twinning competes with slip at high strain rates.,高ひずみ速度では双晶変形がすべりと競合する。,
+df071,Lomer–Cottrell lock,名,ローマー・コットレル固着,Lomer–Cottrell locks act as strong obstacles in fcc metals.,ローマー・コットレル固着は fcc 金属で強い障害物となる。,
+df072,forest dislocation,名,林転位,Forest dislocations intersect the active slip plane.,林転位は活動すべり面を貫く。,forest hardening 林転位硬化
+df073,Taylor hardening,名,テイラー硬化（転位強化）,Taylor hardening relates the flow stress to the square root of the dislocation density.,テイラー硬化は流動応力を転位密度の平方根と結びつける。,σ = αMGb√ρ
+df074,Taylor factor,名,テイラー因子,A Taylor factor of 2.73 is often used for bcc metals.,bcc 金属ではテイラー因子 2.73 がよく使われる。,記号 M
+df075,shear modulus,名,せん断弾性率（剛性率）,The shear modulus G appears in most strengthening models.,せん断弾性率 G はほとんどの強化モデルに現れる。,
+df076,obstacle,名,障害物,Precipitates act as obstacles to dislocation motion.,析出物は転位運動の障害物として働く。,
+df077,thermally activated,形,熱活性化された,Kink-pair formation is a thermally activated process.,キンク対形成は熱活性化過程である。,thermal activation 熱活性化
+df078,activation volume,名,活性化体積,A small activation volume suggests a Peierls mechanism.,小さな活性化体積はパイエルス機構を示唆する。,b^3 単位で表す
+df079,athermal,形,非熱的な（温度に依存しない）,Grain boundary strengthening is mostly athermal.,粒界強化はほぼ非熱的である。,
+df080,mobile dislocation,名,可動転位,The density of mobile dislocations controls the strain rate.,可動転位の密度がひずみ速度を決める。,
+df081,sessile,形,不動の（すべれない）,Sessile dislocations act as strong barriers.,不動転位は強い障壁となる。,反対語 glissile
+df082,glissile,形,すべり可能な,Glissile dislocations can move on their slip plane.,すべり可能な転位はすべり面上を動ける。,
+df083,dislocation velocity,名,転位速度,The dislocation velocity depends strongly on stress and temperature.,転位速度は応力と温度に強く依存する。,
+df084,Orowan equation,名,オロワンの式,The Orowan equation links the strain rate to dislocation density and velocity.,オロワンの式はひずみ速度を転位密度と転位速度に結びつける。,
+df085,g·b analysis,名,g·b 解析（バーガースベクトルの決定）,The Burgers vector was determined by g·b analysis.,バーガースベクトルは g·b 解析で決定した。,"""g dot b"" と読む"
+df086,two-beam condition,名,二波条件,Dislocations were imaged under two-beam conditions.,転位は二波条件で観察した。,
+df087,weak-beam dark-field,名,ウィークビーム暗視野法,Weak-beam dark-field imaging resolved the partial dislocations.,ウィークビーム暗視野法で部分転位を分離して観察できた。,略 WBDF
+df088,strain contrast,名,ひずみコントラスト,Coherent particles show strong strain contrast.,整合粒子は強いひずみコントラストを示す。,
+df089,lattice curvature,名,格子湾曲,Lattice curvature is accommodated by GNDs.,格子湾曲は GND によって受け入れられる。,accommodate 受け入れる・吸収する
+df090,local misorientation,名,局所方位差,The local misorientation decreased after recovery.,回復後に局所方位差が減少した。,
+df091,irradiation damage,名,照射損傷,Fusion reactor materials must resist irradiation damage.,核融合炉の材料は照射損傷に耐える必要がある。,
+df092,void,名,ボイド（空洞）,Voids nucleated at second-phase particles.,ボイドは第二相粒子で核生成した。,
+df093,inclusion,名,介在物,The oxide inclusions came from the powder surface.,酸化物介在物は粉末表面に由来した。,
+df094,dislocation substructure,名,転位下部組織,A fine dislocation substructure was retained after annealing at 1000 °C.,1000 °C 焼鈍後も微細な転位下部組織が残った。,
+df095,strain energy,名,ひずみエネルギー,The elastic strain energy of dislocations drives recovery.,転位の弾性ひずみエネルギーが回復の駆動力になる。,
+df096,dislocation-free,形,転位のない,Recrystallized grains are nearly dislocation-free.,再結晶粒はほぼ転位を含まない。,
+df097,dislocation source,名,転位源,Grain boundaries can act as dislocation sources.,粒界は転位源として働き得る。,
+df098,screw component,名,らせん成分,The dislocation has a large screw component.,その転位は大きならせん成分をもつ。,edge component 刃状成分
+df099,twin boundary,名,双晶境界,Coherent twin boundaries have a very low energy.,整合双晶境界のエネルギーは非常に低い。,
+df100,grain boundary sliding,名,粒界すべり,Grain boundary sliding dominates at high temperatures and low strain rates.,高温・低ひずみ速度では粒界すべりが支配的になる。,

@@ -1,0 +1,80 @@
+id,word,pos,meaning,example,example_ja,note
+dm001,Young's modulus,名,ヤング率（縦弾性係数）,Young's modulus was obtained from the slope of the elastic region.,ヤング率は弾性域の傾きから求めた。,elastic modulus 弾性率
+dm002,Poisson's ratio,名,ポアソン比,Poisson's ratio of the alloy is about 0.4.,この合金のポアソン比は約 0.4 である。,
+dm003,0.2% offset yield strength,名,0.2% 耐力,The 0.2% offset yield strength was 1100 MPa.,0.2% 耐力は 1100 MPa だった。,proof stress とも
+dm004,flow stress,名,流動応力,The flow stress decreased with increasing temperature.,流動応力は温度の上昇とともに低下した。,
+dm005,engineering stress,名,公称応力,Engineering stress is calculated using the original cross section.,公称応力は初期断面積を用いて計算する。,engineering strain 公称ひずみ
+dm006,true stress,名,真応力,True stress–true strain curves were used for the hardening analysis.,硬化の解析には真応力–真ひずみ曲線を用いた。,true strain 真ひずみ
+dm007,strain hardening rate,名,加工硬化率,The strain hardening rate dropped quickly after yielding.,降伏後、加工硬化率は急速に低下した。,dσ/dε
+dm008,strain hardening exponent,名,加工硬化指数（n 値）,The strain hardening exponent n was about 0.1.,加工硬化指数 n は約 0.1 だった。,n-value
+dm009,uniform elongation,名,一様伸び,Uniform elongation ends at the onset of necking.,一様伸びはくびれの開始で終わる。,
+dm010,necking,名,くびれ（ネッキング）,Necking started shortly after the maximum load.,最大荷重のすぐ後にくびれが始まった。,
+dm011,reduction of area,名,絞り,Reduction of area is a measure of ductility.,絞りは延性の指標である。,
+dm012,fracture strain,名,破断ひずみ,The fracture strain in compression exceeded 30%.,圧縮での破断ひずみは 30% を超えた。,
+dm013,compressive yield strength,名,圧縮降伏強度,The compressive yield strength at 1200 °C was 400 MPa.,1200 °C での圧縮降伏強度は 400 MPa だった。,
+dm014,barreling,名,たる状変形（バレリング）,Friction at the platens caused barreling of the specimen.,圧盤との摩擦により試験片がたる状に変形した。,platen 圧盤
+dm015,strain softening,名,ひずみ軟化,Strain softening was observed at 1200 °C.,1200 °C でひずみ軟化が観察された。,
+dm016,dynamic recrystallization,名,動的再結晶,Dynamic recrystallization occurred during hot compression.,熱間圧縮中に動的再結晶が起こった。,略 DRX
+dm017,dynamic recovery,名,動的回復,Dynamic recovery balances work hardening at high temperatures.,高温では動的回復が加工硬化と釣り合う。,略 DRV
+dm018,strain rate sensitivity,名,ひずみ速度感受性,The strain rate sensitivity m increased above 1000 °C.,ひずみ速度感受性 m は 1000 °C 以上で増加した。,m-value
+dm019,yield drop,名,降伏点降下,A yield drop appeared in the oxygen-rich samples.,酸素の多い試料で降伏点降下が現れた。,upper / lower yield point 上降伏点・下降伏点
+dm020,Lüders band,名,リューダース帯,Lüders bands propagated along the gauge length.,リューダース帯が標点間を伝播した。,
+dm021,shear band,名,せん断帯,Localized shear bands formed at 45° to the loading axis.,負荷軸に対して 45° の方向に局所的なせん断帯が形成された。,
+dm022,strain localization,名,ひずみの局所化,Strain localization led to early failure.,ひずみの局所化が早期破壊につながった。,
+dm023,slip trace,名,すべり線（すべり痕）,Slip traces were visible on the polished surface after compression.,圧縮後、研磨面にすべり線が見えた。,slip line とも
+dm024,slip transfer,名,すべりの伝達,Slip transfer across the boundary was difficult.,境界を越えるすべりの伝達は困難だった。,
+dm025,strengthening mechanism,名,強化機構,We quantified the contribution of each strengthening mechanism.,各強化機構の寄与を定量化した。,
+dm026,grain boundary strengthening,名,粒界強化（細粒化強化）,Grain boundary strengthening follows the Hall–Petch relationship.,粒界強化はホール・ペッチの関係に従う。,grain refinement strengthening とも
+dm027,dislocation strengthening,名,転位強化,Dislocation strengthening was lost after recrystallization.,再結晶後に転位強化は失われた。,forest hardening とも
+dm028,dispersion strengthening,名,分散強化,Oxide particles provide dispersion strengthening.,酸化物粒子が分散強化をもたらす。,ODS = oxide dispersion strengthened
+dm029,Hall–Petch coefficient,名,ホール・ペッチ係数,The Hall–Petch coefficient k was estimated from three grain sizes.,ホール・ペッチ係数 k は 3 つの粒径から見積もった。,
+dm030,friction stress,名,摩擦応力,σ0 is the lattice friction stress.,σ0 は格子の摩擦応力である。,"σ0 は ""sigma zero"" と読む"
+dm031,linear superposition,名,線形重ね合わせ（強化量の足し合わせ）,The contributions were added by linear superposition.,各寄与は線形の重ね合わせで足し合わせた。,root-mean-square summation 二乗和平方根による合成
+dm032,creep rate,名,クリープ速度,The minimum creep rate decreased with decreasing stress.,最小クリープ速度は応力の低下とともに減少した。,
+dm033,steady-state creep,名,定常クリープ,Steady-state creep dominates the creep life.,定常クリープがクリープ寿命の大半を占める。,secondary creep とも
+dm034,stress exponent,名,応力指数,A stress exponent of about 3 suggests solute drag creep.,応力指数が約 3 であることは溶質ドラッグ型クリープを示唆する。,記号 n
+dm035,creep rupture,名,クリープ破断,Creep rupture occurred after 200 h.,200 時間後にクリープ破断が起こった。,rupture life 破断寿命
+dm036,diffusional creep,名,拡散クリープ,Diffusional creep becomes important in fine-grained materials.,細粒材では拡散クリープが重要になる。,Nabarro–Herring / Coble creep
+dm037,power-law creep,名,べき乗則クリープ,Power-law creep is controlled by dislocation climb.,べき乗則クリープは転位の上昇運動に支配される。,
+dm038,fatigue,名,疲労,AM parts often show a poor fatigue life because of pores.,AM 部品は気孔のため疲労寿命が短いことが多い。,fatigue life 疲労寿命
+dm039,S–N curve,名,S–N 曲線,S–N curves were obtained at room temperature.,室温で S–N 曲線を取得した。,"""S-N curve"" と読む"
+dm040,crack initiation,名,き裂発生,Crack initiation occurred at a lack-of-fusion pore.,き裂は融合不良の気孔から発生した。,
+dm041,crack propagation,名,き裂進展,Crack propagation followed the grain boundaries.,き裂は粒界に沿って進展した。,crack growth とも
+dm042,crack deflection,名,き裂の偏向,Crack deflection at second-phase particles increased the toughness.,第二相粒子でのき裂偏向が靭性を高めた。,
+dm043,fracture toughness,名,破壊靭性,The fracture toughness of RHEAs is generally low.,RHEA の破壊靭性は一般に低い。,"K_IC は ""K one C"" と読む"
+dm044,stress intensity factor,名,応力拡大係数,The stress intensity factor depends on the crack length.,応力拡大係数はき裂長さに依存する。,記号 K
+dm045,notch,名,切り欠き,Notched specimens were used for the Charpy test.,シャルピー試験には切り欠き試験片を用いた。,
+dm046,Charpy impact test,名,シャルピー衝撃試験,Charpy impact tests showed a low absorbed energy.,シャルピー衝撃試験で吸収エネルギーは低かった。,
+dm047,three-point bending,名,三点曲げ,Fracture toughness was measured by three-point bending.,破壊靭性は三点曲げで測定した。,four-point bending 四点曲げ
+dm048,transgranular,形,粒内の（粒内破壊の）,The fracture mode changed from intergranular to transgranular.,破壊様式は粒界破壊から粒内破壊に変わった。,
+dm049,quasi-cleavage,名,擬へき開,Quasi-cleavage facets were found on the fracture surface.,破面に擬へき開ファセットが見られた。,
+dm050,river pattern,名,リバーパターン,River patterns indicate cleavage fracture.,リバーパターンはへき開破壊を示す。,
+dm051,facet,名,ファセット（平坦な破面）,Flat facets correspond to individual grains.,平坦なファセットは個々の結晶粒に対応する。,
+dm052,ductile fracture,名,延性破壊,"Ductile fracture proceeds by void nucleation, growth, and coalescence.",延性破壊はボイドの発生・成長・合体によって進む。,coalescence 合体
+dm053,brittle fracture,名,脆性破壊,Brittle fracture occurred with little plastic deformation.,ほとんど塑性変形せずに脆性破壊が起こった。,
+dm054,grain boundary embrittlement,名,粒界脆化,Oxygen segregation caused grain boundary embrittlement.,酸素の偏析が粒界脆化を引き起こした。,
+dm055,hydrogen embrittlement,名,水素脆化,Hydrogen embrittlement is a concern for Ti-containing alloys.,Ti を含む合金では水素脆化が懸念される。,
+dm056,failure,名,破壊・破損,Failure occurred at a strain of 5%.,ひずみ 5% で破壊した。,fail 動
+dm057,load–displacement curve,名,荷重–変位曲線,The load–displacement curve was converted to a stress–strain curve.,荷重–変位曲線を応力–ひずみ曲線に変換した。,
+dm058,machine compliance,名,試験機のコンプライアンス（たわみ）,The strain was corrected for machine compliance.,ひずみは試験機のたわみを補正した。,
+dm059,gauge length,名,標点距離,The gauge length was 10 mm.,標点距離は 10 mm だった。,gauge section 平行部
+dm060,hardness profile,名,硬さ分布（硬さプロファイル）,A hardness profile was measured along the build direction.,造形方向に沿って硬さ分布を測定した。,
+dm061,microhardness,名,微小硬さ,Microhardness was measured with a 0.5 kgf load.,微小硬さは 0.5 kgf の荷重で測定した。,
+dm062,size effect,名,寸法効果,Micropillar compression shows a strong size effect.,マイクロピラー圧縮では強い寸法効果が見られる。,
+dm063,micropillar compression,名,マイクロピラー圧縮試験,Micropillar compression was used to test single grains.,単一の結晶粒の試験にはマイクロピラー圧縮を用いた。,
+dm064,elastic limit,名,弾性限,Below the elastic limit the deformation is fully reversible.,弾性限以下では変形は完全に可逆である。,
+dm065,strain hardening capacity,名,加工硬化能,Recrystallized samples showed a greater strain hardening capacity.,再結晶試料は大きな加工硬化能を示した。,
+dm066,strength–ductility trade-off,名,強度と延性のトレードオフ,Overcoming the strength–ductility trade-off is a key challenge.,強度と延性のトレードオフを克服することが大きな課題だ。,
+dm067,softening resistance,名,軟化抵抗,The alloy shows high softening resistance up to 1000 °C.,この合金は 1000 °C まで高い軟化抵抗を示す。,
+dm068,hot hardness,名,高温硬さ,Hot hardness was measured up to 1000 °C.,高温硬さを 1000 °C まで測定した。,
+dm069,thermal stress,名,熱応力,Thermal stress from rapid cooling caused cracking.,急冷による熱応力が割れを引き起こした。,
+dm070,stress relaxation,名,応力緩和,Stress relaxation occurred while the strain was held constant.,ひずみを一定に保持している間に応力緩和が起こった。,
+dm071,cyclic loading,名,繰り返し負荷,Cyclic loading led to crack growth from pores.,繰り返し負荷で気孔からき裂が成長した。,
+dm072,critical stress,名,臨界応力,The critical stress for twinning is higher than that for slip.,双晶変形の臨界応力はすべりの臨界応力より高い。,
+dm073,stress concentration,名,応力集中,Sharp pores act as sites of stress concentration.,鋭い気孔は応力集中の場所として働く。,stress concentrator 応力集中源
+dm074,plateau,名,プラトー（平坦域）,The yield strength showed a plateau between 600 and 1000 °C.,降伏強度は 600〜1000 °C でプラトーを示した。,
+dm075,deformation mechanism,名,変形機構,TEM revealed the deformation mechanism at 1200 °C.,TEM により 1200 °C での変形機構が明らかになった。,
+dm076,deformation mechanism map,名,変形機構図,An Ashby deformation mechanism map shows the dominant mechanism.,アシュビーの変形機構図は支配的な機構を示す。,
+dm077,homologous temperature,名,相同温度（T/Tm）,Creep becomes important above a homologous temperature of 0.4.,相同温度 0.4 以上ではクリープが重要になる。,"T/Tm は ""T over T m"" と読む"
+dm078,load-bearing,形,荷重を支える,The HCP phase did not act as a load-bearing phase.,HCP 相は荷重を支える相としては働かなかった。,
+dm079,plastic zone,名,塑性域,A small plastic zone forms ahead of the crack tip.,き裂先端の前方に小さな塑性域が形成される。,crack tip き裂先端

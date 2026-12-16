@@ -146,6 +146,20 @@ describe('engine', () => {
     expect(() => copy.importJSON('{"foo":1}')).toThrow();
   });
 
+  it('adds newly introduced stages to a previously saved focus', () => {
+    const store = new Store(null);
+    // 段階追加前に保存された範囲（研究段階の一部だけ）を再現
+    (store as unknown as { data: { settings: object } }).data.settings = { focus: ['basic', 'heat'] };
+    const f = store.settings().focus;
+    expect(f).toContain('heat');
+    expect(f).toContain('defect');
+    expect(f).toContain('lab');
+    expect(f).not.toContain('am');
+    // 新しい形式で保存したら、外した段階は外れたまま
+    store.setSettings({ focus: ['basic', 'heat'] });
+    expect(store.settings().focus).toEqual(['basic', 'heat']);
+  });
+
   it('stores custom presentation notes', () => {
     const e = memEngine();
     e.store.setNote('slide:p01', 'Hello everyone.\nMy name is Ken.');
@@ -196,7 +210,7 @@ describe('pages render', () => {
   it('renders every page', () => {
     const pages: [string, ReactElement, string][] = [
       ['home', <HomePage engine={e} version={0} onNavigate={() => {}} />, '基礎 → 研究発表'],
-      ['guide', <GuidePage />, '9 段階のカリキュラム'],
+      ['guide', <GuidePage />, '16 段階のカリキュラム'],
       ['vocab', <VocabPage {...p} />, '段階ごとの定着度'],
       ['grammar', <GrammarPage {...p} />, '研究の文脈で文法'],
       ['sentences', <SentencePage {...p} />, '瞬間英作文'],

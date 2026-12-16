@@ -64,3 +64,43 @@ ch062,lattice spacing,名,面間隔,The lattice spacing was calculated using Bra
 ch063,Bragg's law,名,ブラッグの法則,"According to Bragg's law, nλ = 2d sin θ.",ブラッグの法則によれば nλ = 2d sin θ である。,"""n lambda equals two d sine theta"""
 ch064,synchrotron,名,放射光,In situ synchrotron XRD was performed during heating.,加熱中にその場放射光 XRD を行った。,
 ch065,in situ,形,その場の,In situ observation enables direct tracking of recrystallization.,その場観察により再結晶を直接追跡できる。,ex situ 外部（事後）での
+ch066,bright-field image,名,明視野像,The bright-field image shows a high dislocation density.,明視野像は高い転位密度を示す。,略 BF
+ch067,dark-field image,名,暗視野像,Dark-field imaging highlighted the B2 domains.,暗視野像で B2 ドメインが強調された。,略 DF
+ch068,high-resolution TEM,名,高分解能 TEM（HRTEM）,HRTEM revealed a coherent interface.,HRTEM で整合界面が明らかになった。,略 HRTEM
+ch069,fast Fourier transform,名,高速フーリエ変換（FFT）,The FFT of the HRTEM image confirmed the HCP structure.,HRTEM 像の FFT で HCP 構造を確認した。,略 FFT
+ch070,convergent beam electron diffraction,名,収束電子回折（CBED）,CBED was used to measure the foil thickness.,膜厚の測定に CBED を用いた。,略 CBED
+ch071,electron energy loss spectroscopy,名,電子エネルギー損失分光（EELS）,EELS detected oxygen at the interface.,EELS で界面に酸素を検出した。,略 EELS
+ch072,STEM-EDS,名,STEM-EDS（走査透過電子顕微鏡での元素分析）,STEM-EDS maps showed Hf and Ti enrichment in the precipitates.,STEM-EDS マップで析出物への Hf と Ti の濃化が示された。,
+ch073,aberration-corrected,形,収差補正された,Aberration-corrected STEM resolved individual atomic columns.,収差補正 STEM で個々の原子カラムを分解できた。,
+ch074,atomic column,名,原子カラム（原子列）,Bright atomic columns correspond to heavy elements.,明るい原子カラムは重元素に対応する。,
+ch075,Z-contrast,名,Z コントラスト（原子番号コントラスト）,HAADF images show Z-contrast.,HAADF 像は Z コントラストを示す。,
+ch076,reconstruction,名,（APT の）3 次元再構築,The APT reconstruction showed nanoscale clusters.,APT の再構築でナノスケールのクラスターが示された。,
+ch077,proxigram,名,プロキシグラム（界面近接濃度分布）,A proxigram was calculated across the isoconcentration surface.,等濃度面をまたいでプロキシグラムを計算した。,
+ch078,isoconcentration surface,名,等濃度面,A 30 at.% Ti isoconcentration surface delineated the precipitates.,Ti 30 at.% の等濃度面で析出物を描き出した。,isosurface とも
+ch079,cluster analysis,名,クラスター解析,Cluster analysis found no significant clustering in the as-built state.,クラスター解析では造形ままの状態で有意なクラスタリングは見られなかった。,
+ch080,small-angle X-ray scattering,名,小角 X 線散乱（SAXS）,SAXS measured the average size of the precipitates.,SAXS で析出物の平均サイズを測定した。,略 SAXS
+ch081,neutron diffraction,名,中性子回折,Residual stress was measured by neutron diffraction.,残留応力は中性子回折で測定した。,
+ch082,high-temperature XRD,名,高温 X 線回折,High-temperature XRD tracked the phase changes during heating.,高温 XRD で加熱中の相変化を追跡した。,in situ XRD とも
+ch083,sin²ψ method,名,sin²ψ 法（X 線による残留応力測定）,The surface residual stress was evaluated by the sin²ψ method.,表面残留応力は sin²ψ 法で評価した。,"""sine squared psi"" と読む"
+ch084,thermal analysis,名,熱分析,Thermal analysis revealed a transformation at 900 °C.,熱分析により 900 °C での変態が明らかになった。,
+ch085,laser flash analysis,名,レーザーフラッシュ法,Thermal diffusivity was measured by laser flash analysis.,熱拡散率はレーザーフラッシュ法で測定した。,略 LFA
+ch086,thermal conductivity,名,熱伝導率,The low thermal conductivity of HEAs affects the melt pool size.,HEA の低い熱伝導率は溶融池サイズに影響する。,
+ch087,electrical resistivity,名,電気抵抗率,Electrical resistivity is sensitive to ordering.,電気抵抗率は規則化に敏感である。,
+ch088,thermogravimetric analysis,名,熱重量分析（TGA）,TGA measured the mass gain during oxidation.,TGA で酸化中の質量増加を測定した。,略 TGA
+ch089,mass gain,名,質量増加（重量増加）,The mass gain followed a parabolic law.,質量増加は放物線則に従った。,parabolic rate law 放物線則
+ch090,combustion analysis,名,燃焼法（炭素・硫黄分析）,The carbon content was measured by combustion analysis.,炭素量は燃焼法で測定した。,
+ch091,laser diffraction,名,レーザー回折法（粒度分布測定）,The particle size distribution was measured by laser diffraction.,粒度分布はレーザー回折法で測定した。,
+ch092,profilometer,名,表面粗さ計（プロファイロメーター）,Surface roughness Ra was measured with a profilometer.,表面粗さ Ra は粗さ計で測定した。,"Ra は ""R a"" と読む"
+ch093,confocal laser microscope,名,共焦点レーザー顕微鏡,The melt pool shape was measured with a confocal laser microscope.,溶融池の形状は共焦点レーザー顕微鏡で測定した。,
+ch094,hardness map,名,硬さマップ,A hardness map with 400 indents was obtained.,400 点の圧痕で硬さマップを得た。,
+ch095,Berkovich indenter,名,バーコビッチ圧子,Nanoindentation was performed with a Berkovich indenter.,ナノインデンテーションはバーコビッチ圧子で行った。,
+ch096,pop-in,名,ポップイン（荷重–変位曲線の急な変位）,Pop-in events indicate dislocation nucleation.,ポップインは転位の核生成を示す。,
+ch097,misorientation profile,名,方位差プロファイル,A misorientation profile across the subgrains showed steps of 2°.,亜結晶粒をまたぐ方位差プロファイルには 2° の段差が見られた。,point-to-point / point-to-origin
+ch098,grain boundary map,名,粒界マップ,The grain boundary map distinguishes low- and high-angle boundaries.,粒界マップは小角粒界と大角粒界を区別する。,
+ch099,phase fraction,名,相分率,Phase fractions were measured by XRD and EBSD.,相分率は XRD と EBSD で測定した。,
+ch100,spatial resolution,名,空間分解能,The spatial resolution of EBSD is about 50 nm.,EBSD の空間分解能は約 50 nm である。,
+ch101,detection limit,名,検出限界,The detection limit of EDS is about 0.1 wt.%.,EDS の検出限界は約 0.1 wt.% である。,
+ch102,statistics,名,統計性（測定数の十分さ）,More than 500 grains were analyzed to ensure good statistics.,十分な統計性を確保するため 500 個以上の粒を解析した。,
+ch103,correlative microscopy,名,相関顕微鏡法（同一箇所の複合観察）,Correlative EBSD and EDS revealed segregation at the boundaries.,EBSD と EDS の同一箇所観察で粒界の偏析が明らかになった。,
+ch104,quasi in situ,形,準その場の（同じ箇所を中断して観察する）,Quasi in situ EBSD tracked the same area after each anneal.,準その場 EBSD で焼鈍ごとに同じ領域を追跡した。,
+ch105,ex situ,形,試験後に取り出して行う（エクスシチュの）,Ex situ observations were made after interrupted tests.,中断試験の後にエクスシチュ観察を行った。,反対語 in situ

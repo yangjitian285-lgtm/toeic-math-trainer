@@ -1,0 +1,76 @@
+id,word,pos,meaning,example,example_ja,note
+cr001,crystal system,名,晶系,Cubic is the most symmetric crystal system.,立方晶は最も対称性の高い晶系である。,
+cr002,Bravais lattice,名,ブラベー格子,There are fourteen Bravais lattices in three dimensions.,3 次元のブラベー格子は 14 種類ある。,
+cr003,space group,名,空間群,The B2 structure belongs to the space group Pm-3m.,B2 構造は空間群 Pm-3m に属する。,"Pm-3m は ""P m bar three m"" と読む"
+cr004,point group,名,点群,The point group describes the symmetry of a crystal around a point.,点群は 1 点のまわりの結晶の対称性を表す。,
+cr005,lattice point,名,格子点,In a bcc cell the lattice points are at the corners and the center.,bcc の単位胞では格子点が角と中心にある。,
+cr006,basis,名,基本構造（格子点に置く原子の組）,A crystal structure is a lattice plus a basis.,結晶構造は格子と基本構造の組み合わせである。,motif とも
+cr007,coordination number,名,配位数,The coordination number of the bcc structure is eight.,bcc 構造の配位数は 8 である。,
+cr008,packing fraction,名,充填率,The atomic packing fraction of bcc is 0.68.,bcc の原子充填率は 0.68 である。,atomic packing factor とも
+cr009,close-packed plane,名,最密面,The {110} planes are the most densely packed planes in bcc.,bcc では {110} 面が最も密に詰まった面である。,
+cr010,close-packed direction,名,最密方向,Slip occurs along the <111> close-packed direction in bcc metals.,bcc 金属では <111> 最密方向に沿ってすべりが起こる。,
+cr011,Miller indices,名,ミラー指数,Planes are labeled with Miller indices such as (110).,面は (110) のようなミラー指数で表す。,indices は index の複数形 /ˈɪndɪsiːz/
+cr012,family of planes,名,等価な面の族,{110} denotes a family of equivalent planes.,{110} は等価な面の族を表す。,{ } は braces と読む
+cr013,crystallographic direction,名,結晶方位（結晶学的方向）,The columnar grains grew along the <100> crystallographic direction.,柱状晶は <100> 方向に沿って成長した。,
+cr014,interplanar spacing,名,面間隔,The interplanar spacing d is obtained from Bragg's law.,面間隔 d はブラッグの法則から求まる。,d-spacing とも
+cr015,reciprocal lattice,名,逆格子,Each diffraction spot corresponds to a point in the reciprocal lattice.,各回折斑点は逆格子点に対応する。,
+cr016,reciprocal space,名,逆空間,A diffraction pattern is a map of reciprocal space.,回折図形は逆空間の地図である。,
+cr017,structure factor,名,構造因子,The structure factor explains why some reflections are absent.,構造因子は一部の反射が消える理由を説明する。,
+cr018,systematic absence,名,消滅則（系統的消滅）,"In bcc, reflections with odd h + k + l are systematically absent.",bcc では h + k + l が奇数の反射は消滅する。,extinction rule とも
+cr019,superlattice reflection,名,規則格子反射,Weak superlattice reflections indicate B2 ordering.,弱い規則格子反射は B2 規則化を示す。,superlattice spot 規則格子斑点
+cr020,fundamental reflection,名,基本反射,The fundamental reflections are shared by the A2 and B2 phases.,基本反射は A2 相と B2 相で共通である。,
+cr021,A2 structure,名,A2 構造（不規則 bcc）,The as-built alloy shows a disordered A2 structure.,造形ままの合金は不規則な A2 構造を示す。,A2・B2 はストルクトゥールベリヒト記号
+cr022,long-range order,名,長範囲規則,Annealing at 800 °C induced long-range order.,800 °C の焼鈍で長範囲規則化が生じた。,cf. short-range order 短範囲規則
+cr023,order parameter,名,規則度（規則度パラメータ）,The long-range order parameter was estimated from peak intensities.,長範囲規則度はピーク強度から見積もった。,
+cr024,antiphase boundary,名,逆位相境界（APB）,Antiphase boundaries separate the B2 domains.,逆位相境界が B2 ドメインを隔てる。,略 APB
+cr025,ordering,名,規則化,Ordering may occur during slow cooling.,徐冷中に規則化が起こることがある。,disordering 不規則化
+cr026,diffraction pattern,名,回折図形・回折パターン,The diffraction pattern was indexed as bcc.,回折図形は bcc として指数付けした。,
+cr027,index,動,指数付けする,All peaks could be indexed to a single bcc phase.,すべてのピークを単一の bcc 相で指数付けできた。,indexing 名
+cr028,diffraction angle,名,回折角,The diffraction angle 2θ was scanned from 20° to 100°.,回折角 2θ を 20° から 100° まで走査した。,"2θ は ""two theta"" と読む"
+cr029,Cu Kα radiation,名,Cu Kα 線,XRD was performed using Cu Kα radiation.,XRD は Cu Kα 線を用いて行った。,"""copper K-alpha"" と読む"
+cr030,wavelength,名,波長,The wavelength of Cu Kα radiation is 0.154 nm.,Cu Kα 線の波長は 0.154 nm である。,
+cr031,Bragg–Brentano geometry,名,ブラッグ・ブレンターノ配置,Patterns were collected in Bragg–Brentano geometry.,パターンはブラッグ・ブレンターノ配置で測定した。,
+cr032,background subtraction,名,バックグラウンド除去,Peak areas were measured after background subtraction.,ピーク面積はバックグラウンド除去後に測った。,
+cr033,peak fitting,名,ピークフィッティング,Peak fitting with a pseudo-Voigt function separated the overlapping peaks.,擬フォークト関数によるピークフィッティングで重なったピークを分離した。,
+cr034,Williamson–Hall plot,名,ウィリアムソン・ホール・プロット,A Williamson–Hall plot separated size and strain broadening.,ウィリアムソン・ホール・プロットでサイズ由来とひずみ由来の広がりを分けた。,
+cr035,microstrain,名,微視的ひずみ（マイクロひずみ）,The microstrain decreased after annealing.,焼鈍後に微視的ひずみが減少した。,
+cr036,crystallite size,名,結晶子サイズ,The crystallite size was estimated with the Scherrer equation.,結晶子サイズはシェラーの式で見積もった。,grain size（結晶粒径）とは別物
+cr037,preferred orientation,名,優先方位・選択配向,The as-built sample shows a strong preferred orientation.,造形まま試料には強い優先方位がある。,
+cr038,fiber texture,名,繊維集合組織,A <100> fiber texture developed along the build direction.,造形方向に <100> 繊維集合組織が発達した。,
+cr039,orientation distribution function,名,結晶方位分布関数（ODF）,The ODF was calculated from the EBSD data.,EBSD データから ODF を計算した。,略 ODF
+cr040,multiples of uniform density,名,ランダム比（MUD）,The maximum texture intensity was 8 multiples of uniform density.,最大集合組織強度はランダムの 8 倍（MUD）だった。,"""8 times random"" とも"
+cr041,Euler angles,名,オイラー角,Each orientation is described by three Euler angles.,各方位は 3 つのオイラー角で表される。,発音 /ˈɔɪlər/
+cr042,stereographic projection,名,ステレオ投影,A pole figure is a stereographic projection of plane normals.,極点図は面法線のステレオ投影である。,
+cr043,standard triangle,名,標準三角形,The IPF color key is shown as a standard triangle.,IPF の色凡例は標準三角形で示される。,
+cr044,color key,名,色の凡例（カラーキー）,The color key indicates the crystal direction parallel to the build direction.,カラーキーは造形方向と平行な結晶方位を示す。,
+cr045,Kikuchi pattern,名,菊池パターン,The EBSD camera captures a Kikuchi pattern at each point.,EBSD カメラは各点で菊池パターンを撮る。,Kikuchi band 菊池バンド
+cr046,band contrast,名,バンドコントラスト（パターン品質）,Band contrast is low near grain boundaries.,粒界付近ではバンドコントラストが低い。,pattern quality とも
+cr047,confidence index,名,信頼度指数（CI）,Points with a confidence index below 0.1 were removed.,CI が 0.1 未満の点は除去した。,略 CI
+cr048,mean angular deviation,名,平均角度偏差（MAD）,The mean angular deviation was below 0.5°.,平均角度偏差は 0.5° 未満だった。,略 MAD
+cr049,pseudo-symmetry,名,擬対称（による誤指数付け）,Pseudo-symmetry can cause misindexing between similar phases.,擬対称によって似た相どうしが誤って指数付けされることがある。,misindexing 誤指数付け
+cr050,clean-up,名,（EBSD データの）クリーンアップ,One step of grain dilation clean-up was applied.,粒拡張クリーンアップを 1 回適用した。,
+cr051,rotation axis,名,回転軸,A misorientation is described by a rotation angle and a rotation axis.,方位差は回転角と回転軸で記述される。,
+cr052,coincidence site lattice,名,対応粒界（CSL）,Σ3 coincidence site lattice boundaries were rare in this bcc alloy.,この bcc 合金では Σ3 対応粒界はまれだった。,"Σ3 は ""sigma three"""
+cr053,habit plane,名,晶癖面,The precipitates grew as plates on a specific habit plane.,析出物は特定の晶癖面上に板状に成長した。,
+cr054,orientation relationship,名,方位関係,The HCP precipitates have a Burgers orientation relationship with the BCC matrix.,HCP 析出物は BCC 母相とバーガースの方位関係をもつ。,略 OR
+cr055,symmetry,名,対称性,Cubic symmetry reduces the orientation space.,立方対称性により方位空間が小さくなる。,symmetric 形
+cr056,allotropy,名,同素変態性（同素体）,Hafnium and titanium show allotropy between HCP and BCC.,ハフニウムとチタンは HCP と BCC の間で同素変態を示す。,allotropic 形
+cr057,tetragonal,形,正方晶の,A tetragonal distortion splits the {200} peak.,正方晶ひずみによって {200} ピークが分裂する。,
+cr058,orthorhombic,形,斜方晶（直方晶）の,An orthorhombic phase formed after quenching.,焼入れ後に斜方晶相が生成した。,
+cr059,Vegard's law,名,ベガード則,The lattice parameter roughly follows Vegard's law.,格子定数はおおむねベガード則に従う。,
+cr060,peak splitting,名,ピークの分裂,Peak splitting suggests the coexistence of two bcc phases.,ピークの分裂は 2 つの bcc 相の共存を示唆する。,
+cr061,shoulder,名,（ピークの）肩,A shoulder on the low-angle side indicates a second phase.,低角側の肩は第二相の存在を示す。,
+cr062,reflection,名,反射（回折線）,The (110) reflection is the strongest.,(110) 反射が最も強い。,
+cr063,phase identification,名,相同定,Phase identification was based on the ICDD database.,相同定は ICDD データベースに基づいた。,identify 同定する
+cr064,diffraction contrast,名,回折コントラスト,Dislocations are visible because of diffraction contrast.,転位は回折コントラストによって見える。,
+cr065,camera length,名,カメラ長,The camera length was calibrated with a gold standard.,カメラ長は金の標準試料で校正した。,
+cr066,octahedral site,名,八面体位置（八面体空隙）,Oxygen atoms occupy octahedral interstitial sites in bcc metals.,bcc 金属では酸素原子が八面体格子間位置を占める。,
+cr067,tetrahedral site,名,四面体位置（四面体空隙）,Hydrogen prefers tetrahedral sites in many bcc metals.,多くの bcc 金属で水素は四面体位置を好む。,
+cr068,sublattice,名,副格子,In the B2 structure two sublattices are occupied by different elements.,B2 構造では 2 つの副格子を異なる元素が占める。,
+cr069,site occupancy,名,サイト占有率,The site occupancy was refined by the Rietveld method.,サイト占有率はリートベルト法で精密化した。,
+cr070,isostructural,形,同じ結晶構造の,Nb and Ta are isostructural bcc metals.,Nb と Ta は同じ bcc 構造の金属である。,
+cr071,Debye–Scherrer ring,名,デバイ・シェラー環,Spotty Debye–Scherrer rings indicate coarse grains.,斑点状のデバイ・シェラー環は粗大粒を示す。,
+cr072,random texture,名,ランダム方位（無配向）,After recrystallization the texture became nearly random.,再結晶後、集合組織はほぼランダムになった。,
+cr073,cube texture,名,キューブ集合組織,A cube texture formed in the center of the melt pools.,溶融池中央にキューブ集合組織が形成された。,{100}<001>
+cr074,Miller–Bravais indices,名,ミラー・ブラベー指数（4 指数）,HCP planes are written with four-index Miller–Bravais indices.,HCP の面は 4 指数のミラー・ブラベー指数で書く。,
+cr075,c/a ratio,名,c/a 比（軸比）,The c/a ratio of the HCP phase was 1.58.,HCP 相の c/a 比は 1.58 だった。,"""c over a"" と読む"

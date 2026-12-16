@@ -1,0 +1,88 @@
+id,word,pos,meaning,example,example_ja,note
+ph001,homogeneous nucleation,名,均一核生成,Homogeneous nucleation requires a large undercooling.,均一核生成には大きな過冷が必要である。,
+ph002,heterogeneous nucleation,名,不均一核生成,The precipitates formed by heterogeneous nucleation on grain boundaries.,析出物は粒界での不均一核生成によってできた。,
+ph003,critical nucleus,名,臨界核,Only embryos larger than the critical nucleus can grow.,臨界核より大きな胚だけが成長できる。,critical radius 臨界半径
+ph004,nucleation barrier,名,核生成の障壁（活性化エネルギー）,Coherent nuclei have a lower nucleation barrier.,整合核は核生成の障壁が低い。,
+ph005,undercooling,名,過冷（度）,A larger undercooling increases the nucleation rate.,過冷度が大きいほど核生成速度が上がる。,supercooling とも
+ph006,supersaturation,名,過飽和,Rapid solidification produces a supersaturated solid solution.,急速凝固は過飽和固溶体を生む。,supersaturated 形
+ph007,nucleation rate,名,核生成速度,The nucleation rate peaks at intermediate temperatures.,核生成速度は中間温度でピークを示す。,
+ph008,diffusion-controlled,形,拡散律速の,Precipitate growth was diffusion-controlled.,析出物の成長は拡散律速だった。,interface-controlled 界面律速
+ph009,rate-limiting step,名,律速段階,Grain boundary diffusion may be the rate-limiting step.,粒界拡散が律速段階である可能性がある。,rate-determining step とも
+ph010,Ostwald ripening,名,オストワルド成長,The precipitates coarsened by Ostwald ripening.,析出物はオストワルド成長により粗大化した。,
+ph011,LSW theory,名,LSW 理論（粒子粗大化理論）,The coarsening rate was analyzed with LSW theory.,粗大化速度を LSW 理論で解析した。,Lifshitz–Slyozov–Wagner
+ph012,Gibbs–Thomson effect,名,ギブス・トムソン効果,The Gibbs–Thomson effect increases the solubility near small particles.,ギブス・トムソン効果により小さな粒子の近くで溶解度が上がる。,
+ph013,JMAK equation,名,JMAK 式,The recrystallization kinetics were fitted with the JMAK equation.,再結晶の速度論を JMAK 式でフィッティングした。,Johnson–Mehl–Avrami–Kolmogorov / Avrami equation とも
+ph014,Avrami exponent,名,アブラミ指数,An Avrami exponent of about 1 suggests site saturation.,アブラミ指数が約 1 であることはサイト飽和を示唆する。,
+ph015,diffusional transformation,名,拡散型変態,The BCC-to-HCP transformation is diffusional at slow cooling rates.,徐冷では BCC → HCP 変態は拡散型である。,
+ph016,martensitic transformation,名,マルテンサイト変態,Fast quenching may trigger a martensitic transformation in Ti-rich regions.,急冷により Ti リッチ領域でマルテンサイト変態が起こることがある。,
+ph017,diffusionless,形,無拡散の,Martensitic transformations are diffusionless.,マルテンサイト変態は無拡散である。,
+ph018,allotropic transformation,名,同素変態,Pure titanium undergoes an allotropic transformation at 882 °C.,純チタンは 882 °C で同素変態を起こす。,
+ph019,beta transus,名,β 変態点,"Above the beta transus, titanium alloys are fully BCC.",β 変態点以上ではチタン合金は完全に BCC になる。,
+ph020,eutectoid,名・形,共析（の）,A eutectoid reaction forms two solid phases from one.,共析反応では 1 つの固相から 2 つの固相ができる。,
+ph021,peritectic,名・形,包晶（の）,The peritectic reaction involves a liquid and two solids.,包晶反応には液相と 2 つの固相が関わる。,
+ph022,invariant reaction,名,不変反応,Eutectic and peritectic reactions are invariant reactions.,共晶反応と包晶反応は不変反応である。,
+ph023,liquidus,名,液相線（温度）,The liquidus temperature of the alloy is above 2500 °C.,合金の液相線温度は 2500 °C を超える。,
+ph024,solidus,名,固相線（温度）,The heat treatment must stay below the solidus.,熱処理は固相線より下で行う必要がある。,
+ph025,tie line,名,タイライン（連結線）,The phase compositions are given by the ends of the tie line.,各相の組成はタイラインの両端で与えられる。,
+ph026,lever rule,名,てこの原理,Phase fractions were estimated using the lever rule.,相分率はてこの原理で見積もった。,
+ph027,miscibility gap,名,混和性ギャップ（二相分離域）,A miscibility gap leads to phase separation into two bcc phases.,混和性ギャップにより 2 つの bcc 相に分離する。,
+ph028,binodal,名・形,バイノーダル（の）,"Between the binodal and the spinodal, decomposition requires nucleation.",バイノーダルとスピノーダルの間では、分解に核生成が必要である。,
+ph029,spinodal,名・形,スピノーダル（の）,"Inside the spinodal, small fluctuations grow spontaneously.",スピノーダル内部では小さなゆらぎが自発的に成長する。,
+ph030,uphill diffusion,名,上り坂拡散,Spinodal decomposition involves uphill diffusion.,スピノーダル分解は上り坂拡散を伴う。,
+ph031,chemical potential,名,化学ポテンシャル,Atoms diffuse down the chemical potential gradient.,原子は化学ポテンシャルの勾配を下るように拡散する。,
+ph032,activity,名,活量,The activity of oxygen controls oxidation.,酸素の活量が酸化を支配する。,
+ph033,free energy curve,名,自由エネルギー曲線,The common tangent to the free energy curves gives the equilibrium compositions.,自由エネルギー曲線の共通接線が平衡組成を与える。,common tangent 共通接線
+ph034,equilibrium phase fraction,名,平衡相分率,The calculation predicted an equilibrium phase fraction of 15% HCP at 800 °C.,計算は 800 °C で HCP の平衡相分率 15% を予測した。,
+ph035,thermodynamic database,名,熱力学データベース,The prediction depends on the quality of the thermodynamic database.,予測は熱力学データベースの質に左右される。,
+ph036,step calculation,名,ステップ計算（温度ごとの相分率計算）,A step calculation showed the phase fractions as a function of temperature.,ステップ計算で温度ごとの相分率を示した。,property diagram とも
+ph037,Scheil simulation,名,シャイル計算（非平衡凝固計算）,Scheil simulations predicted strong segregation of Mo and Ta.,シャイル計算は Mo と Ta の強い偏析を予測した。,Scheil–Gulliver
+ph038,partition coefficient,名,分配係数,Elements with a partition coefficient above 1 are enriched in the dendrite cores.,分配係数が 1 を超える元素はデンドライト芯に濃化する。,k = Cs/Cl
+ph039,interdendritic,形,デンドライト間の,Hf and Ti segregated to the interdendritic regions.,Hf と Ti はデンドライト間領域に偏析した。,
+ph040,dendrite core,名,デンドライト芯,The dendrite cores were enriched in Ta and Mo.,デンドライト芯は Ta と Mo に富んでいた。,
+ph041,constitutional undercooling,名,組成的過冷,Constitutional undercooling causes the planar front to break down.,組成的過冷により平滑な凝固界面が崩れる。,
+ph042,G/R ratio,名,G/R 比（温度勾配と凝固速度の比）,A high G/R ratio favors columnar growth.,G/R 比が高いと柱状成長が有利になる。,"""G over R"" と読む"
+ph043,columnar-to-equiaxed transition,名,柱状晶–等軸晶遷移（CET）,Adding inoculants can trigger the columnar-to-equiaxed transition.,接種剤の添加で柱状晶–等軸晶遷移が起こり得る。,略 CET
+ph044,diffusion couple,名,拡散対,Interdiffusion coefficients were measured with diffusion couples.,相互拡散係数は拡散対で測定した。,
+ph045,tracer diffusion,名,トレーサー拡散,Tracer diffusion data for HEAs are still limited.,HEA のトレーサー拡散データはまだ少ない。,
+ph046,self-diffusion,名,自己拡散,Self-diffusion in Ta is very slow because of its high melting point.,Ta は融点が高いため自己拡散が非常に遅い。,
+ph047,diffusion distance,名,拡散距離,The diffusion distance can be estimated as the square root of Dt.,拡散距離は √(Dt) で見積もれる。,"""square root of D t"" と読む"
+ph048,Fick's law,名,フィックの法則,Fick's second law describes how the concentration profile changes with time.,フィックの第二法則は濃度分布の時間変化を表す。,first law 第一法則
+ph049,concentration gradient,名,濃度勾配,A steep concentration gradient remained after a short anneal.,短時間の焼鈍後も急な濃度勾配が残った。,
+ph050,concentration profile,名,濃度プロファイル,The EDS line scan shows the concentration profile across the boundary.,EDS ラインスキャンは境界をまたぐ濃度プロファイルを示す。,
+ph051,grain boundary diffusion,名,粒界拡散,Grain boundary diffusion is much faster than lattice diffusion.,粒界拡散は格子拡散よりはるかに速い。,
+ph052,lattice diffusion,名,格子拡散（体拡散）,At high temperatures lattice diffusion dominates.,高温では格子拡散が支配的になる。,bulk diffusion / volume diffusion
+ph053,pipe diffusion,名,パイプ拡散（転位芯拡散）,Pipe diffusion along dislocations accelerates coarsening.,転位に沿ったパイプ拡散が粗大化を加速する。,
+ph054,vacancy mechanism,名,空孔機構,Substitutional atoms diffuse by the vacancy mechanism.,置換型原子は空孔機構で拡散する。,
+ph055,Kirkendall effect,名,カーケンドール効果,Kirkendall voids formed on the side of the faster-diffusing element.,速く拡散する元素の側にカーケンドールボイドが生じた。,
+ph056,pre-exponential factor,名,頻度因子（前指数因子）,The pre-exponential factor D0 was obtained from the Arrhenius plot.,頻度因子 D0 はアレニウスプロットから求めた。,
+ph057,Boltzmann constant,名,ボルツマン定数,Here k is the Boltzmann constant.,ここで k はボルツマン定数である。,
+ph058,gas constant,名,気体定数,"R is the gas constant, 8.314 J/(mol·K).",R は気体定数 8.314 J/(mol·K) である。,"""joules per mole kelvin"""
+ph059,phase boundary,名,相境界（状態図上の境界線）,The composition lies close to the phase boundary at 1000 °C.,その組成は 1000 °C で相境界に近い。,
+ph060,two-phase region,名,二相領域,Annealing in the two-phase region produced BCC plus HCP.,二相領域での焼鈍で BCC と HCP の二相になった。,
+ph061,isopleth,名,等組成断面図（アイソプレス）,An isopleth was calculated by varying the Hf content.,Hf 量を変えて等組成断面図を計算した。,
+ph062,isothermal section,名,等温断面図,The ternary isothermal section at 1200 °C is shown in Fig. 2.,1200 °C の三元系等温断面図を図 2 に示す。,
+ph063,ternary,形,三元系の,The Nb–Mo–Ta ternary system forms a continuous solid solution.,Nb–Mo–Ta 三元系は全率固溶体を形成する。,binary 二元系・quaternary 四元系
+ph064,quinary,形,五元系の,HfMoNbTaTi is a quinary alloy.,HfMoNbTaTi は五元系合金である。,
+ph065,continuous solid solution,名,全率固溶体,Nb and Ta form a continuous solid solution.,Nb と Ta は全率固溶体を作る。,complete solid solubility
+ph066,precipitation sequence,名,析出シーケンス（析出の順序）,The precipitation sequence was B2 first and then HCP.,析出は B2、その後 HCP の順だった。,
+ph067,grain boundary precipitation,名,粒界析出,Grain boundary precipitation can cause embrittlement.,粒界析出は脆化を引き起こし得る。,
+ph068,discontinuous precipitation,名,不連続析出（セル状析出）,Discontinuous precipitation started from the grain boundaries.,不連続析出が粒界から始まった。,cellular precipitation とも
+ph069,continuous precipitation,名,連続析出,Continuous precipitation occurred uniformly inside the grains.,粒内で一様に連続析出が起こった。,
+ph070,Widmanstätten,形,ウィドマンシュテッテン状の,Widmanstätten HCP laths formed inside the BCC grains.,BCC 粒内にウィドマンシュテッテン状の HCP ラスが形成された。,発音 /ˈvɪdmənʃtɛtən/
+ph071,lath,名,ラス（細長い板状組織）,The HCP phase appeared as fine laths.,HCP 相は微細なラスとして現れた。,
+ph072,lamellar,形,ラメラ状の（層状の）,A lamellar structure formed after slow cooling.,徐冷後にラメラ組織が形成された。,lamella 単数・lamellae 複数
+ph073,dissolution temperature,名,固溶温度（溶解温度）,The precipitates dissolved above their dissolution temperature.,析出物は固溶温度以上で溶解した。,
+ph074,reversion,名,復元（析出物の再固溶）,Reversion of the precipitates occurred at 1200 °C.,1200 °C で析出物の再固溶が起こった。,
+ph075,heat capacity,名,熱容量（比熱）,The heat capacity was measured by DSC.,熱容量は DSC で測定した。,specific heat 比熱
+ph076,latent heat,名,潜熱,Latent heat is released during solidification.,凝固中に潜熱が放出される。,
+ph077,exothermic,形,発熱の,An exothermic peak indicates precipitation.,発熱ピークは析出を示す。,
+ph078,endothermic,形,吸熱の,The endothermic peak corresponds to the dissolution of the precipitates.,吸熱ピークは析出物の溶解に対応する。,
+ph079,onset temperature,名,開始温度（オンセット温度）,The onset temperature of the peak shifted with the heating rate.,ピークの開始温度は昇温速度とともに移動した。,
+ph080,Kissinger method,名,キッシンジャー法,The activation energy was estimated by the Kissinger method.,活性化エネルギーはキッシンジャー法で見積もった。,
+ph081,dilatometry,名,熱膨張測定（ディラトメトリー）,Phase transformations were detected by dilatometry.,相変態は熱膨張測定で検出した。,dilatometer 測定装置
+ph082,thermal expansion coefficient,名,熱膨張係数,A mismatch in the thermal expansion coefficient causes residual stress.,熱膨張係数の不一致が残留応力を生む。,略 CTE
+ph083,ideal solution,名,理想溶体,An ideal solution has zero mixing enthalpy.,理想溶体の混合エンタルピーはゼロである。,
+ph084,regular solution model,名,正則溶体モデル,The regular solution model includes an interaction parameter.,正則溶体モデルは相互作用パラメータを含む。,
+ph085,interaction parameter,名,相互作用パラメータ,A positive interaction parameter favors phase separation.,正の相互作用パラメータは相分離を促す。,
+ph086,first-principles calculation,名,第一原理計算,First-principles calculations predicted the stability of the B2 phase.,第一原理計算で B2 相の安定性を予測した。,ab initio calculation とも
+ph087,phase-field simulation,名,フェーズフィールド法（シミュレーション）,Phase-field simulations reproduced the coarsening behavior.,フェーズフィールド法で粗大化挙動を再現した。,

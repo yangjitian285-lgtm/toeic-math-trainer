@@ -67,7 +67,7 @@ export function GuidePage() {
       </div>
 
       <div className="card">
-        <h2 className="section-title">9 段階のカリキュラム（単語）</h2>
+        <h2 className="section-title">{STAGES.length} 段階のカリキュラム（単語）</h2>
         <div className="stage-grid">
           {STAGES.map((s) => (
             <div key={s.key} className="stage-box" style={{ borderTopColor: s.color }}>

@@ -1,4 +1,4 @@
-import type { DeckKey, StageKey } from './content';
+import { ALL_STAGE_KEYS, type DeckKey, type StageKey } from './content';
 
 /** 練習の種類（間隔反復以外の記録） */
 export type PracticeKind = 'listening' | 'shadowing' | 'dictation' | 'rehearsal' | 'speaking';
@@ -40,6 +40,8 @@ export interface Settings {
   rate: number;
   goalMinutes: number;
   focus: StageKey[];
+  /** focus を保存した時点で存在した段階（後から追加した段階を自動で範囲に入れるため） */
+  knownStages?: StageKey[];
   talkDate: string; // 発表予定日 YYYY-MM-DD（空なら未設定）
   autoplay: boolean;
 }
@@ -49,7 +51,7 @@ export const DEFAULT_SETTINGS: Settings = {
   newPerDay: 20,
   rate: 1.0,
   goalMinutes: 30,
-  focus: ['basic', 'academic', 'science', 'materials', 'heat', 'am', 'hea', 'charac', 'paper'],
+  focus: [...ALL_STAGE_KEYS],
   talkDate: '',
   autoplay: true,
 };
@@ -63,6 +65,9 @@ interface Payload {
   practices: PracticeRow[];
   notes: Record<string, string>;
 }
+
+/** 段階を追加する前（2026-12-16 公開版）の段階 */
+const LEGACY_STAGES: StageKey[] = ['basic', 'academic', 'science', 'materials', 'heat', 'am', 'hea', 'charac', 'paper'];
 
 export const STORAGE_KEY = 'research_english_v1';
 const APP_ID = 'research-english-trainer';
@@ -119,11 +124,16 @@ export class Store {
   }
 
   settings(): Settings {
-    return { ...DEFAULT_SETTINGS, ...this.data.settings };
+    const s = { ...DEFAULT_SETTINGS, ...this.data.settings };
+    // 後から追加した段階は、以前に保存した学習範囲にも自動で含める
+    const known = s.knownStages ?? LEGACY_STAGES;
+    const added = ALL_STAGE_KEYS.filter((k) => !known.includes(k) && !s.focus.includes(k));
+    return added.length > 0 ? { ...s, focus: [...s.focus, ...added] } : s;
   }
 
   setSettings(values: Partial<Settings>): void {
-    this.data.settings = { ...this.data.settings, ...values };
+    const extra = values.focus ? { knownStages: [...ALL_STAGE_KEYS] } : {};
+    this.data.settings = { ...this.data.settings, ...values, ...extra };
     this.save();
   }
 

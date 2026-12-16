@@ -67,3 +67,30 @@ ht065,pinning,名,ピン止め,Pinning by particles stabilizes the grain structu
 ht066,growth kinetics,名,成長速度論,The grain growth kinetics were described by d^n − d0^n = kt.,粒成長速度論は d^n − d0^n = kt で記述した。,
 ht067,time exponent,名,時間指数,The time exponent n was close to 3.,時間指数 n は 3 に近かった。,grain growth exponent 粒成長指数
 ht068,post-processing,名,後処理,Post-processing is necessary for most AM parts.,ほとんどの AM 部品には後処理が必要である。,
+ht069,water quenching,名,水焼入れ（水冷）,Water quenching retained the high-temperature BCC phase.,水焼入れで高温の BCC 相を残留させた。,略 WQ
+ht070,air cooling,名,空冷,Air cooling was too slow to suppress precipitation.,空冷では析出を抑えるには遅すぎた。,略 AC
+ht071,cooling medium,名,冷却媒体,The cooling medium affects the quenching rate.,冷却媒体は焼入れ速度に影響する。,
+ht072,break the tube,句,（焼入れ時に）石英管を割る,The quartz tube was broken in water to ensure rapid quenching.,急冷のため水中で石英管を割った。,
+ht073,CCT diagram,名,CCT 図（連続冷却変態図）,A CCT diagram is more relevant to the AM process than a TTT diagram.,AM プロセスには TTT 図より CCT 図の方が適している。,continuous cooling transformation
+ht074,two-step heat treatment,名,二段熱処理,A two-step heat treatment produced fine precipitates in recrystallized grains.,二段熱処理により再結晶粒内に微細な析出物ができた。,
+ht075,peak aging,名,ピーク時効,Peak aging was reached after 10 h at 700 °C.,700 °C・10 時間でピーク時効に達した。,peak-aged 形
+ht076,underaging,名,亜時効,Underaged samples contain fine shearable precipitates.,亜時効の試料は微細で転位に切られやすい析出物を含む。,underaged 形
+ht077,age hardening,名,時効硬化,Age hardening was observed between 600 and 800 °C.,600〜800 °C で時効硬化が観察された。,
+ht078,isochronal annealing,名,等時焼鈍,Isochronal annealing for 1 h was performed from 600 to 1400 °C.,600〜1400 °C で 1 時間の等時焼鈍を行った。,isothermal annealing 等温焼鈍
+ht079,static recrystallization,名,静的再結晶,Static recrystallization occurred during annealing after deformation.,変形後の焼鈍中に静的再結晶が起こった。,略 SRX
+ht080,recrystallization temperature,名,再結晶温度,The recrystallization temperature is roughly 0.4 to 0.5 Tm.,再結晶温度はおおよそ 0.4〜0.5 Tm である。,Tm 融点
+ht081,recrystallization nucleus,名,再結晶核,Recrystallization nuclei formed near the melt pool boundaries.,再結晶核は溶融池境界の付近で形成された。,複数形 nuclei
+ht082,strain-induced boundary migration,名,ひずみ誘起粒界移動（SIBM）,Strain-induced boundary migration was observed at high-angle boundaries.,大角粒界でひずみ誘起粒界移動が観察された。,略 SIBM
+ht083,grain boundary mobility,名,粒界易動度,Solute drag reduces the grain boundary mobility.,溶質ドラッグは粒界易動度を下げる。,
+ht084,grain growth exponent,名,粒成長指数,The grain growth exponent n was about 3.,粒成長指数 n は約 3 だった。,d^n − d0^n = kt
+ht085,limiting grain size,名,限界粒径（ゼナー限界）,The Zener limiting grain size depends on the particle size and fraction.,ゼナー限界粒径は粒子のサイズと分率に依存する。,
+ht086,thermal history,名,熱履歴,The as-built microstructure reflects a complex thermal history.,造形まま組織は複雑な熱履歴を反映している。,
+ht087,intrinsic heat treatment,名,（造形中の）内在的熱処理,Repeated reheating acts as an intrinsic heat treatment during the build.,繰り返しの再加熱は造形中の内在的熱処理として働く。,in situ heat treatment とも
+ht088,temperature uniformity,名,温度均一性,The temperature uniformity in the furnace was within ±3 °C.,炉内の温度均一性は ±3 °C 以内だった。,
+ht089,heat treatment schedule,名,熱処理工程（スケジュール）,The heat treatment schedule is summarized in Table 2.,熱処理工程を表 2 にまとめる。,heat treatment route とも
+ht090,sub-solvus,形,ソルバス以下の,Sub-solvus annealing retained the precipitates.,ソルバス以下の焼鈍では析出物が残った。,
+ht091,super-solvus,形,ソルバス以上の,Super-solvus annealing dissolved all the precipitates.,ソルバス以上の焼鈍ですべての析出物が溶けた。,
+ht092,oxide scale,名,酸化スケール（高温酸化皮膜）,The oxide scale was removed by grinding.,酸化スケールは研削で除去した。,
+ht093,internal oxidation,名,内部酸化,Internal oxidation of Hf occurred near the surface.,表面付近で Hf の内部酸化が起こった。,
+ht094,pesting,名,ペスト酸化（中温での粉化酸化）,Mo-containing alloys may suffer from pesting at intermediate temperatures.,Mo を含む合金は中温でペスト酸化を起こすことがある。,
+ht095,volatile oxide,名,揮発性酸化物,MoO3 becomes a volatile oxide above about 700 °C.,MoO3 は約 700 °C 以上で揮発性の酸化物になる。,

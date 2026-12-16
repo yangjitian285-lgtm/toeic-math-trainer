@@ -1,0 +1,115 @@
+id,word,pos,meaning,example,example_ja,note
+lb001,tube furnace,名,管状炉,The encapsulated samples were annealed in a tube furnace.,封入した試料は管状炉で焼鈍した。,
+lb002,muffle furnace,名,マッフル炉（箱型電気炉）,Oxidation tests were carried out in a muffle furnace in air.,酸化試験は大気中のマッフル炉で行った。,box furnace とも
+lb003,vacuum furnace,名,真空炉,A vacuum furnace was used to avoid oxidation during annealing.,焼鈍中の酸化を避けるため真空炉を用いた。,
+lb004,arc melter,名,アーク溶解炉,Reference ingots were prepared in an arc melter under argon.,比較用インゴットはアルゴン中でアーク溶解炉により作製した。,flip and remelt 裏返して再溶解する
+lb005,heating element,名,発熱体（ヒーター）,The tungsten heating element limits the maximum temperature to 1800 °C.,タングステン発熱体のため最高温度は 1800 °C に制限される。,
+lb006,temperature controller,名,温度調節器,The temperature controller was calibrated with an external thermocouple.,温度調節器は外部の熱電対で校正した。,
+lb007,setpoint,名,設定値（設定温度）,The furnace overshot the setpoint by about 5 °C.,炉は設定温度を約 5 °C 行き過ぎた。,overshoot 行き過ぎる
+lb008,ramp rate,名,昇温速度（ランプ速度）,We used a ramp rate of 10 °C/min up to the holding temperature.,保持温度までの昇温速度は 10 °C/min とした。,heating rate とほぼ同じ意味
+lb009,hot zone,名,均熱帯（ホットゾーン）,Samples were placed in the center of the hot zone.,試料は均熱帯の中央に置いた。,
+lb010,quartz tube,名,石英管,The specimens were sealed in a quartz tube backfilled with argon.,試料はアルゴンを再充填した石英管に封入した。,backfill 再充填する
+lb011,crucible,名,るつぼ,The powder was placed in an alumina crucible for the DSC run.,DSC 測定では粉末をアルミナるつぼに入れた。,発音 /ˈkruːsɪbl/
+lb012,getter,名,ゲッター（残留酸素の吸収材）,A titanium getter was melted before each alloy to absorb residual oxygen.,残留酸素を吸収させるため、各合金の前にチタンゲッターを溶解した。,
+lb013,rotary pump,名,ロータリーポンプ（油回転ポンプ）,The chamber was first evacuated with a rotary pump.,チャンバーはまずロータリーポンプで排気した。,roughing pump 粗引きポンプ
+lb014,turbomolecular pump,名,ターボ分子ポンプ,A turbomolecular pump reached a base pressure of 10^-4 Pa.,ターボ分子ポンプで到達圧力 10^-4 Pa に達した。,略 TMP
+lb015,base pressure,名,到達圧力,The base pressure before backfilling was below 5 × 10^-3 Pa.,再充填前の到達圧力は 5 × 10^-3 Pa 未満だった。,
+lb016,evacuate,動,排気する（真空に引く）,The tube was evacuated and purged with argon three times.,管を排気してアルゴンで置換する操作を 3 回繰り返した。,
+lb017,purge,動,（ガスで）置換する・パージする,The build chamber was purged with argon until the oxygen level dropped below 0.1%.,酸素濃度が 0.1% を下回るまで造形チャンバーをアルゴンでパージした。,
+lb018,high-purity argon,名,高純度アルゴン,High-purity argon (99.999%) was used as the protective gas.,保護ガスには高純度アルゴン（99.999%）を用いた。,99.999% は five nines とも言う
+lb019,gas cylinder,名,ガスボンベ,Always secure gas cylinders to the wall with a chain.,ガスボンベは必ずチェーンで壁に固定すること。,
+lb020,pressure regulator,名,減圧弁（レギュレーター）,Check the pressure regulator before opening the cylinder valve.,ボンベのバルブを開ける前に減圧弁を確認する。,
+lb021,flow rate,名,流量,The argon flow rate was set to 2 L/min.,アルゴン流量は 2 L/min に設定した。,
+lb022,mass flow controller,名,マスフローコントローラー,A mass flow controller kept the gas flow constant.,マスフローコントローラーでガス流量を一定に保った。,略 MFC
+lb023,oxygen sensor,名,酸素センサー（酸素濃度計）,The oxygen sensor reads below 100 ppm during the build.,造形中、酸素センサーの値は 100 ppm 未満である。,
+lb024,vacuum gauge,名,真空計,The vacuum gauge showed 3 Pa after ten minutes of pumping.,10 分排気した後、真空計は 3 Pa を示した。,gauge の発音 /ɡeɪdʒ/
+lb025,leak,名・動,リーク（漏れ）・漏れる,A small leak in the chamber caused oxygen contamination.,チャンバーのわずかなリークが酸素汚染の原因だった。,leak test リークチェック
+lb026,glove box,名,グローブボックス,The fine powder was handled in an argon-filled glove box.,微粉末はアルゴン置換したグローブボックス内で扱った。,
+lb027,desiccator,名,デシケーター（乾燥保管容器）,Polished samples were stored in a desiccator.,研磨済みの試料はデシケーターで保管した。,
+lb028,galvanometer scanner,名,ガルバノスキャナー,The laser beam is steered by a galvanometer scanner.,レーザービームはガルバノスキャナーで走査される。,
+lb029,fiber laser,名,ファイバーレーザー,The system is equipped with a 400 W ytterbium fiber laser.,装置は 400 W のイッテルビウムファイバーレーザーを搭載している。,
+lb030,laser spot size,名,レーザースポット径,The laser spot size was approximately 70 μm.,レーザースポット径は約 70 μm だった。,beam diameter とも
+lb031,powder hopper,名,粉末ホッパー（粉末供給容器）,The powder hopper was refilled before the second build.,2 回目の造形前に粉末ホッパーを補充した。,
+lb032,substrate,名,基板（ベースプレート）,The parts were built on a titanium substrate.,部品はチタン基板上に造形した。,build plate とほぼ同じ意味
+lb033,wire electrical discharge machining,名,ワイヤ放電加工,The parts were removed from the plate by wire electrical discharge machining.,部品はワイヤ放電加工でプレートから切り離した。,略 wire EDM
+lb034,sieve,名・動,ふるい・ふるい分ける,The used powder was sieved through a 63 μm mesh before reuse.,使用済み粉末は再利用前に 63 μm メッシュでふるった。,発音 /sɪv/
+lb035,powder recycling,名,粉末の再利用,Oxygen content increases with repeated powder recycling.,粉末を繰り返し再利用すると酸素量が増える。,
+lb036,build job,名,造形ジョブ（1 回の造形）,Each build job took about eight hours.,1 回の造形ジョブに約 8 時間かかった。,
+lb037,slicing software,名,スライスソフト,The CAD model was sliced into 30 μm layers with slicing software.,CAD モデルをスライスソフトで 30 μm の層に分割した。,
+lb038,CAD model,名,CAD モデル（3 次元設計データ）,Cubes of 10 mm were designed as a CAD model.,10 mm の立方体を CAD モデルとして設計した。,STL file STL ファイル
+lb039,precision cutter,名,精密切断機,Cross sections were cut with a precision cutter and a diamond blade.,断面はダイヤモンドブレード付きの精密切断機で切り出した。,
+lb040,lathe,名,旋盤,Tensile bars were machined on a lathe.,引張試験片は旋盤で加工した。,発音 /leɪð/
+lb041,milling machine,名,フライス盤,The surfaces were flattened on a milling machine.,表面はフライス盤で平らにした。,
+lb042,dog-bone specimen,名,ドッグボーン形試験片,Dog-bone specimens with a gauge length of 10 mm were prepared.,標点距離 10 mm のドッグボーン形試験片を作製した。,
+lb043,analytical balance,名,分析天秤（精密天秤）,Samples were weighed on an analytical balance with 0.1 mg precision.,試料は 0.1 mg 精度の分析天秤で秤量した。,weigh 秤量する
+lb044,caliper,名,ノギス,The dimensions were measured with a digital caliper.,寸法はデジタルノギスで測った。,calipers と複数形でも言う
+lb045,micrometer,名,マイクロメーター,The foil thickness was checked with a micrometer.,箔の厚さはマイクロメーターで確認した。,単位の μm（マイクロメートル）と同じ綴り
+lb046,ultrasonic cleaner,名,超音波洗浄機,Samples were cleaned in ethanol in an ultrasonic cleaner.,試料は超音波洗浄機でエタノール洗浄した。,
+lb047,fume hood,名,ドラフト（局所排気装置）,Etching with hydrofluoric acid must be done in a fume hood.,フッ化水素酸でのエッチングは必ずドラフト内で行う。,英語で draft とは言わない
+lb048,hot plate,名,ホットプレート,The mounting resin was cured on a hot plate.,埋込樹脂はホットプレートで硬化させた。,cure 硬化させる
+lb049,load cell,名,ロードセル（荷重計）,The load was recorded by a 50 kN load cell.,荷重は 50 kN のロードセルで記録した。,
+lb050,extensometer,名,伸び計,Strain was measured with a clip-on extensometer.,ひずみはクリップ式伸び計で測定した。,
+lb051,crosshead,名,クロスヘッド,Tests were run at a constant crosshead speed of 0.1 mm/min.,試験はクロスヘッド速度一定 0.1 mm/min で行った。,
+lb052,universal testing machine,名,万能試験機,Compression tests were done on a universal testing machine.,圧縮試験は万能試験機で行った。,
+lb053,hardness tester,名,硬さ試験機,A Vickers hardness tester with a 1 kgf load was used.,荷重 1 kgf のビッカース硬さ試験機を用いた。,
+lb054,indenter,名,圧子,The diamond indenter leaves a square-based pyramid mark.,ダイヤモンド圧子は四角錐の圧痕を残す。,
+lb055,dwell time,名,（荷重の）保持時間,The load was applied with a dwell time of 15 s.,荷重保持時間 15 秒で負荷した。,熱処理の holding time と使い分ける
+lb056,electron gun,名,電子銃,A field-emission electron gun provides a bright and stable beam.,電界放出型の電子銃は明るく安定したビームを出す。,
+lb057,field emission,名,電界放出,We used a field emission SEM for high-resolution imaging.,高分解能観察には電界放出形 SEM を用いた。,FE-SEM
+lb058,objective lens,名,対物レンズ,The objective lens focuses the beam onto the sample.,対物レンズがビームを試料上に集束させる。,
+lb059,aperture,名,絞り,A smaller objective aperture improves the depth of field.,小さい対物絞りで被写界深度が上がる。,
+lb060,detector,名,検出器,A backscattered electron detector was used for compositional contrast.,組成コントラストには反射電子検出器を使った。,
+lb061,stage,名,（顕微鏡の）ステージ・試料台,The stage was tilted by 70° for EBSD.,EBSD のためステージを 70° 傾けた。,tilt 傾ける
+lb062,sample holder,名,試料ホルダー,The TEM foil was loaded into a double-tilt holder.,TEM 薄膜を二軸傾斜ホルダーに装着した。,
+lb063,chamber,名,チャンバー（試料室）,Wait until the chamber is fully vented before opening the door.,ドアを開ける前に、チャンバーが完全に大気開放されるまで待つ。,
+lb064,vent,動,大気開放する（ベントする）,Vent the chamber before exchanging the sample.,試料交換の前にチャンバーをベントする。,
+lb065,pump down,動,真空引きする,It takes about five minutes to pump down the SEM chamber.,SEM のチャンバーを真空引きするのに約 5 分かかる。,
+lb066,conductive tape,名,導電性テープ（カーボンテープ）,The sample was fixed to the stub with conductive carbon tape.,試料は導電性カーボンテープで試料台に固定した。,stub SEM の試料台
+lb067,sputter coater,名,スパッタコーター（導電コーティング装置）,Non-conductive samples were coated in a sputter coater.,導電性のない試料はスパッタコーターでコーティングした。,
+lb068,X-ray tube,名,X 線管,A Cu X-ray tube was operated at 40 kV and 40 mA.,Cu の X 線管を 40 kV・40 mA で使用した。,
+lb069,goniometer,名,ゴニオメーター（測角器）,The goniometer rotates the sample and the detector synchronously.,ゴニオメーターが試料と検出器を同期して回転させる。,
+lb070,monochromator,名,モノクロメーター,A monochromator removes the Kβ radiation.,モノクロメーターで Kβ 線を除去する。,
+lb071,liquid nitrogen,名,液体窒素,Modern EDS detectors no longer need liquid nitrogen cooling.,最近の EDS 検出器は液体窒素による冷却を必要としない。,略 LN2
+lb072,silicon drift detector,名,シリコンドリフト検出器（SDD）,A silicon drift detector allows fast EDS mapping.,シリコンドリフト検出器により高速な EDS マッピングが可能になる。,略 SDD
+lb073,user manual,名,取扱説明書,Read the user manual before operating the FIB.,FIB を操作する前に取扱説明書を読むこと。,
+lb074,maintenance,名,メンテナンス・保守,The SEM is unavailable this week due to maintenance.,SEM は今週メンテナンスのため使用できない。,
+lb075,malfunction,名・動,故障・誤作動（する）,The furnace malfunctioned and the run had to be repeated.,炉が誤作動したため、実験をやり直す必要があった。,
+lb076,troubleshoot,動,不具合の原因を探して直す,We spent a day troubleshooting the vacuum leak.,真空リークの原因究明に 1 日かかった。,
+lb077,book,動,（装置を）予約する,I booked the TEM for Thursday afternoon.,木曜午後に TEM を予約した。,reserve とも
+lb078,operator,名,オペレーター（装置担当者）,Ask the operator before changing the accelerating voltage.,加速電圧を変える前に担当者に確認すること。,
+lb079,logbook,名,使用記録簿（ログブック）,Record the run conditions in the instrument logbook.,装置の使用記録簿に実験条件を記入する。,
+lb080,lab notebook,名,実験ノート,Write every heat treatment condition in your lab notebook.,熱処理条件はすべて実験ノートに書く。,
+lb081,safety data sheet,名,安全データシート（SDS）,Check the safety data sheet before using a new etchant.,新しいエッチング液を使う前に SDS を確認する。,略 SDS
+lb082,personal protective equipment,名,保護具（PPE）,Wear personal protective equipment such as goggles and gloves.,ゴーグルや手袋などの保護具を着用する。,略 PPE
+lb083,safety goggles,名,保護メガネ,Safety goggles are mandatory when handling acids.,酸を扱うときは保護メガネが必須である。,
+lb084,nitrile gloves,名,ニトリル手袋,Wear nitrile gloves when handling the powder.,粉末を扱うときはニトリル手袋を着用する。,
+lb085,respirator,名,防じんマスク（呼吸用保護具）,A respirator is required when sieving fine metal powder.,細かい金属粉末をふるうときは防じんマスクが必要である。,
+lb086,hazardous,形,危険な・有害な,Fine titanium powder is hazardous because it can ignite.,微細なチタン粉末は発火し得るので危険である。,hazard 名
+lb087,flammable,形,可燃性の・燃えやすい,Metal powders can be highly flammable in air.,金属粉末は大気中で非常に燃えやすいことがある。,inflammable も同じ意味
+lb088,pyrophoric,形,自然発火性の,Some fine metal powders are pyrophoric.,微細な金属粉末の中には自然発火性のものがある。,
+lb089,waste disposal,名,廃棄物処理,Follow the waste disposal rules for used etchant.,使用済みのエッチング液は廃液処理のルールに従う。,waste liquid 廃液
+lb090,hydrofluoric acid,名,フッ化水素酸,Hydrofluoric acid requires special training and calcium gluconate gel.,フッ化水素酸の取扱いには特別な講習とグルコン酸カルシウムゲルが必要である。,略 HF
+lb091,ethanol,名,エタノール,Rinse the sample with ethanol and dry it with a blower.,試料をエタノールですすぎ、ブロワーで乾かす。,発音 /ˈeθənɒl/
+lb092,acetone,名,アセトン,Degrease the surface with acetone.,アセトンで表面を脱脂する。,degrease 脱脂する
+lb093,tweezers,名,ピンセット,Handle the TEM grid with fine tweezers.,TEM グリッドは先の細いピンセットで扱う。,英語で pincette とはほぼ言わない
+lb094,spatula,名,スパチュラ（薬さじ）,Use a clean spatula to transfer the powder.,粉末は清潔なスパチュラで移す。,
+lb095,beaker,名,ビーカー,Prepare the etchant in a plastic beaker.,エッチング液はプラスチックビーカーで調製する。,
+lb096,pipette,名,ピペット,Add the acid drop by drop with a pipette.,酸はピペットで一滴ずつ加える。,
+lb097,graduated cylinder,名,メスシリンダー,Measure 100 mL of water with a graduated cylinder.,メスシリンダーで水 100 mL を量る。,英国では measuring cylinder
+lb098,pyrometer,名,放射温度計,The surface temperature was monitored with a two-color pyrometer.,表面温度は二色放射温度計で監視した。,
+lb099,infrared camera,名,赤外線カメラ,An infrared camera recorded the melt pool temperature.,赤外線カメラで溶融池の温度を記録した。,thermal camera とも
+lb100,high-speed camera,名,高速度カメラ,Spatter ejection was captured with a high-speed camera.,スパッタの飛散を高速度カメラで捉えた。,
+lb101,data logger,名,データロガー,The temperature was recorded every second by a data logger.,温度はデータロガーで 1 秒ごとに記録した。,
+lb102,power supply,名,電源,The power supply for the furnace tripped during the run.,実験中に炉の電源が落ちた。,trip （ブレーカーが）落ちる
+lb103,cooling water,名,冷却水,Turn on the cooling water before starting the furnace.,炉を起動する前に冷却水を流す。,
+lb104,chiller,名,チラー（冷却水循環装置）,The chiller keeps the laser at a constant temperature.,チラーがレーザーを一定温度に保つ。,
+lb105,interlock,名,インターロック（安全装置）,The door interlock stops the laser when the chamber is opened.,チャンバーを開けると、ドアのインターロックがレーザーを止める。,
+lb106,calibration standard,名,校正用標準試料,A silicon calibration standard was measured before each XRD session.,毎回の XRD 測定の前にシリコン標準試料を測った。,
+lb107,reference sample,名,参照試料（比較試料）,An arc-melted ingot served as a reference sample.,アーク溶解インゴットを参照試料とした。,
+lb108,consumables,名,消耗品,Polishing cloths and cutting blades are expensive consumables.,研磨布や切断刃は高価な消耗品だ。,
+lb109,spare part,名,予備部品・交換部品,We ordered a spare filament for the SEM.,SEM の予備フィラメントを注文した。,
+lb110,filament,名,フィラメント（電子源）,The tungsten filament burned out after 100 hours.,タングステンフィラメントは 100 時間で切れた。,burn out 切れる
+lb111,label,動,ラベルを付ける,Label each sample with its build number and position.,各試料に造形番号と位置のラベルを付ける。,発音 /ˈleɪbl/
+lb112,tolerance,名,公差・許容差,The cubes were machined to a tolerance of ±0.05 mm.,立方体は ±0.05 mm の公差で加工した。,
+lb113,jig,名,治具（ジグ）,A jig was used to hold the samples at the same angle.,試料を同じ角度で保持するために治具を用いた。,fixture とも
+lb114,downtime,名,（装置の）停止時間,The laser replacement caused two weeks of downtime.,レーザー交換で装置が 2 週間止まった。,

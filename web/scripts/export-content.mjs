@@ -9,7 +9,10 @@ const dataDir = path.resolve(webDir, '..', 'data');
 const outFile = path.resolve(webDir, 'src', 'data', 'content.json');
 
 /** 学習段階の順番（基礎 → 研究発表）。vocab/<stage>.csv と対応。 */
-const STAGES = ['basic', 'academic', 'science', 'materials', 'heat', 'am', 'hea', 'charac', 'paper'];
+const STAGES = [
+  'basic', 'academic', 'science', 'lab', 'materials', 'cryst', 'defect', 'phase',
+  'heat', 'deform', 'am', 'hea', 'prep', 'charac', 'data', 'paper',
+];
 const BASIC_TIER = { 400: 1, 600: 2, 730: 3, 860: 4 };
 
 function parseCSV(text) {
