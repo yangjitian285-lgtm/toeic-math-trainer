@@ -25,7 +25,7 @@
 - [x] core/（content, store, engine）, components/（CardSession, DeckSetup, speech）, pages/ 10 画面, App.tsx
 - [x] テスト 16 件パス（`npm test` は sync-data を先に実行）, ビルド OK, ヘッドレスブラウザで全画面の操作確認（エラーなし）
 - [x] README 更新, katex 依存を削除, 旧 docs（MODEL/STRATEGY）削除
-- [ ] push（GitHub は public。push するとテーマ・模範原稿が公開されるので、ユーザーの了承を得てから）
+- [x] push（2026-12-16 ユーザー了承済み・Actions 成功・Pages 公開確認済み）
 
 ## 次にやるなら
 - 基礎語彙（basic.csv）の例文に和訳を付ける（現在は英文のみ）
