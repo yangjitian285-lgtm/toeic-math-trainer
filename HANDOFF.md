@@ -33,6 +33,7 @@
   - 対策: `utils/tts.ts`（声を 1 つに固定・同時再生 1 つ・GC 対策・監視で先へ進む・失敗した声は端末内の声で読み直す・Google の声の 15 秒切れ対策）、`utils/speakable.ts`（°C, μm, 10^-3, {110}, HfMoNbTaTi などを読み方に直す・Fig. で文を切らない）。設定に「読み上げの声」（選択・試聴、settings.voice）。
   - ついでの修正: TtsPlayer が親の再描画で止まる / 「続けて学習」がメニューに戻るだけ / 録音開始時に読み上げを止める / ディクテーションを読み方の英文でも採点（scoreSpoken）/ バックアップの書き出しが Safari・Firefox で失敗し得る。
   - テスト 34 件（speech.test.ts, tts-engine.test.ts を追加。後者は speechSynthesis の模擬で割り込み・onend 不達・声の失敗を再現）。ヘッドレス Chrome で実際の Windows の声（端末内の英語は Microsoft Hazel / Susan / George の en-GB のみ）で動作確認済み。
+  - コミット 387b20d を push（ユーザー了承済み）、Pages 公開版への反映を確認。
 - [ ] 使いやすさの改善案 A〜H（ホームに「今日の学習を始める」1 ボタン、4 択 1 タップ、知ってる単語を除外、設定を折りたたむ、スマホ下部タブ など）はユーザーの返事待ち
 
 ## 次にやるなら
