@@ -1,9 +1,11 @@
-import { useRef, useState } from 'react';
-import { Download, Upload } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Download, Upload, Volume2 } from 'lucide-react';
 import { HorizontalBarChart, StackedBarChart, TrendChart } from '../components/Charts';
+import { speakOnce, useEnglishVoices } from '../components/speech';
 import { DECK_LABELS, STAGES, type DeckKey, type StageKey } from '../core/content';
 import { addDays, todayStr, TIME_GROUPS, type Engine } from '../core/engine';
 import { PRACTICE_LABELS, type PracticeKind } from '../core/store';
+import { autoVoice, setPreferredVoice, ttsSupported } from '../utils/tts';
 
 interface Props {
   engine: Engine;
@@ -38,8 +40,11 @@ export function StatsPage({ engine, onDataChanged }: Props) {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = `research-english-backup-${today}.json`;
+    document.body.appendChild(a);
     a.click();
-    URL.revokeObjectURL(a.href);
+    a.remove();
+    // すぐに破棄すると Safari / Firefox でダウンロードが失敗することがある
+    window.setTimeout(() => URL.revokeObjectURL(a.href), 10000);
     setMsg('バックアップを書き出しました');
   };
   const importJSON = async (f: File) => {
@@ -197,6 +202,7 @@ export function StatsPage({ engine, onDataChanged }: Props) {
         <label className="toggle-wrap" style={{ margin: '8px 0' }}>
           <input type="checkbox" checked={s.autoplay} onChange={(e) => set({ autoplay: e.target.checked })} /> 単語カードの表示時に自動で発音する
         </label>
+        <VoiceSetting value={s.voice} rate={s.rate} onChange={(voice) => set({ voice })} />
         <div className="field">
           <span>ホームの「単語」に含める段階（既定の範囲）</span>
           <div className="chip-row">
@@ -262,6 +268,66 @@ export function StatsPage({ engine, onDataChanged }: Props) {
         <p className="muted" style={{ fontSize: '0.8rem', marginBottom: 0 }}>
           自分で書き換えた発表原稿もバックアップに含まれます。旧 TOEIC 版の記録は別の保存場所にあり、このアプリでは使いません。
         </p>
+      </div>
+    </div>
+  );
+}
+
+const TEST_SENTENCE = 'The as-built HfMoNbTaTi specimens were annealed at 1200 °C for 10 h, and the grain size grew to about 20 μm.';
+
+function voiceLabel(v: SpeechSynthesisVoice): string {
+  return `${v.name}（${v.lang.replace('_', '-')}${v.localService ? '' : '・オンライン'}）`;
+}
+
+/** 読み上げの声を選ぶ（選ぶとその声で試しに読む） */
+function VoiceSetting({ value, rate, onChange }: { value: string; rate: number; onChange: (uri: string) => void }) {
+  const voices = useEnglishVoices();
+  const [status, setStatus] = useState('');
+  const cancelRef = useRef<(() => void) | null>(null);
+  useEffect(() => () => cancelRef.current?.(), []);
+
+  if (!ttsSupported()) {
+    return <div className="alert alert-warn" style={{ marginTop: 8 }}>このブラウザは音声の読み上げに対応していません。Chrome / Edge / Safari を使ってください。</div>;
+  }
+  const known = !value || voices.length === 0 || voices.some((v) => v.voiceURI === value);
+  const auto = autoVoice();
+  const test = () => {
+    cancelRef.current?.();
+    cancelRef.current = speakOnce(TEST_SENTENCE, rate, 'N', (msg) => setStatus(msg));
+  };
+
+  return (
+    <div className="field" style={{ marginTop: 8 }}>
+      <span>読み上げの声</span>
+      <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
+        <select
+          className="input"
+          style={{ maxWidth: 460 }}
+          value={known ? value : ''}
+          onChange={(e) => {
+            const uri = e.target.value;
+            setPreferredVoice(uri);
+            onChange(uri);
+            test();
+          }}
+        >
+          <option value="">自動（おすすめ: {auto ? voiceLabel(auto) : '英語の声が見つかりません'}）</option>
+          {voices.map((v) => (
+            <option key={v.voiceURI} value={v.voiceURI}>
+              {voiceLabel(v)}
+            </option>
+          ))}
+        </select>
+        <button type="button" className="btn btn-sm" onClick={test}>
+          <Volume2 size={14} /> 試聴
+        </button>
+        {status && <span className="muted" style={{ fontSize: '0.78rem' }}>{status}</span>}
+      </div>
+      <div className="muted" style={{ fontSize: '0.78rem', marginTop: 4 }}>
+        音が出ない・途中で切れる・変な声で読む時は、ここで別の声を選んで試聴してください。
+        「オンライン」の声は自然ですが通信が必要です。端末内の声（Microsoft Zira / David、Samantha など）は通信なしで安定して動きます。
+        {voices.length === 0 && ' 英語の声がまだ読み込まれていません（数秒待つか、ページを再読み込みしてください）。'}
+        {!known && ' 以前選んだ声がこの端末にないため、自動で選んでいます。'}
       </div>
     </div>
   );

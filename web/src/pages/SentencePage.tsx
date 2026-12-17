@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CardSession, type CardMode } from '../components/CardSession';
+import { CardSession, nextSession, type CardMode, type Session } from '../components/CardSession';
 import { DeckSetup } from '../components/DeckSetup';
 import { RateLadder, SpeakIcon } from '../components/speech';
 import { CONTENT, SCENE_LABELS, SCENE_ORDER, SECTION_LABELS, SECTION_ORDER, type StudyItem } from '../core/content';
@@ -16,7 +16,7 @@ interface Props {
 
 export function SentencePage({ engine, version, onDataChanged, initialTab }: Props) {
   const [tab, setTab] = useState<Tab>(initialTab ?? 'sentence');
-  const [session, setSession] = useState<{ items: StudyItem[]; mode: CardMode; key: number } | null>(null);
+  const [session, setSession] = useState<Session | null>(null);
 
   const header = (
     <div className="page-header">
@@ -40,7 +40,7 @@ export function SentencePage({ engine, version, onDataChanged, initialTab }: Pro
           mode={session.mode}
           onExit={() => setSession(null)}
           onDataChanged={onDataChanged}
-          onRestart={() => setSession(null)}
+          onRestart={() => setSession(nextSession(session))}
         />
       </div>
     );
@@ -75,7 +75,7 @@ export function SentencePage({ engine, version, onDataChanged, initialTab }: Pro
           }
           groups={SECTION_ORDER.map((s) => ({ key: s, label: SECTION_LABELS[s] }))}
           modes={['ja2en', 'en2ja', 'listen', 'dictation']}
-          onStart={(items, mode) => setSession({ items, mode, key: Date.now() })}
+          onStart={(items, mode, rebuild) => setSession({ items, mode, key: Date.now(), rebuild })}
         />
       )}
       {tab === 'phrase' && (
@@ -93,7 +93,7 @@ export function SentencePage({ engine, version, onDataChanged, initialTab }: Pro
           }
           groups={SCENE_ORDER.map((s) => ({ key: s, label: SCENE_LABELS[s] }))}
           modes={['ja2en', 'listen', 'en2ja', 'dictation']}
-          onStart={(items, mode) => setSession({ items, mode, key: Date.now() })}
+          onStart={(items, mode, rebuild) => setSession({ items, mode, key: Date.now(), rebuild })}
         />
       )}
       {tab === 'browse' && <Browse engine={engine} />}

@@ -20,7 +20,8 @@ interface Props {
   interleave?: boolean;
   title: string;
   description?: React.ReactNode;
-  onStart: (items: StudyItem[], mode: CardMode) => void;
+  /** rebuild: 同じ条件で次の出題を作り直す（「続けて学習」用） */
+  onStart: (items: StudyItem[], mode: CardMode, rebuild: () => StudyItem[]) => void;
   version: number;
 }
 
@@ -34,14 +35,16 @@ export function DeckSetup({ engine, deck, groups, defaultGroups, modes, defaultM
 
   const st = engine.stats(deck, sel);
   const newRemaining = engine.newRemaining(deck);
-  const queue = engine.buildQueue({
-    deck,
-    groups: sel,
-    size,
-    interleave,
-    only: only === 'mix' ? undefined : only,
-    newLimit: only === 'new' ? size : undefined,
-  });
+  const build = () =>
+    engine.buildQueue({
+      deck,
+      groups: sel,
+      size,
+      interleave,
+      only: only === 'mix' ? undefined : only,
+      newLimit: only === 'new' ? size : undefined,
+    });
+  const queue = build();
 
   const toggle = (k: string) => setSel((s) => (s.includes(k) ? s.filter((x) => x !== k) : [...s, k]));
 
@@ -107,7 +110,7 @@ export function DeckSetup({ engine, deck, groups, defaultGroups, modes, defaultM
         <span>今日の新出あと {newRemaining}</span>
       </div>
 
-      <button type="button" className="btn btn-primary" disabled={queue.length === 0} onClick={() => onStart(queue, mode)}>
+      <button type="button" className="btn btn-primary" disabled={queue.length === 0} onClick={() => onStart(queue, mode, build)}>
         <Play size={16} /> {queue.length > 0 ? `${queue.length} 問スタート` : '出題できる項目がありません'}
       </button>
       {queue.length === 0 && only !== 'new' && st.seen < st.total && (

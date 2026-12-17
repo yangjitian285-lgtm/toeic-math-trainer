@@ -8,6 +8,8 @@
  * 「内容語」に分け、聞き取れない原因が「音の変化」か「語彙」かを推定する。
  */
 
+import { speakable } from '../utils/speakable';
+
 const CONTRACTIONS: Record<string, string> = {
   "i'm": 'i am',
   "you're": 'you are',
@@ -236,6 +238,19 @@ export function scoreDictation(refText: string, hypText: string): DictationResul
     funcShare,
     diagnosis: diagnose(nRef > 0 ? ok / nRef : 0, funcErr, contentErr),
   };
+}
+
+/**
+ * 読み上げ音声に対する書き取り・発話を採点する。
+ * 音声は記号を読み方に直して読む（1200 °C → "1200 degrees Celsius"）ので、
+ * 表示どおりの英文と読み方の英文の両方で採点し、良いほうを採る。
+ */
+export function scoreSpoken(refText: string, hypText: string): DictationResult {
+  const asShown = scoreDictation(refText, hypText);
+  const spoken = speakable(refText);
+  if (spoken === refText) return asShown;
+  const asSpoken = scoreDictation(spoken, hypText);
+  return asSpoken.acc > asShown.acc ? asSpoken : asShown;
 }
 
 export function diagnose(acc: number, funcErr: number, contentErr: number): string {

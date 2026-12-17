@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CardSession, type CardMode } from '../components/CardSession';
+import { CardSession, nextSession, type CardMode, type Session } from '../components/CardSession';
 import { DeckSetup } from '../components/DeckSetup';
 import { RateLadder, SpeakIcon } from '../components/speech';
 import { CONTENT, type StudyItem } from '../core/content';
@@ -14,7 +14,7 @@ interface Props {
 }
 
 export function NumbersPage({ engine, version, onDataChanged }: Props) {
-  const [session, setSession] = useState<{ items: StudyItem[]; mode: CardMode; key: number } | null>(null);
+  const [session, setSession] = useState<Session | null>(null);
   const [rate, setRate] = useState(engine.settings().rate);
 
   const header = (
@@ -37,7 +37,7 @@ export function NumbersPage({ engine, version, onDataChanged }: Props) {
           mode={session.mode}
           onExit={() => setSession(null)}
           onDataChanged={onDataChanged}
-          onRestart={() => setSession(null)}
+          onRestart={() => setSession(nextSession(session))}
         />
       </div>
     );
@@ -54,7 +54,7 @@ export function NumbersPage({ engine, version, onDataChanged }: Props) {
         description="発表では「1200 °C」「10^-3 s^-1」「<001>」「Fig. 3(b)」を一瞬で口に出せることが大事です。聞き取りでも数字は最重要情報。"
         groups={GROUPS.map((g) => ({ key: g, label: g }))}
         modes={['ja2en', 'listen']}
-        onStart={(items, mode) => setSession({ items, mode, key: Date.now() })}
+        onStart={(items, mode, rebuild) => setSession({ items, mode, key: Date.now(), rebuild })}
       />
       <div className="card">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>

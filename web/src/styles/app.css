@@ -948,6 +948,7 @@ svg.lucide {
 .btn-lg { padding: 12px 20px; font-size: 1.02rem; }
 .btn[disabled] { opacity: 0.5; cursor: not-allowed; }
 .icon-btn { padding: 4px 7px; flex-shrink: 0; }
+.icon-btn-on { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
 .kbd {
   display: inline-block;
   margin-left: 6px;

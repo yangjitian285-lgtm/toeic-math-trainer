@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Mic, MicOff, Volume2 } from 'lucide-react';
+import { Mic, MicOff, Square, Volume2 } from 'lucide-react';
 import type { DiffOp } from '../core/textdiff';
-import { hashString, speakSegments, type TtsSegment } from '../utils/tts';
+import { englishVoices, hashString, onVoicesChanged, speakSegments, stopSpeech, type StatusFn } from '../utils/tts';
 
 // --------------------------------------------------------------------------- 音声認識（Web Speech API, Chrome / Edge）
 interface SRLike {
@@ -44,6 +44,8 @@ export function useRecognizer(): Recognizer {
 
   const start = () => {
     if (!ctor) return;
+    // 読み上げの音をマイクが拾わないように止めておく
+    stopSpeech();
     recRef.current?.abort();
     const rec = new ctor();
     rec.lang = 'en-US';
@@ -146,28 +148,45 @@ export function RateLadder({ rate, onChange }: { rate: number; onChange: (r: num
   );
 }
 
-/** 1 文を読み上げる小さなボタン */
+/** 1 文を読み上げる小さなボタン（再生中にもう一度押すと停止） */
 export function SpeakIcon({ text, rate, voice = 'N', title = '読み上げ' }: { text: string; rate: number; voice?: string; title?: string }) {
   const cancelRef = useRef<(() => void) | null>(null);
+  const [on, setOn] = useState(false);
   useEffect(() => () => cancelRef.current?.(), []);
-  const segs: TtsSegment[] = [{ text, voice }];
   return (
     <button
       type="button"
-      className="btn btn-sm icon-btn"
-      title={title}
-      aria-label={title}
+      className={`btn btn-sm icon-btn ${on ? 'icon-btn-on' : ''}`}
+      title={on ? '停止' : title}
+      aria-label={on ? '停止' : title}
+      aria-pressed={on}
       onClick={() => {
+        if (on) {
+          cancelRef.current?.();
+          cancelRef.current = null;
+          setOn(false);
+          return;
+        }
         cancelRef.current?.();
-        cancelRef.current = speakSegments(segs, rate, hashString(text), () => {});
+        cancelRef.current = speakSegments([{ text, voice }], rate, hashString(text), (_s, playing) => setOn(playing));
       }}
     >
-      <Volume2 size={14} />
+      {on ? <Square size={12} /> : <Volume2 size={14} />}
     </button>
   );
 }
 
 /** 一度だけ読み上げる（自動再生用）。戻り値は停止関数。 */
-export function speakOnce(text: string, rate: number, voice = 'N'): () => void {
-  return speakSegments([{ text, voice }], rate, hashString(text), () => {});
+export function speakOnce(text: string, rate: number, voice = 'N', onStatus: StatusFn = () => {}): () => void {
+  return speakSegments([{ text, voice }], rate, hashString(text), onStatus);
+}
+
+/** 端末で使える英語の声（読み込みが終わると更新される） */
+export function useEnglishVoices(): SpeechSynthesisVoice[] {
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>(() => englishVoices());
+  useEffect(() => {
+    setVoices(englishVoices());
+    return onVoicesChanged(() => setVoices(englishVoices()));
+  }, []);
+  return voices;
 }

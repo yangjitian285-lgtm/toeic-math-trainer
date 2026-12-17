@@ -4,7 +4,7 @@ import { TtsPlayer } from '../components/TtsPlayer';
 import { DiffLegend, DiffView, MicButton, RateLadder, SpeakIcon, useRecognizer } from '../components/speech';
 import { CONTENT, wordCount, type Slide, type SlideLine } from '../core/content';
 import type { Engine } from '../core/engine';
-import { scoreDictation, type DictationResult } from '../core/textdiff';
+import { scoreSpoken, type DictationResult } from '../core/textdiff';
 import { hashString } from '../utils/tts';
 
 type Mode = 'read' | 'speak' | 'edit' | 'rehearse';
@@ -170,13 +170,13 @@ function SpeakMode({ engine, slide, lines, custom, rate, onDataChanged }: { engi
 
   useEffect(() => {
     if (rec.listening || !rec.transcript || !line) return;
-    setResults((m) => ({ ...m, [i]: scoreDictation(line.en, rec.transcript) }));
+    setResults((m) => ({ ...m, [i]: scoreSpoken(line.en, rec.transcript) }));
     setRevealed(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rec.listening]);
 
   const check = () => {
-    if (typed.trim()) setResults((m) => ({ ...m, [i]: scoreDictation(line.en, typed) }));
+    if (typed.trim()) setResults((m) => ({ ...m, [i]: scoreSpoken(line.en, typed) }));
     setRevealed(true);
   };
   const go = (k: number) => {

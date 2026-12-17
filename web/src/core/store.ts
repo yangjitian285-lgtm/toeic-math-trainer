@@ -44,6 +44,8 @@ export interface Settings {
   knownStages?: StageKey[];
   talkDate: string; // 発表予定日 YYYY-MM-DD（空なら未設定）
   autoplay: boolean;
+  /** 読み上げの声（voiceURI。空なら自動で選ぶ） */
+  voice: string;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -54,6 +56,7 @@ export const DEFAULT_SETTINGS: Settings = {
   focus: [...ALL_STAGE_KEYS],
   talkDate: '',
   autoplay: true,
+  voice: '',
 };
 
 interface Payload {

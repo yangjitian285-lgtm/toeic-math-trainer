@@ -3,11 +3,25 @@ import { Check, Eye, Play, RotateCcw, Volume2, X } from 'lucide-react';
 import { ITEM_BY_REF, ALL_ITEMS, DECK_LABELS, type StudyItem } from '../core/content';
 import type { Engine } from '../core/engine';
 import type { Grade } from '../core/memory';
-import { scoreDictation, type DictationResult } from '../core/textdiff';
+import { scoreSpoken, type DictationResult } from '../core/textdiff';
 import { hashString } from '../utils/tts';
 import { DiffLegend, DiffView, MicButton, RateLadder, SpeakIcon, speakOnce, useRecognizer } from './speech';
 
 export type CardMode = 'en2ja' | 'ja2en' | 'listen' | 'choice' | 'dictation';
+
+/** 出題中のセッション（rebuild があれば「続けて学習」で同じ条件の次の問題を出す） */
+export interface Session {
+  items: StudyItem[];
+  mode: CardMode;
+  key: number;
+  rebuild?: () => StudyItem[];
+}
+
+/** 「続けて学習」: 同じ条件で作り直す。出題できる項目がなければ設定画面に戻る（null）。 */
+export function nextSession(s: Session): Session | null {
+  const items = s.rebuild?.() ?? [];
+  return items.length > 0 ? { ...s, items, key: Date.now() } : null;
+}
 
 export const MODE_LABELS: Record<CardMode, string> = {
   en2ja: '英 → 日（意味を思い出す）',
@@ -110,7 +124,7 @@ export function CardSession({ engine, items, mode, onExit, onDataChanged, onRest
 
   const reveal = () => {
     if (!item || revealed) return;
-    if (input.trim()) setResult(scoreDictation(item.en, input));
+    if (input.trim()) setResult(scoreSpoken(item.en, input));
     setRevealed(true);
     if (mode === 'ja2en' || mode === 'listen') play(item.en);
   };

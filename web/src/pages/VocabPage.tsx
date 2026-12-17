@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Search } from 'lucide-react';
-import { CardSession, type CardMode } from '../components/CardSession';
+import { CardSession, nextSession, type CardMode, type Session } from '../components/CardSession';
 import { DeckSetup } from '../components/DeckSetup';
 import { SpeakIcon } from '../components/speech';
 import { BASIC_TIER_LABELS, CONTENT, STAGES, STAGE_BY_KEY, type StageKey, type StudyItem } from '../core/content';
@@ -15,7 +15,7 @@ interface Props {
 
 export function VocabPage({ engine, version, onDataChanged, initialStages }: Props) {
   const [tab, setTab] = useState<'study' | 'list'>('study');
-  const [session, setSession] = useState<{ items: StudyItem[]; mode: CardMode; key: number } | null>(null);
+  const [session, setSession] = useState<Session | null>(null);
   const settings = engine.settings();
 
   if (session) {
@@ -29,7 +29,7 @@ export function VocabPage({ engine, version, onDataChanged, initialStages }: Pro
           mode={session.mode}
           onExit={() => setSession(null)}
           onDataChanged={onDataChanged}
-          onRestart={() => setSession(null)}
+          onRestart={() => setSession(nextSession(session))}
         />
       </div>
     );
@@ -63,7 +63,7 @@ export function VocabPage({ engine, version, onDataChanged, initialStages }: Pro
             defaultGroups={initialStages ?? settings.focus}
             modes={['en2ja', 'choice', 'listen', 'ja2en']}
             interleave
-            onStart={(items, mode) => setSession({ items, mode, key: Date.now() })}
+            onStart={(items, mode, rebuild) => setSession({ items, mode, key: Date.now(), rebuild })}
           />
           <div className="card">
             <h2 className="section-title">段階ごとの定着度</h2>

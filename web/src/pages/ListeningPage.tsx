@@ -4,7 +4,7 @@ import { TtsPlayer } from '../components/TtsPlayer';
 import { DiffLegend, DiffView, RateLadder, useRecognizer } from '../components/speech';
 import { CONTENT, wordCount, type Talk } from '../core/content';
 import type { Engine } from '../core/engine';
-import { scoreDictation, type DictationResult } from '../core/textdiff';
+import { scoreSpoken, type DictationResult } from '../core/textdiff';
 import { hashString, segmentsFromScript, speakSegments } from '../utils/tts';
 
 type Step = 'listen' | 'script' | 'shadow' | 'dictation';
@@ -203,7 +203,7 @@ function ShadowStep({ engine, talk, rate, onDataChanged }: { engine: Engine; tal
 
   useEffect(() => {
     if (rec.listening || !rec.transcript || active === null) return;
-    setScores((m) => ({ ...m, [active]: scoreDictation(segs[active].text, rec.transcript) }));
+    setScores((m) => ({ ...m, [active]: scoreSpoken(segs[active].text, rec.transcript) }));
     setActive(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [rec.listening]);
@@ -298,7 +298,7 @@ function DictationStep({ engine, talk, rate, onDataChanged }: { engine: Engine; 
 
   const submit = () => {
     if (res) return;
-    const r = scoreDictation(segs[i].text, input);
+    const r = scoreSpoken(segs[i].text, input);
     setRes(r);
     setLog((l) => [...l, r]);
   };

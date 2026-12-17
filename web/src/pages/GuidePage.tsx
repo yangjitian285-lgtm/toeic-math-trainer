@@ -156,6 +156,8 @@ export function GuidePage() {
         <ul className="tight-list">
           <li>例文・模範発表・リスニング素材の数値や実験結果は、英語練習のための<b>架空の例</b>です。研究上の事実として引用しないでください。</li>
           <li>音声はブラウザの読み上げ機能（Web Speech API）です。PC の Chrome / Edge では英語の音声と音声認識（🎤）が使えます。</li>
+          <li>°C・μm・10^-3・{'{110}'}・HfMoNbTaTi などの記号や化学式は、発表での読み方（degrees Celsius / micrometers / ten to the minus three / one one zero / 元素名）に直して読み上げます。</li>
+          <li>音が出ない・途中で切れる・変な声で読む時は、「記録・設定」の「読み上げの声」で別の声を選んで試聴してください。</li>
           <li>学習記録はこの端末のブラウザ内に保存されます。PC とスマホで続ける時は「記録・設定」でバックアップを書き出して読み込んでください。</li>
         </ul>
       </div>

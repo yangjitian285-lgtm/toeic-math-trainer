@@ -24,6 +24,7 @@
 - **間隔反復（FSRS）**: 単語・文法・例文・フレーズ・数字・質疑のすべてを、一項目ずつ「忘れかけた頃」に復習へ回します。
 - **基礎と研究の同時並行**: 単語の新出は、選んだ段階（基礎・アカデミック・熱処理…）から交互に出題。
 - **練習方法**: 英 → 日 / 日 → 英（瞬間英作文）/ 音 → 意味 / 4 択 / ディクテーション。すべての語・文に読み上げ（0.7〜1.5 倍速）。
+- **読み上げ**: 声は 1 つに固定（「記録・設定」で選択・試聴）。°C・μm・10^-3・{110}・HfMoNbTaTi などは発表での読み方に直して読む（`utils/speakable.ts`）。同時再生の防止、onend が来ない・声が使えない時の自動回復など、ブラウザごとの不具合対策は `utils/tts.ts`。
 - **音声認識（Chrome / Edge）**: 🎤 で話すと参照文との一致率と差分を表示（瞬間英作文・シャドーイング・発表練習・質疑応答）。
 - **リスニング 4 ステップ**: ① 聞いて答える → ② スクリプト確認 → ③ シャドーイング（文ごとに採点）→ ④ ディクテーション（機能語 / 内容語の誤りを診断）。
 - **発表練習**: 読む・聞く / 日 → 英で話す / 原稿を編集 / スライドごとのタイマー付き通し練習（目標時間との差を表示）。
@@ -67,5 +68,6 @@ web/src/
 ├── core/        content（教材の型・段階定義）, store（localStorage）, engine（FSRS の再生・出題・集計）,
 │                memory（FSRS v4.5）, textdiff（WER 採点）
 ├── components/  CardSession（カード学習）, DeckSetup, speech（音声認識・差分表示・速度）, TtsPlayer, Charts
-└── pages/       Home, Guide, Vocab, Grammar, Sentence, Numbers, Listening, Present, QA, Stats
+├── pages/       Home, Guide, Vocab, Grammar, Sentence, Numbers, Listening, Present, QA, Stats
+└── utils/       tts（読み上げエンジン・声の選択）, speakable（記号・単位を読み方に直す・文の分割）
 ```

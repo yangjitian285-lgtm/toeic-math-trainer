@@ -17,6 +17,7 @@ import {
   X,
 } from 'lucide-react';
 import { Engine } from './core/engine';
+import { setPreferredVoice } from './utils/tts';
 import { GrammarPage } from './pages/GrammarPage';
 import { GuidePage } from './pages/GuidePage';
 import { HomePage } from './pages/HomePage';
@@ -116,6 +117,9 @@ export function App({ engine: injected }: { engine?: Engine } = {}) {
     } as Partial<Record<PageId, number>>;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [engine, version]);
+
+  // 設定で選んだ読み上げの声を反映（毎回の描画で最新の設定に合わせる）
+  setPreferredVoice(engine.settings().voice);
 
   const props = { engine, version, onDataChanged: bump };
 
