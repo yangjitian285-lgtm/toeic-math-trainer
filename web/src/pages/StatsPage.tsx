@@ -5,7 +5,7 @@ import { speakOnce, useEnglishVoices } from '../components/speech';
 import { DECK_LABELS, STAGES, type DeckKey, type StageKey } from '../core/content';
 import { addDays, todayStr, TIME_GROUPS, type Engine } from '../core/engine';
 import { PRACTICE_LABELS, type PracticeKind } from '../core/store';
-import { autoVoice, setPreferredVoice, ttsSupported } from '../utils/tts';
+import { autoVoice, lastSpeechReport, setPreferredVoice, ttsSupported } from '../utils/tts';
 
 interface Props {
   engine: Engine;
@@ -283,6 +283,7 @@ function voiceLabel(v: SpeechSynthesisVoice): string {
 function VoiceSetting({ value, rate, onChange }: { value: string; rate: number; onChange: (uri: string) => void }) {
   const voices = useEnglishVoices();
   const [status, setStatus] = useState('');
+  const [report, setReport] = useState('');
   const cancelRef = useRef<(() => void) | null>(null);
   useEffect(() => () => cancelRef.current?.(), []);
 
@@ -293,7 +294,24 @@ function VoiceSetting({ value, rate, onChange }: { value: string; rate: number; 
   const auto = autoVoice();
   const test = () => {
     cancelRef.current?.();
-    cancelRef.current = speakOnce(TEST_SENTENCE, rate, 'N', (msg) => setStatus(msg));
+    setReport('');
+    cancelRef.current = speakOnce(TEST_SENTENCE, rate, 'N', (msg, playing) => {
+      setStatus(msg);
+      if (!playing && msg) {
+        // 試聴が終わったら、実際に使った声とエラーを表示（音が出ない時の手がかり）
+        const r = lastSpeechReport();
+        setReport(
+          [
+            r.voice && `使った声: ${r.voice}`,
+            r.startedMs !== null ? `読み始めまで ${(r.startedMs / 1000).toFixed(1)} 秒` : '読み始めませんでした',
+            r.tried.length > 1 && `試した順: ${r.tried.join(' → ')}`,
+            r.error && `エラー: ${r.error}`,
+          ]
+            .filter(Boolean)
+            .join(' ・ ')
+        );
+      }
+    });
   };
 
   return (
@@ -323,9 +341,12 @@ function VoiceSetting({ value, rate, onChange }: { value: string; rate: number; 
         </button>
         {status && <span className="muted" style={{ fontSize: '0.78rem' }}>{status}</span>}
       </div>
+      {report && <div className="muted" style={{ fontSize: '0.78rem', marginTop: 4 }}>{report}</div>}
       <div className="muted" style={{ fontSize: '0.78rem', marginTop: 4 }}>
         音が出ない・途中で切れる・変な声で読む時は、ここで別の声を選んで試聴してください。
-        「オンライン」の声は自然ですが通信が必要です。端末内の声（Microsoft Zira / David、Samantha など）は通信なしで安定して動きます。
+        「オンライン」の声（Google など）は通信が必要で、環境によっては音が出ません。端末内の声（Microsoft Hazel / Zira、Samantha など）は通信なしで安定して動きます。
+        試聴しても音が出ず「読み始めまで ○ 秒」と出る時は、パソコン・スマホの音量、ブラウザのタブのミュート、iPhone の消音スイッチを確認してください。
+        （この端末の英語の声: {voices.length} 個）
         {voices.length === 0 && ' 英語の声がまだ読み込まれていません（数秒待つか、ページを再読み込みしてください）。'}
         {!known && ' 以前選んだ声がこの端末にないため、自動で選んでいます。'}
       </div>

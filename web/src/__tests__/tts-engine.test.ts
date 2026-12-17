@@ -41,6 +41,8 @@ class FakeSynth {
   dropEnd = false;
   /** この声は失敗する */
   broken = new Set<string>();
+  /** この声は始まりもエラーも来ない（オンラインの声が応答しない状態の再現） */
+  hang = new Set<string>();
   getVoices() {
     return VOICES;
   }
@@ -60,6 +62,7 @@ class FakeSynth {
     this.timers.push(
       setTimeout(() => {
         if (this.cur !== u) return;
+        if (u.voice && this.hang.has(u.voice.voiceURI)) return;
         if (u.voice && this.broken.has(u.voice.voiceURI)) {
           this.cur = null;
           this.speaking = false;
@@ -119,7 +122,9 @@ beforeEach(() => {
   synth.spoken = [];
   synth.dropEnd = false;
   synth.broken.clear();
+  synth.hang.clear();
   tts.setPreferredVoice('');
+  tts.resetVoiceFailures();
 });
 
 describe('tts engine', () => {
@@ -189,5 +194,45 @@ describe('tts engine', () => {
     const [m, w] = synth.spoken;
     expect(m.voice?.voiceURI).not.toBe(w.voice?.voiceURI);
     expect(['david', 'google-uk-male']).toContain(m.voice?.voiceURI);
+  });
+
+  it('prefers a voice on the device over an online voice', () => {
+    tts.speakSegments([{ text: 'creep' }], 1, 1, () => {});
+    vi.advanceTimersByTime(2000);
+    expect(['zira', 'david']).toContain(synth.spoken[0].voice?.voiceURI);
+  });
+
+  it('gives up on a silent online voice within a few seconds and reads with a device voice', () => {
+    tts.setPreferredVoice('google-us');
+    synth.hang.add('google-us');
+    const statuses: string[] = [];
+    tts.speakSegments([{ text: 'texture' }], 1, 1, (s) => statuses.push(s));
+    vi.advanceTimersByTime(3000);
+    const voices = synth.spoken.map((u) => u.voice?.voiceURI);
+    expect(voices[0]).toBe('google-us');
+    expect(voices[1]).toMatch(/^(zira|david)$/);
+    vi.advanceTimersByTime(2000);
+    expect(statuses.at(-1)).toBe('再生終了');
+    expect(tts.lastSpeechReport().startedMs).not.toBeNull();
+  });
+
+  it('remembers an online voice that stalled when the user presses again', () => {
+    tts.setPreferredVoice('google-uk-male');
+    synth.hang.add('google-uk-male');
+    tts.speakSegments([{ text: 'first' }], 1, 1, () => {});
+    vi.advanceTimersByTime(1800);
+    tts.speakSegments([{ text: 'second' }], 1, 1, () => {});
+    vi.advanceTimersByTime(2000);
+    const second = synth.spoken.find((u) => u.text === 'second');
+    expect(second?.voice?.voiceURI).not.toBe('google-uk-male');
+  });
+
+  it('falls back to the browser default when every voice fails', () => {
+    for (const v of ['zira', 'david', 'google-us', 'google-uk-male']) synth.hang.add(v);
+    tts.speakSegments([{ text: 'void' }], 1, 1, () => {});
+    vi.advanceTimersByTime(15000);
+    const last = synth.spoken.at(-1)!;
+    expect(last.voice).toBeNull();
+    expect(last.lang).toBe('en-US');
   });
 });

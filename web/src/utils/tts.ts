@@ -5,7 +5,8 @@
  * - 声は 1 つに固定（以前は語ごとにランダムな声で、アクセントが毎回変わったり、
  *   Mac / iPhone の「Bells」「Bad News」など歌う・ふざけた声が選ばれたりした）。
  * - 同時に再生するのは 1 つだけ。新しい読み上げを始めると前のものは止まる（重なり・割り込み防止）。
- * - cancel() の直後に speak() すると無音になる Chrome の不具合 → 少し待ってから話す。
+ * - 自動では端末内の声を優先する（Chrome の Google の声は通信が必要で、無音のまま始まらないことがある）。
+ * - 読み始めない時は 2.5 秒で見切って、同じ声でもう一度 → 別の端末内の声 → ブラウザ既定の声、の順に試す。
  * - 読み上げ中のオブジェクトがガベージコレクションされ onend が来ない Chrome の不具合 → 参照を保持。
  * - Google の声は約 15 秒で途切れる → 長い文は区切り、定期的に pause/resume。
  * - onend が来ない・始まらない時は監視して先へ進む。声が使えない時は別の声で読み直す。
@@ -96,13 +97,14 @@ export function voiceScore(v: SpeechSynthesisVoice): number {
   else if (lang === 'en-ca' || lang === 'en-au') s += 24;
   else if (lang === 'en-ie' || lang === 'en-nz') s += 18;
   else s += 10;
-  if (/natural|neural|premium|enhanced/i.test(name)) s += 30;
+  if (/natural|neural|premium|enhanced/i.test(name)) s += 40;
   else if (/^google/i.test(name)) s += 18;
   else if (/samantha|daniel|karen|moira|tessa|serena/i.test(name)) s += 15;
   else if (/zira|david|mark|hazel|george|susan/i.test(name)) s += 10;
   if (/\b(aria|jenny|ava|emma|samantha|guy|andrew)\b|google us english/i.test(name)) s += 3;
   if (/\bana\b/i.test(name)) s -= 25; // 子どもの声
-  if (v.localService) s += 4;
+  // 端末内の声を優先（オンラインの声は通信・サーバーの都合で無音になることがある）
+  if (v.localService) s += 25;
   if (v.default) s += 2;
   return s;
 }
@@ -122,7 +124,15 @@ export function onVoicesChanged(f: () => void): () => void {
 
 /** 設定で選んだ声（voiceURI。空なら自動） */
 export function setPreferredVoice(uri: string | undefined): void {
-  preferredURI = uri || '';
+  const next = uri || '';
+  // 設定で選び直した声は、前に失敗していてももう一度試す
+  if (next !== preferredURI) failedVoices.delete(next);
+  preferredURI = next;
+}
+
+/** 「使えなかった声」の記録を消す */
+export function resetVoiceFailures(): void {
+  failedVoices.clear();
 }
 
 /** 自動で選ばれる声 */
@@ -271,6 +281,45 @@ let current: Session | null = null;
 /** 再生中の発話を保持（Chrome で onend が来なくなるガベージコレクションの不具合対策） */
 const alive = new Set<SpeechSynthesisUtterance>();
 
+/** 直近の読み上げの記録（設定画面の試聴で表示する診断用） */
+export interface SpeechReport {
+  /** 実際に使った（最後に試した）声 */
+  voice: string;
+  /** 読み始めるまでの時間（ms）。読み始めなかったら null */
+  startedMs: number | null;
+  /** 最後に起きたエラー（なければ空） */
+  error: string;
+  /** 試した声の順 */
+  tried: string[];
+}
+let lastReport: SpeechReport = { voice: '', startedMs: null, error: '', tried: [] };
+export function lastSpeechReport(): SpeechReport {
+  return lastReport;
+}
+
+/** この時間内に読み始めなければ、別の方法で読み直す */
+const START_TIMEOUT_MS = 2500;
+
+interface Attempt {
+  voice: SpeechSynthesisVoice | null;
+  pitch: number;
+}
+
+/** 1 文を読む時に試す順番: 選んだ声 →（端末内の声ならもう一度）→ 別の端末内の声 → ブラウザ既定 */
+function attemptsFor(role: string, seed: number): Attempt[] {
+  const first = voiceForRole(role, seed);
+  const list: Attempt[] = [first];
+  if (first.voice?.localService) list.push(first);
+  const alt = fallbackVoice(first.voice);
+  if (alt) list.push({ voice: alt, pitch: 1 });
+  list.push({ voice: null, pitch: 1 });
+  return list;
+}
+
+function voiceName(v: SpeechSynthesisVoice | null): string {
+  return v ? v.name : 'ブラウザ既定の声';
+}
+
 export function stopSpeech(): void {
   current?.preempt();
   current = null;
@@ -318,9 +367,15 @@ export function speakSegments(segments: TtsSegment[], rate: number, seed: number
     intervals.clear();
   };
 
+  // 読み上げ中の発話（読み始める前に次のボタンが押された時、始まらなかったオンラインの声を覚えておく）
+  let active: { voice: SpeechSynthesisVoice | null; started: boolean; t0: number } | null = null;
+
   const session: Session = {
     preempt: () => {
       if (cancelled || finished) return;
+      if (active && !active.started && active.voice && !active.voice.localService && Date.now() - active.t0 > 1500) {
+        failedVoices.add(active.voice.voiceURI);
+      }
       cancelled = true;
       clearAll();
       onStatus('', false);
@@ -341,17 +396,17 @@ export function speakSegments(segments: TtsSegment[], rate: number, seed: number
   const playNext = () => {
     if (cancelled || finished) return;
     if (idx >= units.length) {
-      end(failures > 0 && failures >= units.length ? '音声を再生できませんでした。「記録・設定」で別の声を選んでください' : '再生終了');
+      end(failures > 0 && failures >= units.length ? '音声を再生できませんでした（「記録・設定」の読み上げの声で別の声を試してください）' : '再生終了');
       return;
     }
     const unit = units[idx++];
     onStatus(segments.length > 1 ? `再生中… (${unit.seg + 1}/${segments.length})` : '再生中…', true);
-    speakUnit(unit, null);
+    lastReport = { voice: '', startedMs: null, error: '', tried: [] };
+    speakUnit(unit, attemptsFor(unit.role, seed), 0);
   };
 
-  const speakUnit = (unit: Unit, forced: SpeechSynthesisVoice | null) => {
-    const picked = forced ? { voice: forced, pitch: 1 } : voiceForRole(unit.role, seed);
-    const voice = picked.voice;
+  const speakUnit = (unit: Unit, attempts: Attempt[], k: number) => {
+    const { voice, pitch } = attempts[k];
     const u = new SpeechSynthesisUtterance(unit.text);
     if (voice) {
       u.voice = voice;
@@ -360,16 +415,18 @@ export function speakSegments(segments: TtsSegment[], rate: number, seed: number
       u.lang = 'en-US';
     }
     u.rate = rateValue;
-    u.pitch = picked.pitch;
+    u.pitch = pitch;
     u.volume = 1;
     alive.add(u);
+    lastReport = { ...lastReport, voice: voiceName(voice), tried: [...lastReport.tried, voiceName(voice)] };
 
     const remote = voice ? !voice.localService : false;
     const googleRemote = Boolean(voice && remote && /google/i.test(voice.name));
     const t0 = Date.now();
+    const state = { voice, started: false, t0 };
+    active = state;
     // 読み終わるまでの目安（これを大きく超えたら止まったとみなす）
     const expected = (unit.text.length / (14 * rateValue)) * 1000;
-    let started = false;
     let done = false;
     let idle = 0;
     let lastKeep = Date.now();
@@ -381,6 +438,7 @@ export function speakSegments(segments: TtsSegment[], rate: number, seed: number
       alive.delete(u);
       window.clearInterval(watch);
       intervals.delete(watch);
+      if (active === state) active = null;
       if (cancelled || finished) return;
       if (ok) {
         later(playNext, unit.pause);
@@ -392,26 +450,28 @@ export function speakSegments(segments: TtsSegment[], rate: number, seed: number
         if (current === session) current = null;
         return;
       }
+      lastReport = { ...lastReport, error: err ?? 'error' };
       if (err === 'not-allowed') {
-        end('ブラウザが自動再生を止めました。もう一度ボタンを押してください');
+        end('ブラウザが再生を止めました。もう一度ボタンを押してください');
         return;
       }
-      // 声が使えない（オフライン・未ダウンロードなど）→ 別の声で読み直す
-      if (voice && !forced && !/^audio-/.test(err ?? '')) {
+      const deviceError = /^audio-/.test(err ?? '');
+      // もうこの声を試さないなら、この起動中は使わない
+      if (voice && !deviceError && attempts.slice(k + 1).every((a) => a.voice?.voiceURI !== voice.voiceURI)) {
         failedVoices.add(voice.voiceURI);
-        const alt = fallbackVoice(voice);
-        if (alt) {
-          synth.cancel();
-          later(() => speakUnit(unit, alt), 150);
-          return;
-        }
+      }
+      if (!deviceError && k + 1 < attempts.length) {
+        synth.cancel();
+        later(() => speakUnit(unit, attempts, k + 1), 100);
+        return;
       }
       failures++;
       later(playNext, 100);
     };
 
     u.onstart = () => {
-      started = true;
+      state.started = true;
+      if (lastReport.startedMs === null) lastReport = { ...lastReport, startedMs: Date.now() - t0 };
     };
     u.onend = () => finish(true);
     u.onerror = (ev) => finish(false, (ev as SpeechSynthesisErrorEvent).error);
@@ -422,17 +482,12 @@ export function speakSegments(segments: TtsSegment[], rate: number, seed: number
         return;
       }
       const el = Date.now() - t0;
-      if (!started) {
+      if (!state.started) {
         if (synth.paused) synth.resume();
-        if (el > (remote ? 6000 : 4000)) {
-          if (!remote && synth.speaking) {
-            // 開始の通知がないまま話している環境もある → 話し終わるまで待つ
-            started = true;
-          } else {
-            // オンラインの声が始まらない（通信・サーバーの不調）→ 別の声へ
-            finish(false, 'timeout');
-            synth.cancel();
-          }
+        // 読み始めない（オンラインの声が応答しない・最初の発話が落ちた）→ 別の方法で読み直す
+        if (el > START_TIMEOUT_MS) {
+          finish(false, 'timeout');
+          synth.cancel();
         }
         return;
       }
@@ -467,8 +522,7 @@ export function speakSegments(segments: TtsSegment[], rate: number, seed: number
     }
   };
 
-  // 開始（Chrome: cancel 直後の speak は無音になることがあるので、話し中だった時は少し待つ）
-  const busy = synth.speaking || synth.pending;
+  // 開始（ボタンを押した処理の中でそのまま話し始める。iPhone はそうしないと再生を許可しない）
   synth.cancel();
   if (synth.paused) synth.resume();
   const begin = () => {
@@ -478,14 +532,15 @@ export function speakSegments(segments: TtsSegment[], rate: number, seed: number
   if (voiceCache.length === 0) {
     onStatus('音声を準備中…', true);
     void waitForVoices(1500).then(begin);
-  } else if (busy) {
-    later(begin, 80);
   } else {
     begin();
   }
 
   return () => {
     if (cancelled || finished) return;
+    if (active && !active.started && active.voice && !active.voice.localService && Date.now() - active.t0 > 1500) {
+      failedVoices.add(active.voice.voiceURI);
+    }
     cancelled = true;
     clearAll();
     if (current === session) {
